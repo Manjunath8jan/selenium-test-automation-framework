@@ -1,0 +1,1201 @@
+{
+  "src\\main\\java\\com\\example\\utils\\DriverFactory.java": {
+    "filename": "DriverFactory.java",
+    "path": "src\\main\\java\\com\\example\\utils\\DriverFactory.java",
+    "version": "1.1",
+    "chunks": {
+      "1ddaa8": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771482563,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "0867d4a3",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "1ddaa8",
+        "hash": "6f3dc870",
+        "encoded": "package%20com.example.utils;",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "1ddaa8",
+        "hash": "da6721ba",
+        "encoded": "import%20io.github.bonigarcia.wdm.WebDriverManager;",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "1ddaa8",
+        "hash": "df58c8e4",
+        "encoded": "import%20org.openqa.selenium.WebDriver;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "1ddaa8",
+        "hash": "9c0682c4",
+        "encoded": "import%20org.openqa.selenium.chrome.ChromeDriver;",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "1ddaa8",
+        "hash": "505186ac",
+        "encoded": "import%20org.openqa.selenium.chrome.ChromeOptions;",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "1ddaa8",
+        "hash": "4d016a7e",
+        "encoded": "import%20org.openqa.selenium.edge.EdgeDriver;",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "1ddaa8",
+        "hash": "70d222fa",
+        "encoded": "import%20org.openqa.selenium.edge.EdgeOptions;",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "1ddaa8",
+        "hash": "8bbf6c93",
+        "encoded": "import%20org.openqa.selenium.firefox.FirefoxDriver;",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "1ddaa8",
+        "hash": "3bf7f875",
+        "encoded": "import%20org.openqa.selenium.firefox.FirefoxOptions;",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "1ddaa8",
+        "hash": "2b36861d",
+        "encoded": "import%20org.openqa.selenium.safari.SafariDriver;",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "1ddaa8",
+        "hash": "9fd0cc19",
+        "encoded": "import%20java.time.Duration;",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "1ddaa8",
+        "hash": "7ce548a7",
+        "encoded": "import%20java.util.Objects;",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "1ddaa8",
+        "hash": "014b98f0",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "1ddaa8",
+        "hash": "01dcdc2f",
+        "encoded": "*%20DriverFactory%20class%20implements%20singleton%20pattern%20with%20ThreadLocal%20WebDriver%20management.",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "1ddaa8",
+        "hash": "97a40432",
+        "encoded": "*%20This%20ensures%20thread-safe%20WebDriver%20instances%20for%20parallel%20test%20execution.",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "1ddaa8",
+        "hash": "4b1da791",
+        "encoded": "*%20The%20factory%20is%20responsible%20for%20creating,%20initializing,%20and%20managing%20WebDriver%20lifecycle.",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "1ddaa8",
+        "hash": "4b6c9127",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "1ddaa8",
+        "hash": "a875b0d0",
+        "encoded": "public%20final%20class%20DriverFactory%20%7B",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "1ddaa8",
+        "hash": "6e5a7eae",
+        "encoded": "private%20static%20DriverFactory%20instance;",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "1ddaa8",
+        "hash": "ab3bbf1f",
+        "encoded": "private%20final%20ThreadLocal%3CWebDriver%3E%20driverThreadLocal%20=%20new%20ThreadLocal%3C%3E();",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "1ddaa8",
+        "hash": "9e076029",
+        "encoded": "private%20final%20ConfigReader%20configReader;",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "1ddaa8",
+        "hash": "9ae119a6",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "1ddaa8",
+        "hash": "05c48c03",
+        "encoded": "*%20Private%20constructor%20to%20prevent%20direct%20instantiation.",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "1ddaa8",
+        "hash": "6cebd7a8",
+        "encoded": "*%20Initializes%20ConfigReader%20instance%20for%20reading%20browser%20configuration.",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "1ddaa8",
+        "hash": "6a472b85",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "1ddaa8",
+        "hash": "eda7cd67",
+        "encoded": "private%20DriverFactory()%20%7B",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "1ddaa8",
+        "hash": "ce255fe8",
+        "encoded": "this.configReader%20=%20ConfigReader.getInstance();",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "1ddaa8",
+        "hash": "43353d17",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "1ddaa8",
+        "hash": "a2d434cb",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "1ddaa8",
+        "hash": "ac9fcd92",
+        "encoded": "*%20Returns%20the%20singleton%20instance%20of%20DriverFactory.",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "1ddaa8",
+        "hash": "144dff2e",
+        "encoded": "*%20Thread-safe%20implementation%20using%20double-checked%20locking%20pattern.",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "1ddaa8",
+        "hash": "d4c8e3d0",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "1ddaa8",
+        "hash": "07522425",
+        "encoded": "*%20@return%20DriverFactory%20instance",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "1ddaa8",
+        "hash": "7736df95",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "1ddaa8",
+        "hash": "0c1d1326",
+        "encoded": "public%20static%20DriverFactory%20getInstance()%20%7B",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "1ddaa8",
+        "hash": "ed78d00c",
+        "encoded": "if%20(instance%20==%20null)%20%7B",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "1ddaa8",
+        "hash": "3ea69b7b",
+        "encoded": "synchronized%20(DriverFactory.class)%20%7B",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "1ddaa8",
+        "hash": "7e19895a",
+        "encoded": "if%20(instance%20==%20null)%20%7B",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "1ddaa8",
+        "hash": "84da2519",
+        "encoded": "instance%20=%20new%20DriverFactory();",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "1ddaa8",
+        "hash": "5046e502",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "1ddaa8",
+        "hash": "8b687a61",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "1ddaa8",
+        "hash": "f9b2449c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "1ddaa8",
+        "hash": "ac436c7b",
+        "encoded": "return%20instance;",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "1ddaa8",
+        "hash": "d90811a0",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "1ddaa8",
+        "hash": "8ff6f0eb",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "1ddaa8",
+        "hash": "f29cbad1",
+        "encoded": "*%20Initializes%20WebDriver%20based%20on%20browser%20configuration.",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "1ddaa8",
+        "hash": "c1b90974",
+        "encoded": "*%20Sets%20up%20implicit%20wait,%20page%20load%20timeout,%20and%20window%20maximization.",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "1ddaa8",
+        "hash": "18ed61c8",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "1ddaa8",
+        "hash": "1efb6764",
+        "encoded": "*%20@return%20WebDriver%20instance",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "1ddaa8",
+        "hash": "5defee80",
+        "encoded": "*%20@throws%20IllegalArgumentException%20if%20unsupported%20browser%20is%20specified",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "1ddaa8",
+        "hash": "d877908f",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "1ddaa8",
+        "hash": "01d92309",
+        "encoded": "public%20WebDriver%20initializeDriver()%20%7B",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "1ddaa8",
+        "hash": "5313afca",
+        "encoded": "final%20String%20browser%20=%20configReader.getBrowser().toLowerCase();",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "1ddaa8",
+        "hash": "6245b8c0",
+        "encoded": "WebDriver%20driver;",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "1ddaa8",
+        "hash": "a33a0243",
+        "encoded": "switch%20(browser)%20%7B",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "1ddaa8",
+        "hash": "83a540f4",
+        "encoded": "case%20%22chrome%22:",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "1ddaa8",
+        "hash": "7ef987be",
+        "encoded": "driver%20=%20createChromeDriver();",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "1ddaa8",
+        "hash": "dec9ebdc",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "1ddaa8",
+        "hash": "d2b867a7",
+        "encoded": "case%20%22firefox%22:",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "1ddaa8",
+        "hash": "2b8583e9",
+        "encoded": "driver%20=%20createFirefoxDriver();",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "1ddaa8",
+        "hash": "250037a8",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "1ddaa8",
+        "hash": "2116bceb",
+        "encoded": "case%20%22edge%22:",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "1ddaa8",
+        "hash": "5641c9ff",
+        "encoded": "driver%20=%20createEdgeDriver();",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "1ddaa8",
+        "hash": "45655d30",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "1ddaa8",
+        "hash": "b1b72ee3",
+        "encoded": "case%20%22safari%22:",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "1ddaa8",
+        "hash": "be86bdae",
+        "encoded": "driver%20=%20createSafariDriver();",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "1ddaa8",
+        "hash": "d6b61084",
+        "encoded": "break;",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "1ddaa8",
+        "hash": "594dda5e",
+        "encoded": "default:",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "1ddaa8",
+        "hash": "8f72e1ce",
+        "encoded": "throw%20new%20IllegalArgumentException(%22Unsupported%20browser:%20%22%20+%20browser%20+",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "1ddaa8",
+        "hash": "161efa03",
+        "encoded": "%22.%20Supported%20browsers:%20chrome,%20firefox,%20edge,%20safari%22);",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "1ddaa8",
+        "hash": "20d59727",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "1ddaa8",
+        "hash": "0cc30eaa",
+        "encoded": "configureDriver(driver);",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "1ddaa8",
+        "hash": "0fd3aaba",
+        "encoded": "driverThreadLocal.set(driver);",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "1ddaa8",
+        "hash": "2abc19b0",
+        "encoded": "return%20driver;",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "1ddaa8",
+        "hash": "74977a35",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "1ddaa8",
+        "hash": "ee0892c9",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "1ddaa8",
+        "hash": "e8ef382f",
+        "encoded": "*%20Creates%20and%20configures%20Chrome%20WebDriver.",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "1ddaa8",
+        "hash": "d28c0db3",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "1ddaa8",
+        "hash": "e76829c1",
+        "encoded": "*%20@return%20configured%20ChromeDriver%20instance",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "1ddaa8",
+        "hash": "6f88d05c",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "1ddaa8",
+        "hash": "3c34a2ff",
+        "encoded": "private%20WebDriver%20createChromeDriver()%20%7B",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "1ddaa8",
+        "hash": "9da86ee3",
+        "encoded": "WebDriverManager.chromedriver().setup();",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "1ddaa8",
+        "hash": "9957d10d",
+        "encoded": "final%20ChromeOptions%20options%20=%20new%20ChromeOptions();",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "1ddaa8",
+        "hash": "1b1b0fee",
+        "encoded": "//%20Add%20common%20Chrome%20options",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "1ddaa8",
+        "hash": "3cb73fc4",
+        "encoded": "options.addArguments(%22--disable-dev-shm-usage%22);",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "1ddaa8",
+        "hash": "f752fd19",
+        "encoded": "options.addArguments(%22--no-sandbox%22);",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "1ddaa8",
+        "hash": "20eed971",
+        "encoded": "options.addArguments(%22--disable-gpu%22);",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "1ddaa8",
+        "hash": "6ab7b650",
+        "encoded": "options.addArguments(%22--disable-extensions%22);",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "1ddaa8",
+        "hash": "9e28f312",
+        "encoded": "options.addArguments(%22--remote-allow-origins=*%22);",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "1ddaa8",
+        "hash": "0321c79d",
+        "encoded": "if%20(configReader.isHeadless())%20%7B",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "1ddaa8",
+        "hash": "a93f929d",
+        "encoded": "options.addArguments(%22--headless%22);",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "1ddaa8",
+        "hash": "79409de0",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "1ddaa8",
+        "hash": "94319f15",
+        "encoded": "return%20new%20ChromeDriver(options);",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "1ddaa8",
+        "hash": "c251d1dd",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "1ddaa8",
+        "hash": "86ccacc6",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "1ddaa8",
+        "hash": "e4cfd7fe",
+        "encoded": "*%20Creates%20and%20configures%20Firefox%20WebDriver.",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "1ddaa8",
+        "hash": "cd204d9c",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "1ddaa8",
+        "hash": "2f2f3bf9",
+        "encoded": "*%20@return%20configured%20FirefoxDriver%20instance",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "1ddaa8",
+        "hash": "9765472e",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "1ddaa8",
+        "hash": "70848e9d",
+        "encoded": "private%20WebDriver%20createFirefoxDriver()%20%7B",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "1ddaa8",
+        "hash": "4b885e0f",
+        "encoded": "WebDriverManager.firefoxdriver().setup();",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "1ddaa8",
+        "hash": "4a6cae0b",
+        "encoded": "final%20FirefoxOptions%20options%20=%20new%20FirefoxOptions();",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "1ddaa8",
+        "hash": "9b2c0560",
+        "encoded": "if%20(configReader.isHeadless())%20%7B",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "1ddaa8",
+        "hash": "8fd33158",
+        "encoded": "options.addArguments(%22--headless%22);",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "1ddaa8",
+        "hash": "715028b0",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "1ddaa8",
+        "hash": "4a5dbeab",
+        "encoded": "return%20new%20FirefoxDriver(options);",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "1ddaa8",
+        "hash": "7b145d98",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "1ddaa8",
+        "hash": "b5d0264f",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "1ddaa8",
+        "hash": "9fa4d78d",
+        "encoded": "*%20Creates%20and%20configures%20Edge%20WebDriver.",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "1ddaa8",
+        "hash": "08aff1dc",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "1ddaa8",
+        "hash": "50466ca4",
+        "encoded": "*%20@return%20configured%20EdgeDriver%20instance",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "1ddaa8",
+        "hash": "e9fb4d6b",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "1ddaa8",
+        "hash": "44e5da3a",
+        "encoded": "private%20WebDriver%20createEdgeDriver()%20%7B",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "1ddaa8",
+        "hash": "c6a03170",
+        "encoded": "WebDriverManager.edgedriver().setup();",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "1ddaa8",
+        "hash": "28672537",
+        "encoded": "final%20EdgeOptions%20options%20=%20new%20EdgeOptions();",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "1ddaa8",
+        "hash": "c3cf649a",
+        "encoded": "if%20(configReader.isHeadless())%20%7B",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "1ddaa8",
+        "hash": "d90ea46d",
+        "encoded": "options.addArguments(%22--headless%22);",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "1ddaa8",
+        "hash": "59c23335",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "1ddaa8",
+        "hash": "f5801c5b",
+        "encoded": "return%20new%20EdgeDriver(options);",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "1ddaa8",
+        "hash": "1dc2599e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "1ddaa8",
+        "hash": "a638dedc",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "1ddaa8",
+        "hash": "aa8b191f",
+        "encoded": "*%20Creates%20Safari%20WebDriver.",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "1ddaa8",
+        "hash": "26c0c1d7",
+        "encoded": "*%20Note:%20Safari%20doesn't%20support%20headless%20mode.",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "1ddaa8",
+        "hash": "1bd371a1",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "1ddaa8",
+        "hash": "c1d17ece",
+        "encoded": "*%20@return%20SafariDriver%20instance",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "1ddaa8",
+        "hash": "02826879",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "1ddaa8",
+        "hash": "312749be",
+        "encoded": "private%20WebDriver%20createSafariDriver()%20%7B",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "1ddaa8",
+        "hash": "2f65b718",
+        "encoded": "return%20new%20SafariDriver();",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "1ddaa8",
+        "hash": "f787a6d1",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "1ddaa8",
+        "hash": "1883bf05",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "150": {
+        "chunkId": "1ddaa8",
+        "hash": "422a318c",
+        "encoded": "*%20Configures%20WebDriver%20with%20timeouts%20and%20window%20settings.",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "1ddaa8",
+        "hash": "4a11f33f",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "1ddaa8",
+        "hash": "6fb18546",
+        "encoded": "*%20@param%20driver%20WebDriver%20instance%20to%20configure",
+        "prevChunkIds": []
+      },
+      "153": {
+        "chunkId": "1ddaa8",
+        "hash": "5330f242",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "154": {
+        "chunkId": "1ddaa8",
+        "hash": "1b4ca74f",
+        "encoded": "private%20void%20configureDriver(final%20WebDriver%20driver)%20%7B",
+        "prevChunkIds": []
+      },
+      "155": {
+        "chunkId": "1ddaa8",
+        "hash": "ff16ec11",
+        "encoded": "Objects.requireNonNull(driver,%20%22WebDriver%20instance%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "157": {
+        "chunkId": "1ddaa8",
+        "hash": "ecd1991f",
+        "encoded": "//%20Set%20timeouts",
+        "prevChunkIds": []
+      },
+      "158": {
+        "chunkId": "1ddaa8",
+        "hash": "af8c907b",
+        "encoded": "driver.manage().timeouts().implicitlyWait(",
+        "prevChunkIds": []
+      },
+      "159": {
+        "chunkId": "1ddaa8",
+        "hash": "67285963",
+        "encoded": "Duration.ofSeconds(configReader.getImplicitWait())",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "1ddaa8",
+        "hash": "f3d34b6c",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "161": {
+        "chunkId": "1ddaa8",
+        "hash": "aed744b8",
+        "encoded": "driver.manage().timeouts().pageLoadTimeout(",
+        "prevChunkIds": []
+      },
+      "162": {
+        "chunkId": "1ddaa8",
+        "hash": "5d5fc8ab",
+        "encoded": "Duration.ofSeconds(configReader.getPageLoadTimeout())",
+        "prevChunkIds": []
+      },
+      "163": {
+        "chunkId": "1ddaa8",
+        "hash": "1d086e10",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "165": {
+        "chunkId": "1ddaa8",
+        "hash": "d8f3aa21",
+        "encoded": "//%20Maximize%20window%20if%20not%20in%20headless%20mode",
+        "prevChunkIds": []
+      },
+      "166": {
+        "chunkId": "1ddaa8",
+        "hash": "cc56b99f",
+        "encoded": "if%20(!configReader.isHeadless())%20%7B",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "1ddaa8",
+        "hash": "6f2709ef",
+        "encoded": "driver.manage().window().maximize();",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "1ddaa8",
+        "hash": "d5691714",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "1ddaa8",
+        "hash": "4a829956",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "1ddaa8",
+        "hash": "8740a67d",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "172": {
+        "chunkId": "1ddaa8",
+        "hash": "ad35e2c4",
+        "encoded": "*%20Gets%20the%20WebDriver%20instance%20for%20the%20current%20thread.",
+        "prevChunkIds": []
+      },
+      "173": {
+        "chunkId": "1ddaa8",
+        "hash": "edd5a89e",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "174": {
+        "chunkId": "1ddaa8",
+        "hash": "6bc38860",
+        "encoded": "*%20@return%20WebDriver%20instance%20for%20current%20thread",
+        "prevChunkIds": []
+      },
+      "175": {
+        "chunkId": "1ddaa8",
+        "hash": "83278f7e",
+        "encoded": "*%20@throws%20IllegalStateException%20if%20no%20WebDriver%20instance%20is%20initialized%20for%20current%20thread",
+        "prevChunkIds": []
+      },
+      "176": {
+        "chunkId": "1ddaa8",
+        "hash": "cc0dae37",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "1ddaa8",
+        "hash": "a92e82c0",
+        "encoded": "public%20WebDriver%20getDriver()%20%7B",
+        "prevChunkIds": []
+      },
+      "178": {
+        "chunkId": "1ddaa8",
+        "hash": "5d988292",
+        "encoded": "final%20WebDriver%20driver%20=%20driverThreadLocal.get();",
+        "prevChunkIds": []
+      },
+      "179": {
+        "chunkId": "1ddaa8",
+        "hash": "355945a5",
+        "encoded": "if%20(driver%20==%20null)%20%7B",
+        "prevChunkIds": []
+      },
+      "180": {
+        "chunkId": "1ddaa8",
+        "hash": "fe3ce2b3",
+        "encoded": "throw%20new%20IllegalStateException(%22No%20WebDriver%20instance%20found%20for%20current%20thread.%20%22%20+",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "1ddaa8",
+        "hash": "d11cb37c",
+        "encoded": "%22Please%20initialize%20driver%20first%20using%20initializeDriver()%20method.%22);",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "1ddaa8",
+        "hash": "ad066da5",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "183": {
+        "chunkId": "1ddaa8",
+        "hash": "1bff6e43",
+        "encoded": "return%20driver;",
+        "prevChunkIds": []
+      },
+      "184": {
+        "chunkId": "1ddaa8",
+        "hash": "b1bdb938",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "186": {
+        "chunkId": "1ddaa8",
+        "hash": "07d81c5e",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "1ddaa8",
+        "hash": "0ce42a2b",
+        "encoded": "*%20Quits%20the%20WebDriver%20instance%20for%20the%20current%20thread%20and%20removes%20it%20from%20ThreadLocal.",
+        "prevChunkIds": []
+      },
+      "188": {
+        "chunkId": "1ddaa8",
+        "hash": "1b8f59ca",
+        "encoded": "*%20This%20method%20should%20be%20called%20in%20test%20cleanup%20to%20prevent%20memory%20leaks.",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "1ddaa8",
+        "hash": "8beaf36f",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "1ddaa8",
+        "hash": "5b19199b",
+        "encoded": "public%20void%20quitDriver()%20%7B",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "1ddaa8",
+        "hash": "d88721c0",
+        "encoded": "final%20WebDriver%20driver%20=%20driverThreadLocal.get();",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "1ddaa8",
+        "hash": "bafb4da2",
+        "encoded": "if%20(driver%20!=%20null)%20%7B",
+        "prevChunkIds": []
+      },
+      "193": {
+        "chunkId": "1ddaa8",
+        "hash": "5cc3406d",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "194": {
+        "chunkId": "1ddaa8",
+        "hash": "f363cde1",
+        "encoded": "driver.quit();",
+        "prevChunkIds": []
+      },
+      "195": {
+        "chunkId": "1ddaa8",
+        "hash": "f9ab2180",
+        "encoded": "%7D%20catch%20(Exception%20e)%20%7B",
+        "prevChunkIds": []
+      },
+      "196": {
+        "chunkId": "1ddaa8",
+        "hash": "fad3a290",
+        "encoded": "//%20Log%20the%20exception%20but%20don't%20throw%20it%20to%20avoid%20masking%20test%20failures",
+        "prevChunkIds": []
+      },
+      "197": {
+        "chunkId": "1ddaa8",
+        "hash": "7edfcab0",
+        "encoded": "System.err.println(%22Error%20while%20quitting%20WebDriver:%20%22%20+%20e.getMessage());",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "1ddaa8",
+        "hash": "398dda2b",
+        "encoded": "%7D%20finally%20%7B",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "1ddaa8",
+        "hash": "80d298b9",
+        "encoded": "driverThreadLocal.remove();",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "1ddaa8",
+        "hash": "5c0d681d",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "1ddaa8",
+        "hash": "521bae97",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "202": {
+        "chunkId": "1ddaa8",
+        "hash": "67e0f58a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "204": {
+        "chunkId": "1ddaa8",
+        "hash": "317d9166",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "205": {
+        "chunkId": "1ddaa8",
+        "hash": "5dfe0d95",
+        "encoded": "*%20Checks%20if%20WebDriver%20is%20initialized%20for%20the%20current%20thread.",
+        "prevChunkIds": []
+      },
+      "206": {
+        "chunkId": "1ddaa8",
+        "hash": "23ec48fa",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "207": {
+        "chunkId": "1ddaa8",
+        "hash": "f80f7ed1",
+        "encoded": "*%20@return%20true%20if%20WebDriver%20is%20initialized,%20false%20otherwise",
+        "prevChunkIds": []
+      },
+      "208": {
+        "chunkId": "1ddaa8",
+        "hash": "694dd66b",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "1ddaa8",
+        "hash": "5173f9f5",
+        "encoded": "public%20boolean%20isDriverInitialized()%20%7B",
+        "prevChunkIds": []
+      },
+      "210": {
+        "chunkId": "1ddaa8",
+        "hash": "5d19d8e8",
+        "encoded": "return%20driverThreadLocal.get()%20!=%20null;",
+        "prevChunkIds": []
+      },
+      "211": {
+        "chunkId": "1ddaa8",
+        "hash": "ae0130b5",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "213": {
+        "chunkId": "1ddaa8",
+        "hash": "ab5e2e8a",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "214": {
+        "chunkId": "1ddaa8",
+        "hash": "c9c33337",
+        "encoded": "*%20Navigates%20to%20the%20base%20URL%20configured%20in%20properties%20file.",
+        "prevChunkIds": []
+      },
+      "215": {
+        "chunkId": "1ddaa8",
+        "hash": "c1c1942b",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "216": {
+        "chunkId": "1ddaa8",
+        "hash": "70cc8880",
+        "encoded": "public%20void%20navigateToBaseUrl()%20%7B",
+        "prevChunkIds": []
+      },
+      "217": {
+        "chunkId": "1ddaa8",
+        "hash": "ce69846a",
+        "encoded": "final%20WebDriver%20driver%20=%20getDriver();",
+        "prevChunkIds": []
+      },
+      "218": {
+        "chunkId": "1ddaa8",
+        "hash": "fc9e5088",
+        "encoded": "final%20String%20baseUrl%20=%20configReader.getBaseUrl();",
+        "prevChunkIds": []
+      },
+      "219": {
+        "chunkId": "1ddaa8",
+        "hash": "afa3b4f6",
+        "encoded": "driver.get(baseUrl);",
+        "prevChunkIds": []
+      },
+      "220": {
+        "chunkId": "1ddaa8",
+        "hash": "290931bd",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "221": {
+        "chunkId": "1ddaa8",
+        "hash": "e44f08de",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

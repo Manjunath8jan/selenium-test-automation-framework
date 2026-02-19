@@ -1,0 +1,1489 @@
+{
+  "src\\test\\java\\com\\example\\stepdefinitions\\ApiStepDefinitions.java": {
+    "filename": "ApiStepDefinitions.java",
+    "path": "src\\test\\java\\com\\example\\stepdefinitions\\ApiStepDefinitions.java",
+    "version": "1.1",
+    "chunks": {
+      "4c6a61": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771482930,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "63b9a044",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "4c6a61",
+        "hash": "6c9c182c",
+        "encoded": "package%20com.example.stepdefinitions;",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "4c6a61",
+        "hash": "6ff1d4d1",
+        "encoded": "import%20com.example.utils.ApiUtils;",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "4c6a61",
+        "hash": "f821a437",
+        "encoded": "import%20com.example.utils.JsonDataReader;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "4c6a61",
+        "hash": "68846218",
+        "encoded": "import%20io.cucumber.java.en.Given;",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "4c6a61",
+        "hash": "8c00c1cd",
+        "encoded": "import%20io.cucumber.java.en.Then;",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "4c6a61",
+        "hash": "d1d79035",
+        "encoded": "import%20io.cucumber.java.en.When;",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "4c6a61",
+        "hash": "416d2155",
+        "encoded": "import%20io.restassured.response.Response;",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "4c6a61",
+        "hash": "c7b393e2",
+        "encoded": "import%20org.testng.Assert;",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "4c6a61",
+        "hash": "be116945",
+        "encoded": "import%20java.util.Map;",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "4c6a61",
+        "hash": "06067327",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "4c6a61",
+        "hash": "a8acd704",
+        "encoded": "*%20ApiStepDefinitions%20class%20contains%20step%20definitions%20for%20API%20testing%20scenarios.",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "4c6a61",
+        "hash": "2d064b62",
+        "encoded": "*%20This%20class%20uses%20RestAssured%20through%20ApiUtils%20wrapper%20methods%20for%20API%20request/response%20validation.",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "4c6a61",
+        "hash": "aa480e51",
+        "encoded": "*%20Demonstrates%20API%20testing%20capabilities%20with%20proper%20response%20validation%20and%20error%20handling.",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "4c6a61",
+        "hash": "7ca1406f",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "4c6a61",
+        "hash": "c214de74",
+        "encoded": "public%20final%20class%20ApiStepDefinitions%20%7B",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "4c6a61",
+        "hash": "1fa517d0",
+        "encoded": "private%20final%20ApiUtils%20apiUtils;",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "4c6a61",
+        "hash": "d935d71e",
+        "encoded": "private%20final%20JsonDataReader%20jsonDataReader;",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "4c6a61",
+        "hash": "b3eabafb",
+        "encoded": "private%20Response%20apiResponse;",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "4c6a61",
+        "hash": "d32dab6e",
+        "encoded": "private%20String%20currentEndpoint;",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "4c6a61",
+        "hash": "388b085a",
+        "encoded": "private%20Map%3CString,%20Object%3E%20requestPayload;",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "4c6a61",
+        "hash": "a1f7b1b8",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "4c6a61",
+        "hash": "bc7ad033",
+        "encoded": "*%20Constructor%20initializes%20API%20step%20definitions%20with%20required%20dependencies.",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "4c6a61",
+        "hash": "97550845",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "4c6a61",
+        "hash": "8e2ec99d",
+        "encoded": "public%20ApiStepDefinitions()%20%7B",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "4c6a61",
+        "hash": "0e5abdfa",
+        "encoded": "this.apiUtils%20=%20new%20ApiUtils();",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "4c6a61",
+        "hash": "a86bc539",
+        "encoded": "this.jsonDataReader%20=%20JsonDataReader.getInstance();",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "4c6a61",
+        "hash": "cfdac52c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "4c6a61",
+        "hash": "de2fae64",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "4c6a61",
+        "hash": "d57dca1c",
+        "encoded": "*%20Step%20definition:%20API%20endpoint%20is%20available.",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "4c6a61",
+        "hash": "ad2e9b88",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "4c6a61",
+        "hash": "569f4d15",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint%20path",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "4c6a61",
+        "hash": "ca9f8ba0",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "4c6a61",
+        "hash": "68649aaf",
+        "encoded": "@Given(%22the%20API%20endpoint%20%7Bstring%7D%20is%20available%22)",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "4c6a61",
+        "hash": "b6c98224",
+        "encoded": "public%20void%20theApiEndpointIsAvailable(final%20String%20endpoint)%20%7B",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "4c6a61",
+        "hash": "10dc072a",
+        "encoded": "currentEndpoint%20=%20endpoint;",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "4c6a61",
+        "hash": "a4f37031",
+        "encoded": "//%20Send%20a%20simple%20GET%20request%20to%20verify%20endpoint%20availability",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "4c6a61",
+        "hash": "c83ebd67",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "4c6a61",
+        "hash": "d87c5ebf",
+        "encoded": "apiResponse%20=%20apiUtils.sendGetRequest(endpoint);",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "4c6a61",
+        "hash": "aa545289",
+        "encoded": "System.out.println(%22API%20endpoint%20%22%20+%20endpoint%20+%20%22%20is%20available.%20Status:%20%22%20+%20apiResponse.getStatusCode());",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "4c6a61",
+        "hash": "2df587a7",
+        "encoded": "%7D%20catch%20(Exception%20e)%20%7B",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "4c6a61",
+        "hash": "ad51700f",
+        "encoded": "System.err.println(%22Failed%20to%20connect%20to%20API%20endpoint:%20%22%20+%20endpoint);",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "4c6a61",
+        "hash": "503f21b3",
+        "encoded": "throw%20new%20RuntimeException(%22API%20endpoint%20is%20not%20available:%20%22%20+%20endpoint,%20e);",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "4c6a61",
+        "hash": "d90811a0",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "4c6a61",
+        "hash": "0b4804f7",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "4c6a61",
+        "hash": "09dfcb49",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "4c6a61",
+        "hash": "f998858f",
+        "encoded": "*%20Step%20definition:%20Send%20GET%20request%20to%20endpoint.",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "4c6a61",
+        "hash": "18ed61c8",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "4c6a61",
+        "hash": "6b545ebf",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint%20path",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "4c6a61",
+        "hash": "b02fb1f0",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "4c6a61",
+        "hash": "24d3866c",
+        "encoded": "@When(%22I%20send%20a%20GET%20request%20to%20%7Bstring%7D%22)",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "4c6a61",
+        "hash": "1ee93e5a",
+        "encoded": "public%20void%20iSendAGetRequestTo(final%20String%20endpoint)%20%7B",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "4c6a61",
+        "hash": "ec4153cb",
+        "encoded": "currentEndpoint%20=%20endpoint;",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "4c6a61",
+        "hash": "3958fee5",
+        "encoded": "apiResponse%20=%20apiUtils.sendGetRequest(endpoint);",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "4c6a61",
+        "hash": "9ab70478",
+        "encoded": "System.out.println(%22Sent%20GET%20request%20to:%20%22%20+%20endpoint);",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "4c6a61",
+        "hash": "a554ca44",
+        "encoded": "System.out.println(%22Response%20Status:%20%22%20+%20apiResponse.getStatusCode());",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "4c6a61",
+        "hash": "78db855a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "4c6a61",
+        "hash": "c50c01c3",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "4c6a61",
+        "hash": "e0ef3529",
+        "encoded": "*%20Step%20definition:%20Send%20POST%20request%20with%20JSON%20payload.",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "4c6a61",
+        "hash": "58dd3c54",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "4c6a61",
+        "hash": "70696795",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint%20path",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "4c6a61",
+        "hash": "cb4fd45d",
+        "encoded": "*%20@param%20jsonPayload%20JSON%20request%20body",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "4c6a61",
+        "hash": "72f2e141",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "4c6a61",
+        "hash": "7d37c474",
+        "encoded": "@When(%22I%20send%20a%20POST%20request%20to%20%7Bstring%7D%20with%20JSON%20payload:%22)",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "4c6a61",
+        "hash": "b449838c",
+        "encoded": "public%20void%20iSendAPostRequestToWithJsonPayload(final%20String%20endpoint,%20final%20String%20jsonPayload)%20%7B",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "4c6a61",
+        "hash": "35524718",
+        "encoded": "currentEndpoint%20=%20endpoint;",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "4c6a61",
+        "hash": "7936c03f",
+        "encoded": "apiResponse%20=%20apiUtils.sendPostRequest(endpoint,%20jsonPayload);",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "4c6a61",
+        "hash": "769f8f9f",
+        "encoded": "System.out.println(%22Sent%20POST%20request%20to:%20%22%20+%20endpoint);",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "4c6a61",
+        "hash": "a6f5f822",
+        "encoded": "System.out.println(%22Request%20Payload:%20%22%20+%20jsonPayload);",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "4c6a61",
+        "hash": "9ed11b0a",
+        "encoded": "System.out.println(%22Response%20Status:%20%22%20+%20apiResponse.getStatusCode());",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "4c6a61",
+        "hash": "8aac2494",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "4c6a61",
+        "hash": "9a94c1ad",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "4c6a61",
+        "hash": "1e4724a7",
+        "encoded": "*%20Step%20definition:%20Send%20POST%20request%20with%20test%20data.",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "4c6a61",
+        "hash": "a5d202cc",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "4c6a61",
+        "hash": "60723b70",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint%20path",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "4c6a61",
+        "hash": "bb3575e8",
+        "encoded": "*%20@param%20dataKey%20key%20to%20fetch%20test%20data%20from%20JSON%20file",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "4c6a61",
+        "hash": "4bc6a6ae",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "4c6a61",
+        "hash": "41642938",
+        "encoded": "@When(%22I%20send%20a%20POST%20request%20to%20%7Bstring%7D%20with%20test%20data%20%7Bstring%7D%22)",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "4c6a61",
+        "hash": "97505b3b",
+        "encoded": "public%20void%20iSendAPostRequestToWithTestData(final%20String%20endpoint,%20final%20String%20dataKey)%20%7B",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "4c6a61",
+        "hash": "2cd7bc67",
+        "encoded": "currentEndpoint%20=%20endpoint;",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "4c6a61",
+        "hash": "439a26cd",
+        "encoded": "requestPayload%20=%20jsonDataReader.getTestDataAsMap(%22apiTestData.json%22,%20dataKey);",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "4c6a61",
+        "hash": "134bfb1c",
+        "encoded": "apiResponse%20=%20apiUtils.sendPostRequest(endpoint,%20requestPayload);",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "4c6a61",
+        "hash": "6cde1620",
+        "encoded": "System.out.println(%22Sent%20POST%20request%20to:%20%22%20+%20endpoint);",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "4c6a61",
+        "hash": "452fb649",
+        "encoded": "System.out.println(%22Request%20Payload%20from%20test%20data:%20%22%20+%20requestPayload);",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "4c6a61",
+        "hash": "8c93e828",
+        "encoded": "System.out.println(%22Response%20Status:%20%22%20+%20apiResponse.getStatusCode());",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "4c6a61",
+        "hash": "21cc0f70",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "4c6a61",
+        "hash": "d7827573",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "4c6a61",
+        "hash": "c9fa2e6e",
+        "encoded": "*%20Step%20definition:%20Send%20PUT%20request%20with%20JSON%20payload.",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "4c6a61",
+        "hash": "03378f31",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "4c6a61",
+        "hash": "15da7223",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint%20path",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "4c6a61",
+        "hash": "2b17d617",
+        "encoded": "*%20@param%20jsonPayload%20JSON%20request%20body",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "4c6a61",
+        "hash": "2e5893ac",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "4c6a61",
+        "hash": "15e1c3ea",
+        "encoded": "@When(%22I%20send%20a%20PUT%20request%20to%20%7Bstring%7D%20with%20JSON%20payload:%22)",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "4c6a61",
+        "hash": "ffb17cb8",
+        "encoded": "public%20void%20iSendAPutRequestToWithJsonPayload(final%20String%20endpoint,%20final%20String%20jsonPayload)%20%7B",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "4c6a61",
+        "hash": "8f8069cf",
+        "encoded": "currentEndpoint%20=%20endpoint;",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "4c6a61",
+        "hash": "649aab24",
+        "encoded": "apiResponse%20=%20apiUtils.sendPutRequest(endpoint,%20jsonPayload);",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "4c6a61",
+        "hash": "635ca198",
+        "encoded": "System.out.println(%22Sent%20PUT%20request%20to:%20%22%20+%20endpoint);",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "4c6a61",
+        "hash": "a2c59d18",
+        "encoded": "System.out.println(%22Request%20Payload:%20%22%20+%20jsonPayload);",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "4c6a61",
+        "hash": "2a3b4742",
+        "encoded": "System.out.println(%22Response%20Status:%20%22%20+%20apiResponse.getStatusCode());",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "4c6a61",
+        "hash": "fd8e1155",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "4c6a61",
+        "hash": "818e54cf",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "4c6a61",
+        "hash": "c887a56c",
+        "encoded": "*%20Step%20definition:%20Send%20DELETE%20request.",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "4c6a61",
+        "hash": "6ed4fd88",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "4c6a61",
+        "hash": "b23acc22",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint%20path",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "4c6a61",
+        "hash": "53b2d08b",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "4c6a61",
+        "hash": "771bd8e8",
+        "encoded": "@When(%22I%20send%20a%20DELETE%20request%20to%20%7Bstring%7D%22)",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "4c6a61",
+        "hash": "67856cd4",
+        "encoded": "public%20void%20iSendADeleteRequestTo(final%20String%20endpoint)%20%7B",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "4c6a61",
+        "hash": "4fe98086",
+        "encoded": "currentEndpoint%20=%20endpoint;",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "4c6a61",
+        "hash": "0441b068",
+        "encoded": "apiResponse%20=%20apiUtils.sendDeleteRequest(endpoint);",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "4c6a61",
+        "hash": "31770b09",
+        "encoded": "System.out.println(%22Sent%20DELETE%20request%20to:%20%22%20+%20endpoint);",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "4c6a61",
+        "hash": "79279cf0",
+        "encoded": "System.out.println(%22Response%20Status:%20%22%20+%20apiResponse.getStatusCode());",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "4c6a61",
+        "hash": "b945986d",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "4c6a61",
+        "hash": "9bf8f6d9",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "4c6a61",
+        "hash": "3fa8bf6f",
+        "encoded": "*%20Step%20definition:%20Validate%20response%20status%20code.",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "4c6a61",
+        "hash": "38dcab30",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "4c6a61",
+        "hash": "5b5053df",
+        "encoded": "*%20@param%20expectedStatusCode%20expected%20HTTP%20status%20code",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "4c6a61",
+        "hash": "56b1b8c4",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "4c6a61",
+        "hash": "7c51e296",
+        "encoded": "@Then(%22the%20response%20status%20code%20should%20be%20%7Bint%7D%22)",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "4c6a61",
+        "hash": "044f0d3d",
+        "encoded": "public%20void%20theResponseStatusCodeShouldBe(final%20int%20expectedStatusCode)%20%7B",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "4c6a61",
+        "hash": "e5c0fe55",
+        "encoded": "Assert.assertNotNull(apiResponse,%20%22API%20response%20is%20null%22);",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "4c6a61",
+        "hash": "650407f8",
+        "encoded": "final%20int%20actualStatusCode%20=%20apiResponse.getStatusCode();",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "4c6a61",
+        "hash": "9e41f625",
+        "encoded": "Assert.assertEquals(actualStatusCode,%20expectedStatusCode,",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "4c6a61",
+        "hash": "9aa4209c",
+        "encoded": "%22Expected%20status%20code:%20%22%20+%20expectedStatusCode%20+%20%22,%20but%20got:%20%22%20+%20actualStatusCode);",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "4c6a61",
+        "hash": "28ac77c3",
+        "encoded": "System.out.println(%22Response%20status%20code%20validated:%20%22%20+%20actualStatusCode);",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "4c6a61",
+        "hash": "52c5d6be",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "4c6a61",
+        "hash": "1b10f7e9",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "4c6a61",
+        "hash": "a7514aef",
+        "encoded": "*%20Step%20definition:%20Validate%20response%20contains%20text.",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "4c6a61",
+        "hash": "959f5cab",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "4c6a61",
+        "hash": "fd4ab947",
+        "encoded": "*%20@param%20expectedText%20expected%20text%20in%20response%20body",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "4c6a61",
+        "hash": "4994c36f",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "150": {
+        "chunkId": "4c6a61",
+        "hash": "e58018ba",
+        "encoded": "@Then(%22the%20response%20should%20contain%20%7Bstring%7D%22)",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "4c6a61",
+        "hash": "d76c1044",
+        "encoded": "public%20void%20theResponseShouldContain(final%20String%20expectedText)%20%7B",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "4c6a61",
+        "hash": "345dba67",
+        "encoded": "Assert.assertNotNull(apiResponse,%20%22API%20response%20is%20null%22);",
+        "prevChunkIds": []
+      },
+      "154": {
+        "chunkId": "4c6a61",
+        "hash": "0579f3a2",
+        "encoded": "final%20String%20responseBody%20=%20apiResponse.getBody().asString();",
+        "prevChunkIds": []
+      },
+      "155": {
+        "chunkId": "4c6a61",
+        "hash": "ec56f77c",
+        "encoded": "Assert.assertTrue(responseBody.contains(expectedText),",
+        "prevChunkIds": []
+      },
+      "156": {
+        "chunkId": "4c6a61",
+        "hash": "f07049fb",
+        "encoded": "%22Response%20does%20not%20contain%20expected%20text:%20'%22%20+%20expectedText%20+%20%22'.%20%22%20+",
+        "prevChunkIds": []
+      },
+      "157": {
+        "chunkId": "4c6a61",
+        "hash": "a1f87d15",
+        "encoded": "%22Actual%20response:%20%22%20+%20responseBody);",
+        "prevChunkIds": []
+      },
+      "159": {
+        "chunkId": "4c6a61",
+        "hash": "87fd336a",
+        "encoded": "System.out.println(%22Response%20contains%20expected%20text:%20%22%20+%20expectedText);",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "4c6a61",
+        "hash": "10c4a851",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "162": {
+        "chunkId": "4c6a61",
+        "hash": "bb035687",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "163": {
+        "chunkId": "4c6a61",
+        "hash": "afb2914a",
+        "encoded": "*%20Step%20definition:%20Validate%20response%20header%20value.",
+        "prevChunkIds": []
+      },
+      "164": {
+        "chunkId": "4c6a61",
+        "hash": "62f79025",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "165": {
+        "chunkId": "4c6a61",
+        "hash": "e7a7a629",
+        "encoded": "*%20@param%20headerName%20header%20name",
+        "prevChunkIds": []
+      },
+      "166": {
+        "chunkId": "4c6a61",
+        "hash": "94e8e168",
+        "encoded": "*%20@param%20expectedValue%20expected%20header%20value",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "4c6a61",
+        "hash": "62b25d2d",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "4c6a61",
+        "hash": "4f2e8c34",
+        "encoded": "@Then(%22the%20response%20header%20%7Bstring%7D%20should%20be%20%7Bstring%7D%22)",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "4c6a61",
+        "hash": "50a26aed",
+        "encoded": "public%20void%20theResponseHeaderShouldBe(final%20String%20headerName,%20final%20String%20expectedValue)%20%7B",
+        "prevChunkIds": []
+      },
+      "170": {
+        "chunkId": "4c6a61",
+        "hash": "3bd654f3",
+        "encoded": "Assert.assertNotNull(apiResponse,%20%22API%20response%20is%20null%22);",
+        "prevChunkIds": []
+      },
+      "172": {
+        "chunkId": "4c6a61",
+        "hash": "1a156861",
+        "encoded": "final%20String%20actualValue%20=%20apiResponse.getHeader(headerName);",
+        "prevChunkIds": []
+      },
+      "173": {
+        "chunkId": "4c6a61",
+        "hash": "b00821d2",
+        "encoded": "Assert.assertEquals(actualValue,%20expectedValue,",
+        "prevChunkIds": []
+      },
+      "174": {
+        "chunkId": "4c6a61",
+        "hash": "24df59df",
+        "encoded": "%22Expected%20header%20'%22%20+%20headerName%20+%20%22'%20value:%20'%22%20+%20expectedValue%20+%20%22',%20%22%20+",
+        "prevChunkIds": []
+      },
+      "175": {
+        "chunkId": "4c6a61",
+        "hash": "b0521355",
+        "encoded": "%22but%20got:%20'%22%20+%20actualValue%20+%20%22'%22);",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "4c6a61",
+        "hash": "6461a6a1",
+        "encoded": "System.out.println(%22Response%20header%20validated%20-%20%22%20+%20headerName%20+%20%22:%20%22%20+%20actualValue);",
+        "prevChunkIds": []
+      },
+      "178": {
+        "chunkId": "4c6a61",
+        "hash": "e0563286",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "180": {
+        "chunkId": "4c6a61",
+        "hash": "093d264c",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "4c6a61",
+        "hash": "4876364f",
+        "encoded": "*%20Step%20definition:%20Validate%20response%20time%20is%20within%20limit.",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "4c6a61",
+        "hash": "45f2bd91",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "183": {
+        "chunkId": "4c6a61",
+        "hash": "53ee3848",
+        "encoded": "*%20@param%20maxResponseTime%20maximum%20allowed%20response%20time%20in%20milliseconds",
+        "prevChunkIds": []
+      },
+      "184": {
+        "chunkId": "4c6a61",
+        "hash": "9a77db9b",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "4c6a61",
+        "hash": "694517d4",
+        "encoded": "@Then(%22the%20response%20time%20should%20be%20less%20than%20%7Blong%7D%20milliseconds%22)",
+        "prevChunkIds": []
+      },
+      "186": {
+        "chunkId": "4c6a61",
+        "hash": "8e3a5879",
+        "encoded": "public%20void%20theResponseTimeShouldBeLessThanMilliseconds(final%20long%20maxResponseTime)%20%7B",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "4c6a61",
+        "hash": "d69b09a8",
+        "encoded": "Assert.assertNotNull(apiResponse,%20%22API%20response%20is%20null%22);",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "4c6a61",
+        "hash": "4b98ac1a",
+        "encoded": "final%20long%20actualResponseTime%20=%20apiResponse.getTime();",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "4c6a61",
+        "hash": "eb376f8a",
+        "encoded": "Assert.assertTrue(actualResponseTime%20%3C%20maxResponseTime,",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "4c6a61",
+        "hash": "2e531de5",
+        "encoded": "%22Response%20time%20%22%20+%20actualResponseTime%20+%20%22ms%20exceeds%20maximum%20allowed%20time%20%22%20+",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "4c6a61",
+        "hash": "cc55ab0f",
+        "encoded": "maxResponseTime%20+%20%22ms%22);",
+        "prevChunkIds": []
+      },
+      "194": {
+        "chunkId": "4c6a61",
+        "hash": "306c3459",
+        "encoded": "System.out.println(%22Response%20time%20validated:%20%22%20+%20actualResponseTime%20+%20%22ms%22);",
+        "prevChunkIds": []
+      },
+      "195": {
+        "chunkId": "4c6a61",
+        "hash": "ca78192d",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "197": {
+        "chunkId": "4c6a61",
+        "hash": "80482c40",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "4c6a61",
+        "hash": "5e301e7d",
+        "encoded": "*%20Step%20definition:%20Validate%20JSON%20response%20field%20value.",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "4c6a61",
+        "hash": "b89723b6",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "4c6a61",
+        "hash": "c5409223",
+        "encoded": "*%20@param%20jsonPath%20JSON%20path%20to%20the%20field",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "4c6a61",
+        "hash": "91d1bacd",
+        "encoded": "*%20@param%20expectedValue%20expected%20field%20value",
+        "prevChunkIds": []
+      },
+      "202": {
+        "chunkId": "4c6a61",
+        "hash": "0e3cb2ab",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "4c6a61",
+        "hash": "ac4478bc",
+        "encoded": "@Then(%22the%20JSON%20response%20field%20%7Bstring%7D%20should%20be%20%7Bstring%7D%22)",
+        "prevChunkIds": []
+      },
+      "204": {
+        "chunkId": "4c6a61",
+        "hash": "b0f69cf9",
+        "encoded": "public%20void%20theJsonResponseFieldShouldBe(final%20String%20jsonPath,%20final%20String%20expectedValue)%20%7B",
+        "prevChunkIds": []
+      },
+      "205": {
+        "chunkId": "4c6a61",
+        "hash": "279f3d32",
+        "encoded": "Assert.assertNotNull(apiResponse,%20%22API%20response%20is%20null%22);",
+        "prevChunkIds": []
+      },
+      "207": {
+        "chunkId": "4c6a61",
+        "hash": "99db6e05",
+        "encoded": "final%20String%20actualValue%20=%20apiResponse.jsonPath().getString(jsonPath);",
+        "prevChunkIds": []
+      },
+      "208": {
+        "chunkId": "4c6a61",
+        "hash": "426fec8c",
+        "encoded": "Assert.assertEquals(actualValue,%20expectedValue,",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "4c6a61",
+        "hash": "ee1f1931",
+        "encoded": "%22Expected%20JSON%20field%20'%22%20+%20jsonPath%20+%20%22'%20value:%20'%22%20+%20expectedValue%20+%20%22',%20%22%20+",
+        "prevChunkIds": []
+      },
+      "210": {
+        "chunkId": "4c6a61",
+        "hash": "5baf1d94",
+        "encoded": "%22but%20got:%20'%22%20+%20actualValue%20+%20%22'%22);",
+        "prevChunkIds": []
+      },
+      "212": {
+        "chunkId": "4c6a61",
+        "hash": "655a19a3",
+        "encoded": "System.out.println(%22JSON%20field%20validated%20-%20%22%20+%20jsonPath%20+%20%22:%20%22%20+%20actualValue);",
+        "prevChunkIds": []
+      },
+      "213": {
+        "chunkId": "4c6a61",
+        "hash": "5328d41a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "215": {
+        "chunkId": "4c6a61",
+        "hash": "e15547b1",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "216": {
+        "chunkId": "4c6a61",
+        "hash": "af9d50d5",
+        "encoded": "*%20Step%20definition:%20Validate%20JSON%20response%20field%20is%20not%20null.",
+        "prevChunkIds": []
+      },
+      "217": {
+        "chunkId": "4c6a61",
+        "hash": "f2f21373",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "218": {
+        "chunkId": "4c6a61",
+        "hash": "9675c492",
+        "encoded": "*%20@param%20jsonPath%20JSON%20path%20to%20the%20field",
+        "prevChunkIds": []
+      },
+      "219": {
+        "chunkId": "4c6a61",
+        "hash": "4ec20d13",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "220": {
+        "chunkId": "4c6a61",
+        "hash": "19ccdefb",
+        "encoded": "@Then(%22the%20JSON%20response%20field%20%7Bstring%7D%20should%20not%20be%20null%22)",
+        "prevChunkIds": []
+      },
+      "221": {
+        "chunkId": "4c6a61",
+        "hash": "af281a31",
+        "encoded": "public%20void%20theJsonResponseFieldShouldNotBeNull(final%20String%20jsonPath)%20%7B",
+        "prevChunkIds": []
+      },
+      "222": {
+        "chunkId": "4c6a61",
+        "hash": "554c0575",
+        "encoded": "Assert.assertNotNull(apiResponse,%20%22API%20response%20is%20null%22);",
+        "prevChunkIds": []
+      },
+      "224": {
+        "chunkId": "4c6a61",
+        "hash": "69670604",
+        "encoded": "final%20Object%20fieldValue%20=%20apiResponse.jsonPath().get(jsonPath);",
+        "prevChunkIds": []
+      },
+      "225": {
+        "chunkId": "4c6a61",
+        "hash": "1a534624",
+        "encoded": "Assert.assertNotNull(fieldValue,",
+        "prevChunkIds": []
+      },
+      "226": {
+        "chunkId": "4c6a61",
+        "hash": "6ad3403e",
+        "encoded": "%22JSON%20field%20'%22%20+%20jsonPath%20+%20%22'%20is%20null%22);",
+        "prevChunkIds": []
+      },
+      "228": {
+        "chunkId": "4c6a61",
+        "hash": "77b4639b",
+        "encoded": "System.out.println(%22JSON%20field%20validated%20as%20not%20null%20-%20%22%20+%20jsonPath%20+%20%22:%20%22%20+%20fieldValue);",
+        "prevChunkIds": []
+      },
+      "229": {
+        "chunkId": "4c6a61",
+        "hash": "85a5304b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "231": {
+        "chunkId": "4c6a61",
+        "hash": "acbb622b",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "232": {
+        "chunkId": "4c6a61",
+        "hash": "987f0611",
+        "encoded": "*%20Step%20definition:%20Validate%20JSON%20array%20size.",
+        "prevChunkIds": []
+      },
+      "233": {
+        "chunkId": "4c6a61",
+        "hash": "fb7014c9",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "234": {
+        "chunkId": "4c6a61",
+        "hash": "d4d8847e",
+        "encoded": "*%20@param%20jsonPath%20JSON%20path%20to%20the%20array",
+        "prevChunkIds": []
+      },
+      "235": {
+        "chunkId": "4c6a61",
+        "hash": "8df97a57",
+        "encoded": "*%20@param%20expectedSize%20expected%20array%20size",
+        "prevChunkIds": []
+      },
+      "236": {
+        "chunkId": "4c6a61",
+        "hash": "95b1a2fd",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "237": {
+        "chunkId": "4c6a61",
+        "hash": "92afa37a",
+        "encoded": "@Then(%22the%20JSON%20response%20array%20%7Bstring%7D%20should%20have%20%7Bint%7D%20elements%22)",
+        "prevChunkIds": []
+      },
+      "238": {
+        "chunkId": "4c6a61",
+        "hash": "a536d329",
+        "encoded": "public%20void%20theJsonResponseArrayShouldHaveElements(final%20String%20jsonPath,%20final%20int%20expectedSize)%20%7B",
+        "prevChunkIds": []
+      },
+      "239": {
+        "chunkId": "4c6a61",
+        "hash": "82a7e7ef",
+        "encoded": "Assert.assertNotNull(apiResponse,%20%22API%20response%20is%20null%22);",
+        "prevChunkIds": []
+      },
+      "241": {
+        "chunkId": "4c6a61",
+        "hash": "e313cece",
+        "encoded": "final%20int%20actualSize%20=%20apiResponse.jsonPath().getList(jsonPath).size();",
+        "prevChunkIds": []
+      },
+      "242": {
+        "chunkId": "4c6a61",
+        "hash": "49aa855c",
+        "encoded": "Assert.assertEquals(actualSize,%20expectedSize,",
+        "prevChunkIds": []
+      },
+      "243": {
+        "chunkId": "4c6a61",
+        "hash": "b5a3d474",
+        "encoded": "%22Expected%20array%20'%22%20+%20jsonPath%20+%20%22'%20size:%20%22%20+%20expectedSize%20+%20%22,%20%22%20+",
+        "prevChunkIds": []
+      },
+      "244": {
+        "chunkId": "4c6a61",
+        "hash": "1a3a8d36",
+        "encoded": "%22but%20got:%20%22%20+%20actualSize);",
+        "prevChunkIds": []
+      },
+      "246": {
+        "chunkId": "4c6a61",
+        "hash": "3c4843ce",
+        "encoded": "System.out.println(%22JSON%20array%20size%20validated%20-%20%22%20+%20jsonPath%20+%20%22:%20%22%20+%20actualSize%20+%20%22%20elements%22);",
+        "prevChunkIds": []
+      },
+      "247": {
+        "chunkId": "4c6a61",
+        "hash": "4eea9b81",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "249": {
+        "chunkId": "4c6a61",
+        "hash": "744aab49",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "250": {
+        "chunkId": "4c6a61",
+        "hash": "8ded22ef",
+        "encoded": "*%20Step%20definition:%20Print%20API%20response%20for%20debugging.",
+        "prevChunkIds": []
+      },
+      "251": {
+        "chunkId": "4c6a61",
+        "hash": "53033082",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "252": {
+        "chunkId": "4c6a61",
+        "hash": "cb65eb10",
+        "encoded": "@Then(%22I%20print%20the%20API%20response%22)",
+        "prevChunkIds": []
+      },
+      "253": {
+        "chunkId": "4c6a61",
+        "hash": "5e801d13",
+        "encoded": "public%20void%20iPrintTheApiResponse()%20%7B",
+        "prevChunkIds": []
+      },
+      "254": {
+        "chunkId": "4c6a61",
+        "hash": "083b3ad6",
+        "encoded": "Assert.assertNotNull(apiResponse,%20%22API%20response%20is%20null%22);",
+        "prevChunkIds": []
+      },
+      "255": {
+        "chunkId": "4c6a61",
+        "hash": "a4c913db",
+        "encoded": "apiUtils.printResponse(apiResponse);",
+        "prevChunkIds": []
+      },
+      "256": {
+        "chunkId": "4c6a61",
+        "hash": "9cd32fde",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "258": {
+        "chunkId": "4c6a61",
+        "hash": "4b7b9d24",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "259": {
+        "chunkId": "4c6a61",
+        "hash": "f13ad182",
+        "encoded": "*%20Step%20definition:%20Validate%20response%20is%20successful%20(2xx%20status%20codes).",
+        "prevChunkIds": []
+      },
+      "260": {
+        "chunkId": "4c6a61",
+        "hash": "67dec936",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "261": {
+        "chunkId": "4c6a61",
+        "hash": "6c38b6fb",
+        "encoded": "@Then(%22the%20response%20should%20be%20successful%22)",
+        "prevChunkIds": []
+      },
+      "262": {
+        "chunkId": "4c6a61",
+        "hash": "f9c5cb51",
+        "encoded": "public%20void%20theResponseShouldBeSuccessful()%20%7B",
+        "prevChunkIds": []
+      },
+      "263": {
+        "chunkId": "4c6a61",
+        "hash": "72ba45ab",
+        "encoded": "Assert.assertNotNull(apiResponse,%20%22API%20response%20is%20null%22);",
+        "prevChunkIds": []
+      },
+      "265": {
+        "chunkId": "4c6a61",
+        "hash": "a4b37cc0",
+        "encoded": "final%20int%20statusCode%20=%20apiResponse.getStatusCode();",
+        "prevChunkIds": []
+      },
+      "266": {
+        "chunkId": "4c6a61",
+        "hash": "113cc40b",
+        "encoded": "Assert.assertTrue(statusCode%20%3E=%20200%20&&%20statusCode%20%3C%20300,",
+        "prevChunkIds": []
+      },
+      "267": {
+        "chunkId": "4c6a61",
+        "hash": "a35d4be2",
+        "encoded": "%22Response%20is%20not%20successful.%20Status%20code:%20%22%20+%20statusCode);",
+        "prevChunkIds": []
+      },
+      "269": {
+        "chunkId": "4c6a61",
+        "hash": "7d755779",
+        "encoded": "System.out.println(%22Response%20is%20successful%20with%20status%20code:%20%22%20+%20statusCode);",
+        "prevChunkIds": []
+      },
+      "270": {
+        "chunkId": "4c6a61",
+        "hash": "7357472c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "272": {
+        "chunkId": "4c6a61",
+        "hash": "704d8234",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "273": {
+        "chunkId": "4c6a61",
+        "hash": "fb6a5972",
+        "encoded": "*%20Step%20definition:%20Validate%20response%20content%20type.",
+        "prevChunkIds": []
+      },
+      "274": {
+        "chunkId": "4c6a61",
+        "hash": "86d8a17f",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "275": {
+        "chunkId": "4c6a61",
+        "hash": "3133a9a1",
+        "encoded": "*%20@param%20expectedContentType%20expected%20content%20type",
+        "prevChunkIds": []
+      },
+      "276": {
+        "chunkId": "4c6a61",
+        "hash": "834ad1a1",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "277": {
+        "chunkId": "4c6a61",
+        "hash": "1dc482d9",
+        "encoded": "@Then(%22the%20response%20content%20type%20should%20be%20%7Bstring%7D%22)",
+        "prevChunkIds": []
+      },
+      "278": {
+        "chunkId": "4c6a61",
+        "hash": "1aa9e59f",
+        "encoded": "public%20void%20theResponseContentTypeShouldBe(final%20String%20expectedContentType)%20%7B",
+        "prevChunkIds": []
+      },
+      "279": {
+        "chunkId": "4c6a61",
+        "hash": "93044770",
+        "encoded": "Assert.assertNotNull(apiResponse,%20%22API%20response%20is%20null%22);",
+        "prevChunkIds": []
+      },
+      "281": {
+        "chunkId": "4c6a61",
+        "hash": "b3d331a3",
+        "encoded": "final%20String%20actualContentType%20=%20apiResponse.getContentType();",
+        "prevChunkIds": []
+      },
+      "282": {
+        "chunkId": "4c6a61",
+        "hash": "fb548ada",
+        "encoded": "Assert.assertTrue(actualContentType.contains(expectedContentType),",
+        "prevChunkIds": []
+      },
+      "283": {
+        "chunkId": "4c6a61",
+        "hash": "16a81189",
+        "encoded": "%22Expected%20content%20type%20to%20contain:%20'%22%20+%20expectedContentType%20+%20%22',%20%22%20+",
+        "prevChunkIds": []
+      },
+      "284": {
+        "chunkId": "4c6a61",
+        "hash": "55a2a270",
+        "encoded": "%22but%20got:%20'%22%20+%20actualContentType%20+%20%22'%22);",
+        "prevChunkIds": []
+      },
+      "286": {
+        "chunkId": "4c6a61",
+        "hash": "d60eb39b",
+        "encoded": "System.out.println(%22Response%20content%20type%20validated:%20%22%20+%20actualContentType);",
+        "prevChunkIds": []
+      },
+      "287": {
+        "chunkId": "4c6a61",
+        "hash": "c89f6ffc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "288": {
+        "chunkId": "4c6a61",
+        "hash": "bf9641d2",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

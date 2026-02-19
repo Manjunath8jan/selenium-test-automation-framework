@@ -1,0 +1,1741 @@
+{
+  "src\\main\\java\\com\\example\\utils\\ElementUtils.java": {
+    "filename": "ElementUtils.java",
+    "path": "src\\main\\java\\com\\example\\utils\\ElementUtils.java",
+    "version": "1.1",
+    "chunks": {
+      "3fe0be": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771482623,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "dbec0306",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "3fe0be",
+        "hash": "6f3dc870",
+        "encoded": "package%20com.example.utils;",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "3fe0be",
+        "hash": "93a55330",
+        "encoded": "import%20org.openqa.selenium.*;",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "3fe0be",
+        "hash": "414b3f80",
+        "encoded": "import%20org.openqa.selenium.support.ui.ExpectedConditions;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "3fe0be",
+        "hash": "ea5fb78a",
+        "encoded": "import%20org.openqa.selenium.support.ui.Select;",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "3fe0be",
+        "hash": "4e27f805",
+        "encoded": "import%20org.openqa.selenium.support.ui.WebDriverWait;",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "3fe0be",
+        "hash": "601f609b",
+        "encoded": "import%20java.time.Duration;",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "3fe0be",
+        "hash": "aab68ad2",
+        "encoded": "import%20java.util.List;",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "3fe0be",
+        "hash": "1b3f95bd",
+        "encoded": "import%20java.util.Objects;",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "3fe0be",
+        "hash": "bf22ba36",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "3fe0be",
+        "hash": "0478d239",
+        "encoded": "*%20ElementUtils%20class%20provides%20reusable%20Selenium%20wrapper%20methods%20for%20common%20web%20element%20interactions.",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "3fe0be",
+        "hash": "713bb258",
+        "encoded": "*%20This%20utility%20class%20implements%20explicit%20waits%20and%20safe%20element%20operations%20to%20improve%20test%20stability.",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "3fe0be",
+        "hash": "36a55680",
+        "encoded": "*%20All%20methods%20include%20proper%20error%20handling%20and%20null%20checks%20for%20robust%20test%20execution.",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "3fe0be",
+        "hash": "97c602ba",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "3fe0be",
+        "hash": "4f5ea635",
+        "encoded": "public%20final%20class%20ElementUtils%20%7B",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "3fe0be",
+        "hash": "1f6780e0",
+        "encoded": "private%20final%20WebDriver%20driver;",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "3fe0be",
+        "hash": "07cbc13e",
+        "encoded": "private%20final%20WebDriverWait%20wait;",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "3fe0be",
+        "hash": "118bc4ca",
+        "encoded": "private%20final%20ConfigReader%20configReader;",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "3fe0be",
+        "hash": "a713c17b",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "3fe0be",
+        "hash": "90d48a21",
+        "encoded": "*%20Constructor%20initializes%20ElementUtils%20with%20WebDriver%20instance.",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "3fe0be",
+        "hash": "494ce6b4",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "3fe0be",
+        "hash": "6d575c98",
+        "encoded": "*%20@param%20driver%20WebDriver%20instance",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "3fe0be",
+        "hash": "6507aa6f",
+        "encoded": "*%20@throws%20IllegalArgumentException%20if%20driver%20is%20null",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "3fe0be",
+        "hash": "97550845",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "3fe0be",
+        "hash": "a1c75f21",
+        "encoded": "public%20ElementUtils(final%20WebDriver%20driver)%20%7B",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "3fe0be",
+        "hash": "c7bbb481",
+        "encoded": "this.driver%20=%20Objects.requireNonNull(driver,%20%22WebDriver%20instance%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "3fe0be",
+        "hash": "04f7bada",
+        "encoded": "this.configReader%20=%20ConfigReader.getInstance();",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "3fe0be",
+        "hash": "d9193d0e",
+        "encoded": "this.wait%20=%20new%20WebDriverWait(driver,%20Duration.ofSeconds(configReader.getExplicitWait()));",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "3fe0be",
+        "hash": "43353d17",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "3fe0be",
+        "hash": "a2d434cb",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "3fe0be",
+        "hash": "fc017232",
+        "encoded": "*%20Waits%20for%20element%20to%20be%20visible%20and%20returns%20the%20element.",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "3fe0be",
+        "hash": "55f0c018",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "3fe0be",
+        "hash": "2304c205",
+        "encoded": "*%20@param%20locator%20element%20locator",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "3fe0be",
+        "hash": "d2d19aaf",
+        "encoded": "*%20@return%20visible%20WebElement",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "3fe0be",
+        "hash": "8e0aa353",
+        "encoded": "*%20@throws%20TimeoutException%20if%20element%20is%20not%20visible%20within%20timeout",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "3fe0be",
+        "hash": "ba46d75f",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "3fe0be",
+        "hash": "a9a6dd53",
+        "encoded": "public%20WebElement%20waitForElementVisible(final%20By%20locator)%20%7B",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "3fe0be",
+        "hash": "d02cddee",
+        "encoded": "Objects.requireNonNull(locator,%20%22Element%20locator%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "3fe0be",
+        "hash": "05f36a47",
+        "encoded": "return%20wait.until(ExpectedConditions.visibilityOfElementLocated(locator));",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "3fe0be",
+        "hash": "d6071ac7",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "3fe0be",
+        "hash": "e189d5fa",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "3fe0be",
+        "hash": "70229917",
+        "encoded": "*%20Waits%20for%20element%20to%20be%20clickable%20and%20returns%20the%20element.",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "3fe0be",
+        "hash": "f04ceb9f",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "3fe0be",
+        "hash": "27aed19b",
+        "encoded": "*%20@param%20locator%20element%20locator",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "3fe0be",
+        "hash": "d5b5f56d",
+        "encoded": "*%20@return%20clickable%20WebElement",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "3fe0be",
+        "hash": "b8034beb",
+        "encoded": "*%20@throws%20TimeoutException%20if%20element%20is%20not%20clickable%20within%20timeout",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "3fe0be",
+        "hash": "7e4503c1",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "3fe0be",
+        "hash": "13767a16",
+        "encoded": "public%20WebElement%20waitForElementClickable(final%20By%20locator)%20%7B",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "3fe0be",
+        "hash": "e5b0a4f5",
+        "encoded": "Objects.requireNonNull(locator,%20%22Element%20locator%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "3fe0be",
+        "hash": "463752a6",
+        "encoded": "return%20wait.until(ExpectedConditions.elementToBeClickable(locator));",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "3fe0be",
+        "hash": "2ef1d392",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "3fe0be",
+        "hash": "5987bfad",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "3fe0be",
+        "hash": "3651fd31",
+        "encoded": "*%20Waits%20for%20element%20to%20be%20present%20in%20DOM%20and%20returns%20the%20element.",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "3fe0be",
+        "hash": "70460b28",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "3fe0be",
+        "hash": "f3cf1e87",
+        "encoded": "*%20@param%20locator%20element%20locator",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "3fe0be",
+        "hash": "a72629d6",
+        "encoded": "*%20@return%20present%20WebElement",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "3fe0be",
+        "hash": "0bfe18ef",
+        "encoded": "*%20@throws%20TimeoutException%20if%20element%20is%20not%20present%20within%20timeout",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "3fe0be",
+        "hash": "d837873d",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "3fe0be",
+        "hash": "fb8ae081",
+        "encoded": "public%20WebElement%20waitForElementPresent(final%20By%20locator)%20%7B",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "3fe0be",
+        "hash": "adda6715",
+        "encoded": "Objects.requireNonNull(locator,%20%22Element%20locator%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "3fe0be",
+        "hash": "cd36a765",
+        "encoded": "return%20wait.until(ExpectedConditions.presenceOfElementLocated(locator));",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "3fe0be",
+        "hash": "bf862585",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "3fe0be",
+        "hash": "696a5ca4",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "3fe0be",
+        "hash": "20997cb0",
+        "encoded": "*%20Waits%20for%20all%20elements%20to%20be%20visible%20and%20returns%20the%20list.",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "3fe0be",
+        "hash": "d83b4373",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "3fe0be",
+        "hash": "43c3cd0f",
+        "encoded": "*%20@param%20locator%20elements%20locator",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "3fe0be",
+        "hash": "4c926096",
+        "encoded": "*%20@return%20list%20of%20visible%20WebElements",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "3fe0be",
+        "hash": "14c0ca5a",
+        "encoded": "*%20@throws%20TimeoutException%20if%20elements%20are%20not%20visible%20within%20timeout",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "3fe0be",
+        "hash": "9cb1108f",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "3fe0be",
+        "hash": "43b6e19d",
+        "encoded": "public%20List%3CWebElement%3E%20waitForElementsVisible(final%20By%20locator)%20%7B",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "3fe0be",
+        "hash": "e1feab74",
+        "encoded": "Objects.requireNonNull(locator,%20%22Element%20locator%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "3fe0be",
+        "hash": "fee10164",
+        "encoded": "return%20wait.until(ExpectedConditions.visibilityOfAllElementsLocatedBy(locator));",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "3fe0be",
+        "hash": "8aac2494",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "3fe0be",
+        "hash": "9a94c1ad",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "3fe0be",
+        "hash": "47929fe7",
+        "encoded": "*%20Safely%20clicks%20on%20an%20element%20after%20waiting%20for%20it%20to%20be%20clickable.",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "3fe0be",
+        "hash": "a5d202cc",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "3fe0be",
+        "hash": "75cc8fe2",
+        "encoded": "*%20@param%20locator%20element%20locator",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "3fe0be",
+        "hash": "5f9d3cbf",
+        "encoded": "*%20@throws%20TimeoutException%20if%20element%20is%20not%20clickable%20within%20timeout",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "3fe0be",
+        "hash": "4bc6a6ae",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "3fe0be",
+        "hash": "990df185",
+        "encoded": "public%20void%20clickWhenReady(final%20By%20locator)%20%7B",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "3fe0be",
+        "hash": "c1b3ef0d",
+        "encoded": "final%20WebElement%20element%20=%20waitForElementClickable(locator);",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "3fe0be",
+        "hash": "6c5cf5b7",
+        "encoded": "element.click();",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "3fe0be",
+        "hash": "1a9d363f",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "3fe0be",
+        "hash": "b2e2c31b",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "3fe0be",
+        "hash": "27357b8c",
+        "encoded": "*%20Safely%20clicks%20on%20a%20WebElement%20after%20waiting%20for%20it%20to%20be%20clickable.",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "3fe0be",
+        "hash": "27d13d47",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "3fe0be",
+        "hash": "f0c4ea68",
+        "encoded": "*%20@param%20element%20WebElement%20to%20click",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "3fe0be",
+        "hash": "1ea6b77b",
+        "encoded": "*%20@throws%20TimeoutException%20if%20element%20is%20not%20clickable%20within%20timeout",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "3fe0be",
+        "hash": "2ed3f9b0",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "3fe0be",
+        "hash": "483059ca",
+        "encoded": "public%20void%20clickWhenReady(final%20WebElement%20element)%20%7B",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "3fe0be",
+        "hash": "54f3d8d4",
+        "encoded": "Objects.requireNonNull(element,%20%22WebElement%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "3fe0be",
+        "hash": "c27dcb94",
+        "encoded": "wait.until(ExpectedConditions.elementToBeClickable(element));",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "3fe0be",
+        "hash": "cee37042",
+        "encoded": "element.click();",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "3fe0be",
+        "hash": "79409de0",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "3fe0be",
+        "hash": "0eb4d061",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "3fe0be",
+        "hash": "43f3ab96",
+        "encoded": "*%20Clicks%20element%20using%20JavaScript%20executor.",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "3fe0be",
+        "hash": "d64c7588",
+        "encoded": "*%20Useful%20when%20normal%20click%20doesn't%20work%20due%20to%20overlapping%20elements.",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "3fe0be",
+        "hash": "596716d6",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "3fe0be",
+        "hash": "f1ce4b5b",
+        "encoded": "*%20@param%20locator%20element%20locator",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "3fe0be",
+        "hash": "f555fe12",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "3fe0be",
+        "hash": "5ccb0cef",
+        "encoded": "public%20void%20clickUsingJavaScript(final%20By%20locator)%20%7B",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "3fe0be",
+        "hash": "ed7f815d",
+        "encoded": "final%20WebElement%20element%20=%20waitForElementPresent(locator);",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "3fe0be",
+        "hash": "d4235c2b",
+        "encoded": "final%20JavascriptExecutor%20jsExecutor%20=%20(JavascriptExecutor)%20driver;",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "3fe0be",
+        "hash": "df852a5c",
+        "encoded": "jsExecutor.executeScript(%22arguments%5B0%5D.click();%22,%20element);",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "3fe0be",
+        "hash": "d750d26f",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "3fe0be",
+        "hash": "713d3843",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "3fe0be",
+        "hash": "2bf30342",
+        "encoded": "*%20Safely%20enters%20text%20in%20an%20input%20field%20after%20clearing%20existing%20content.",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "3fe0be",
+        "hash": "3c461e4d",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "3fe0be",
+        "hash": "08231cac",
+        "encoded": "*%20@param%20locator%20element%20locator",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "3fe0be",
+        "hash": "fec46ef1",
+        "encoded": "*%20@param%20text%20text%20to%20enter",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "3fe0be",
+        "hash": "c9b3dc1a",
+        "encoded": "*%20@throws%20TimeoutException%20if%20element%20is%20not%20visible%20within%20timeout",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "3fe0be",
+        "hash": "71e6f43e",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "3fe0be",
+        "hash": "5d186e8c",
+        "encoded": "public%20void%20enterText(final%20By%20locator,%20final%20String%20text)%20%7B",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "3fe0be",
+        "hash": "b1c5ca24",
+        "encoded": "Objects.requireNonNull(text,%20%22Text%20to%20enter%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "3fe0be",
+        "hash": "692ed6f4",
+        "encoded": "final%20WebElement%20element%20=%20waitForElementVisible(locator);",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "3fe0be",
+        "hash": "172a8c9a",
+        "encoded": "element.clear();",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "3fe0be",
+        "hash": "9b33c5ea",
+        "encoded": "element.sendKeys(text);",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "3fe0be",
+        "hash": "74f7c40c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "3fe0be",
+        "hash": "60ef4735",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "3fe0be",
+        "hash": "630c00d8",
+        "encoded": "*%20Safely%20enters%20text%20in%20a%20WebElement%20after%20clearing%20existing%20content.",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "3fe0be",
+        "hash": "5ef2d49d",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "3fe0be",
+        "hash": "f1cb7808",
+        "encoded": "*%20@param%20element%20WebElement%20to%20enter%20text",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "3fe0be",
+        "hash": "a72cfbec",
+        "encoded": "*%20@param%20text%20text%20to%20enter",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "3fe0be",
+        "hash": "fcf56963",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "3fe0be",
+        "hash": "7efd394b",
+        "encoded": "public%20void%20enterText(final%20WebElement%20element,%20final%20String%20text)%20%7B",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "3fe0be",
+        "hash": "5b01006c",
+        "encoded": "Objects.requireNonNull(element,%20%22WebElement%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "3fe0be",
+        "hash": "53404387",
+        "encoded": "Objects.requireNonNull(text,%20%22Text%20to%20enter%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "3fe0be",
+        "hash": "b13abaef",
+        "encoded": "wait.until(ExpectedConditions.visibilityOf(element));",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "3fe0be",
+        "hash": "376b9ef5",
+        "encoded": "element.clear();",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "3fe0be",
+        "hash": "53c5b85c",
+        "encoded": "element.sendKeys(text);",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "3fe0be",
+        "hash": "1b2fde43",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "3fe0be",
+        "hash": "99299884",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "3fe0be",
+        "hash": "5c0072fa",
+        "encoded": "*%20Gets%20text%20from%20an%20element%20after%20waiting%20for%20it%20to%20be%20visible.",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "3fe0be",
+        "hash": "3c0fe350",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "3fe0be",
+        "hash": "eac07674",
+        "encoded": "*%20@param%20locator%20element%20locator",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "3fe0be",
+        "hash": "4591a6b8",
+        "encoded": "*%20@return%20element%20text",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "3fe0be",
+        "hash": "258d07b8",
+        "encoded": "*%20@throws%20TimeoutException%20if%20element%20is%20not%20visible%20within%20timeout",
+        "prevChunkIds": []
+      },
+      "150": {
+        "chunkId": "3fe0be",
+        "hash": "4bcf1620",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "3fe0be",
+        "hash": "8ffff926",
+        "encoded": "public%20String%20getText(final%20By%20locator)%20%7B",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "3fe0be",
+        "hash": "47aa6095",
+        "encoded": "final%20WebElement%20element%20=%20waitForElementVisible(locator);",
+        "prevChunkIds": []
+      },
+      "153": {
+        "chunkId": "3fe0be",
+        "hash": "a157877b",
+        "encoded": "return%20element.getText().trim();",
+        "prevChunkIds": []
+      },
+      "154": {
+        "chunkId": "3fe0be",
+        "hash": "dbb55d46",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "156": {
+        "chunkId": "3fe0be",
+        "hash": "139c1178",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "157": {
+        "chunkId": "3fe0be",
+        "hash": "0e2b1c56",
+        "encoded": "*%20Gets%20attribute%20value%20from%20an%20element%20after%20waiting%20for%20it%20to%20be%20present.",
+        "prevChunkIds": []
+      },
+      "158": {
+        "chunkId": "3fe0be",
+        "hash": "612fc57e",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "159": {
+        "chunkId": "3fe0be",
+        "hash": "50795dd5",
+        "encoded": "*%20@param%20locator%20element%20locator",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "3fe0be",
+        "hash": "a2a782f1",
+        "encoded": "*%20@param%20attributeName%20attribute%20name",
+        "prevChunkIds": []
+      },
+      "161": {
+        "chunkId": "3fe0be",
+        "hash": "1867fd70",
+        "encoded": "*%20@return%20attribute%20value",
+        "prevChunkIds": []
+      },
+      "162": {
+        "chunkId": "3fe0be",
+        "hash": "f37685c8",
+        "encoded": "*%20@throws%20TimeoutException%20if%20element%20is%20not%20present%20within%20timeout",
+        "prevChunkIds": []
+      },
+      "163": {
+        "chunkId": "3fe0be",
+        "hash": "f0ce86bc",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "164": {
+        "chunkId": "3fe0be",
+        "hash": "9990f970",
+        "encoded": "public%20String%20getAttribute(final%20By%20locator,%20final%20String%20attributeName)%20%7B",
+        "prevChunkIds": []
+      },
+      "165": {
+        "chunkId": "3fe0be",
+        "hash": "a46fa178",
+        "encoded": "Objects.requireNonNull(attributeName,%20%22Attribute%20name%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "166": {
+        "chunkId": "3fe0be",
+        "hash": "fddb3898",
+        "encoded": "final%20WebElement%20element%20=%20waitForElementPresent(locator);",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "3fe0be",
+        "hash": "02b8fd79",
+        "encoded": "return%20element.getAttribute(attributeName);",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "3fe0be",
+        "hash": "d5691714",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "170": {
+        "chunkId": "3fe0be",
+        "hash": "51c21b53",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "3fe0be",
+        "hash": "0c757759",
+        "encoded": "*%20Selects%20dropdown%20option%20by%20visible%20text.",
+        "prevChunkIds": []
+      },
+      "172": {
+        "chunkId": "3fe0be",
+        "hash": "78049211",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "173": {
+        "chunkId": "3fe0be",
+        "hash": "8d91143c",
+        "encoded": "*%20@param%20locator%20dropdown%20element%20locator",
+        "prevChunkIds": []
+      },
+      "174": {
+        "chunkId": "3fe0be",
+        "hash": "75da5f82",
+        "encoded": "*%20@param%20visibleText%20text%20to%20select",
+        "prevChunkIds": []
+      },
+      "175": {
+        "chunkId": "3fe0be",
+        "hash": "30a7d982",
+        "encoded": "*%20@throws%20TimeoutException%20if%20dropdown%20is%20not%20visible%20within%20timeout",
+        "prevChunkIds": []
+      },
+      "176": {
+        "chunkId": "3fe0be",
+        "hash": "cc0dae37",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "3fe0be",
+        "hash": "60b6f25f",
+        "encoded": "public%20void%20selectByVisibleText(final%20By%20locator,%20final%20String%20visibleText)%20%7B",
+        "prevChunkIds": []
+      },
+      "178": {
+        "chunkId": "3fe0be",
+        "hash": "60ac4d52",
+        "encoded": "Objects.requireNonNull(visibleText,%20%22Visible%20text%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "179": {
+        "chunkId": "3fe0be",
+        "hash": "8983572c",
+        "encoded": "final%20WebElement%20dropdown%20=%20waitForElementVisible(locator);",
+        "prevChunkIds": []
+      },
+      "180": {
+        "chunkId": "3fe0be",
+        "hash": "fa253f0d",
+        "encoded": "final%20Select%20select%20=%20new%20Select(dropdown);",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "3fe0be",
+        "hash": "ca2a28b5",
+        "encoded": "select.selectByVisibleText(visibleText);",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "3fe0be",
+        "hash": "ad066da5",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "184": {
+        "chunkId": "3fe0be",
+        "hash": "62214b41",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "3fe0be",
+        "hash": "891c91f2",
+        "encoded": "*%20Selects%20dropdown%20option%20by%20value.",
+        "prevChunkIds": []
+      },
+      "186": {
+        "chunkId": "3fe0be",
+        "hash": "107ce6fd",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "3fe0be",
+        "hash": "4bf384d6",
+        "encoded": "*%20@param%20locator%20dropdown%20element%20locator",
+        "prevChunkIds": []
+      },
+      "188": {
+        "chunkId": "3fe0be",
+        "hash": "daef6e25",
+        "encoded": "*%20@param%20value%20value%20to%20select",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "3fe0be",
+        "hash": "00d542f1",
+        "encoded": "*%20@throws%20TimeoutException%20if%20dropdown%20is%20not%20visible%20within%20timeout",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "3fe0be",
+        "hash": "12991a20",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "3fe0be",
+        "hash": "6ff09ee1",
+        "encoded": "public%20void%20selectByValue(final%20By%20locator,%20final%20String%20value)%20%7B",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "3fe0be",
+        "hash": "a3262783",
+        "encoded": "Objects.requireNonNull(value,%20%22Value%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "193": {
+        "chunkId": "3fe0be",
+        "hash": "d92e8e5f",
+        "encoded": "final%20WebElement%20dropdown%20=%20waitForElementVisible(locator);",
+        "prevChunkIds": []
+      },
+      "194": {
+        "chunkId": "3fe0be",
+        "hash": "ef508610",
+        "encoded": "final%20Select%20select%20=%20new%20Select(dropdown);",
+        "prevChunkIds": []
+      },
+      "195": {
+        "chunkId": "3fe0be",
+        "hash": "5f266194",
+        "encoded": "select.selectByValue(value);",
+        "prevChunkIds": []
+      },
+      "196": {
+        "chunkId": "3fe0be",
+        "hash": "990329ab",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "3fe0be",
+        "hash": "6cca99d2",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "3fe0be",
+        "hash": "9e34b5d6",
+        "encoded": "*%20Selects%20dropdown%20option%20by%20index.",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "3fe0be",
+        "hash": "71019e26",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "3fe0be",
+        "hash": "4761021c",
+        "encoded": "*%20@param%20locator%20dropdown%20element%20locator",
+        "prevChunkIds": []
+      },
+      "202": {
+        "chunkId": "3fe0be",
+        "hash": "47cb8943",
+        "encoded": "*%20@param%20index%20index%20to%20select%20(0-based)",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "3fe0be",
+        "hash": "0782bfc0",
+        "encoded": "*%20@throws%20TimeoutException%20if%20dropdown%20is%20not%20visible%20within%20timeout",
+        "prevChunkIds": []
+      },
+      "204": {
+        "chunkId": "3fe0be",
+        "hash": "497e52a9",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "205": {
+        "chunkId": "3fe0be",
+        "hash": "a82bb3c8",
+        "encoded": "public%20void%20selectByIndex(final%20By%20locator,%20final%20int%20index)%20%7B",
+        "prevChunkIds": []
+      },
+      "206": {
+        "chunkId": "3fe0be",
+        "hash": "d6ed54e0",
+        "encoded": "final%20WebElement%20dropdown%20=%20waitForElementVisible(locator);",
+        "prevChunkIds": []
+      },
+      "207": {
+        "chunkId": "3fe0be",
+        "hash": "a60c2f09",
+        "encoded": "final%20Select%20select%20=%20new%20Select(dropdown);",
+        "prevChunkIds": []
+      },
+      "208": {
+        "chunkId": "3fe0be",
+        "hash": "bed9a14c",
+        "encoded": "select.selectByIndex(index);",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "3fe0be",
+        "hash": "6f114cf9",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "211": {
+        "chunkId": "3fe0be",
+        "hash": "acb4c081",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "212": {
+        "chunkId": "3fe0be",
+        "hash": "f534f3be",
+        "encoded": "*%20Gets%20selected%20option%20text%20from%20dropdown.",
+        "prevChunkIds": []
+      },
+      "213": {
+        "chunkId": "3fe0be",
+        "hash": "97ec3b19",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "214": {
+        "chunkId": "3fe0be",
+        "hash": "3cdf5636",
+        "encoded": "*%20@param%20locator%20dropdown%20element%20locator",
+        "prevChunkIds": []
+      },
+      "215": {
+        "chunkId": "3fe0be",
+        "hash": "385be221",
+        "encoded": "*%20@return%20selected%20option%20text",
+        "prevChunkIds": []
+      },
+      "216": {
+        "chunkId": "3fe0be",
+        "hash": "b6d51f0f",
+        "encoded": "*%20@throws%20TimeoutException%20if%20dropdown%20is%20not%20visible%20within%20timeout",
+        "prevChunkIds": []
+      },
+      "217": {
+        "chunkId": "3fe0be",
+        "hash": "124cd375",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "218": {
+        "chunkId": "3fe0be",
+        "hash": "6e5996d4",
+        "encoded": "public%20String%20getSelectedOptionText(final%20By%20locator)%20%7B",
+        "prevChunkIds": []
+      },
+      "219": {
+        "chunkId": "3fe0be",
+        "hash": "0dfa96a8",
+        "encoded": "final%20WebElement%20dropdown%20=%20waitForElementVisible(locator);",
+        "prevChunkIds": []
+      },
+      "220": {
+        "chunkId": "3fe0be",
+        "hash": "c708d5b7",
+        "encoded": "final%20Select%20select%20=%20new%20Select(dropdown);",
+        "prevChunkIds": []
+      },
+      "221": {
+        "chunkId": "3fe0be",
+        "hash": "0bcd54b6",
+        "encoded": "return%20select.getFirstSelectedOption().getText();",
+        "prevChunkIds": []
+      },
+      "222": {
+        "chunkId": "3fe0be",
+        "hash": "0a685fe7",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "224": {
+        "chunkId": "3fe0be",
+        "hash": "32a36971",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "225": {
+        "chunkId": "3fe0be",
+        "hash": "ce105093",
+        "encoded": "*%20Checks%20if%20element%20is%20displayed.",
+        "prevChunkIds": []
+      },
+      "226": {
+        "chunkId": "3fe0be",
+        "hash": "e9b73c3f",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "227": {
+        "chunkId": "3fe0be",
+        "hash": "9576768f",
+        "encoded": "*%20@param%20locator%20element%20locator",
+        "prevChunkIds": []
+      },
+      "228": {
+        "chunkId": "3fe0be",
+        "hash": "2b6af6af",
+        "encoded": "*%20@return%20true%20if%20element%20is%20displayed,%20false%20otherwise",
+        "prevChunkIds": []
+      },
+      "229": {
+        "chunkId": "3fe0be",
+        "hash": "1fda39eb",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "230": {
+        "chunkId": "3fe0be",
+        "hash": "a09adcc7",
+        "encoded": "public%20boolean%20isElementDisplayed(final%20By%20locator)%20%7B",
+        "prevChunkIds": []
+      },
+      "231": {
+        "chunkId": "3fe0be",
+        "hash": "53c4d818",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "232": {
+        "chunkId": "3fe0be",
+        "hash": "ba980122",
+        "encoded": "final%20WebElement%20element%20=%20driver.findElement(locator);",
+        "prevChunkIds": []
+      },
+      "233": {
+        "chunkId": "3fe0be",
+        "hash": "a1dc4ecd",
+        "encoded": "return%20element.isDisplayed();",
+        "prevChunkIds": []
+      },
+      "234": {
+        "chunkId": "3fe0be",
+        "hash": "3dcd71fb",
+        "encoded": "%7D%20catch%20(NoSuchElementException%20%7C%20StaleElementReferenceException%20e)%20%7B",
+        "prevChunkIds": []
+      },
+      "235": {
+        "chunkId": "3fe0be",
+        "hash": "4b26e7ac",
+        "encoded": "return%20false;",
+        "prevChunkIds": []
+      },
+      "236": {
+        "chunkId": "3fe0be",
+        "hash": "0c95109b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "237": {
+        "chunkId": "3fe0be",
+        "hash": "58b80ca9",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "239": {
+        "chunkId": "3fe0be",
+        "hash": "e918a087",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "240": {
+        "chunkId": "3fe0be",
+        "hash": "178b190d",
+        "encoded": "*%20Checks%20if%20element%20is%20enabled.",
+        "prevChunkIds": []
+      },
+      "241": {
+        "chunkId": "3fe0be",
+        "hash": "4b645e6b",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "242": {
+        "chunkId": "3fe0be",
+        "hash": "12d98240",
+        "encoded": "*%20@param%20locator%20element%20locator",
+        "prevChunkIds": []
+      },
+      "243": {
+        "chunkId": "3fe0be",
+        "hash": "afb1536c",
+        "encoded": "*%20@return%20true%20if%20element%20is%20enabled,%20false%20otherwise",
+        "prevChunkIds": []
+      },
+      "244": {
+        "chunkId": "3fe0be",
+        "hash": "99a2c485",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "245": {
+        "chunkId": "3fe0be",
+        "hash": "fc44178a",
+        "encoded": "public%20boolean%20isElementEnabled(final%20By%20locator)%20%7B",
+        "prevChunkIds": []
+      },
+      "246": {
+        "chunkId": "3fe0be",
+        "hash": "2ef25081",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "247": {
+        "chunkId": "3fe0be",
+        "hash": "0896cfcf",
+        "encoded": "final%20WebElement%20element%20=%20waitForElementPresent(locator);",
+        "prevChunkIds": []
+      },
+      "248": {
+        "chunkId": "3fe0be",
+        "hash": "3abdb8cf",
+        "encoded": "return%20element.isEnabled();",
+        "prevChunkIds": []
+      },
+      "249": {
+        "chunkId": "3fe0be",
+        "hash": "2e554d06",
+        "encoded": "%7D%20catch%20(TimeoutException%20e)%20%7B",
+        "prevChunkIds": []
+      },
+      "250": {
+        "chunkId": "3fe0be",
+        "hash": "7309def1",
+        "encoded": "return%20false;",
+        "prevChunkIds": []
+      },
+      "251": {
+        "chunkId": "3fe0be",
+        "hash": "69fb85ba",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "252": {
+        "chunkId": "3fe0be",
+        "hash": "7ac490fc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "254": {
+        "chunkId": "3fe0be",
+        "hash": "94fd679e",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "255": {
+        "chunkId": "3fe0be",
+        "hash": "f1776b2b",
+        "encoded": "*%20Waits%20for%20element%20to%20disappear%20from%20the%20page.",
+        "prevChunkIds": []
+      },
+      "256": {
+        "chunkId": "3fe0be",
+        "hash": "ea82b205",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "257": {
+        "chunkId": "3fe0be",
+        "hash": "6783c997",
+        "encoded": "*%20@param%20locator%20element%20locator",
+        "prevChunkIds": []
+      },
+      "258": {
+        "chunkId": "3fe0be",
+        "hash": "d0d4d16e",
+        "encoded": "*%20@return%20true%20if%20element%20disappears%20within%20timeout,%20false%20otherwise",
+        "prevChunkIds": []
+      },
+      "259": {
+        "chunkId": "3fe0be",
+        "hash": "d0b6f95d",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "260": {
+        "chunkId": "3fe0be",
+        "hash": "3c53436c",
+        "encoded": "public%20boolean%20waitForElementToDisappear(final%20By%20locator)%20%7B",
+        "prevChunkIds": []
+      },
+      "261": {
+        "chunkId": "3fe0be",
+        "hash": "793ac67b",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "262": {
+        "chunkId": "3fe0be",
+        "hash": "38c4401a",
+        "encoded": "return%20wait.until(ExpectedConditions.invisibilityOfElementLocated(locator));",
+        "prevChunkIds": []
+      },
+      "263": {
+        "chunkId": "3fe0be",
+        "hash": "3baabe7c",
+        "encoded": "%7D%20catch%20(TimeoutException%20e)%20%7B",
+        "prevChunkIds": []
+      },
+      "264": {
+        "chunkId": "3fe0be",
+        "hash": "ac7f35f3",
+        "encoded": "return%20false;",
+        "prevChunkIds": []
+      },
+      "265": {
+        "chunkId": "3fe0be",
+        "hash": "2b3722a1",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "266": {
+        "chunkId": "3fe0be",
+        "hash": "f9e5f5b0",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "268": {
+        "chunkId": "3fe0be",
+        "hash": "5b4cca91",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "269": {
+        "chunkId": "3fe0be",
+        "hash": "7e509b11",
+        "encoded": "*%20Scrolls%20to%20element%20using%20JavaScript.",
+        "prevChunkIds": []
+      },
+      "270": {
+        "chunkId": "3fe0be",
+        "hash": "5d843d23",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "271": {
+        "chunkId": "3fe0be",
+        "hash": "354a123d",
+        "encoded": "*%20@param%20locator%20element%20locator",
+        "prevChunkIds": []
+      },
+      "272": {
+        "chunkId": "3fe0be",
+        "hash": "796718ce",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "273": {
+        "chunkId": "3fe0be",
+        "hash": "5bc760aa",
+        "encoded": "public%20void%20scrollToElement(final%20By%20locator)%20%7B",
+        "prevChunkIds": []
+      },
+      "274": {
+        "chunkId": "3fe0be",
+        "hash": "b29ddcb6",
+        "encoded": "final%20WebElement%20element%20=%20waitForElementPresent(locator);",
+        "prevChunkIds": []
+      },
+      "275": {
+        "chunkId": "3fe0be",
+        "hash": "abff42bf",
+        "encoded": "final%20JavascriptExecutor%20jsExecutor%20=%20(JavascriptExecutor)%20driver;",
+        "prevChunkIds": []
+      },
+      "276": {
+        "chunkId": "3fe0be",
+        "hash": "2e42a104",
+        "encoded": "jsExecutor.executeScript(%22arguments%5B0%5D.scrollIntoView(true);%22,%20element);",
+        "prevChunkIds": []
+      },
+      "277": {
+        "chunkId": "3fe0be",
+        "hash": "c663f07c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "279": {
+        "chunkId": "3fe0be",
+        "hash": "c121bcf1",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "280": {
+        "chunkId": "3fe0be",
+        "hash": "4aeb7974",
+        "encoded": "*%20Hovers%20over%20an%20element.",
+        "prevChunkIds": []
+      },
+      "281": {
+        "chunkId": "3fe0be",
+        "hash": "1023a957",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "282": {
+        "chunkId": "3fe0be",
+        "hash": "541b8c8c",
+        "encoded": "*%20@param%20locator%20element%20locator",
+        "prevChunkIds": []
+      },
+      "283": {
+        "chunkId": "3fe0be",
+        "hash": "31a60971",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "284": {
+        "chunkId": "3fe0be",
+        "hash": "60c7b024",
+        "encoded": "public%20void%20hoverOverElement(final%20By%20locator)%20%7B",
+        "prevChunkIds": []
+      },
+      "285": {
+        "chunkId": "3fe0be",
+        "hash": "8e58efda",
+        "encoded": "final%20WebElement%20element%20=%20waitForElementVisible(locator);",
+        "prevChunkIds": []
+      },
+      "286": {
+        "chunkId": "3fe0be",
+        "hash": "846ea2b0",
+        "encoded": "final%20org.openqa.selenium.interactions.Actions%20actions%20=%20new%20org.openqa.selenium.interactions.Actions(driver);",
+        "prevChunkIds": []
+      },
+      "287": {
+        "chunkId": "3fe0be",
+        "hash": "11aa16f7",
+        "encoded": "actions.moveToElement(element).perform();",
+        "prevChunkIds": []
+      },
+      "288": {
+        "chunkId": "3fe0be",
+        "hash": "bf9641d2",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "290": {
+        "chunkId": "3fe0be",
+        "hash": "fa7e3461",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "291": {
+        "chunkId": "3fe0be",
+        "hash": "c8933a71",
+        "encoded": "*%20Double%20clicks%20on%20an%20element.",
+        "prevChunkIds": []
+      },
+      "292": {
+        "chunkId": "3fe0be",
+        "hash": "f5f3c0a5",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "293": {
+        "chunkId": "3fe0be",
+        "hash": "5d0b794b",
+        "encoded": "*%20@param%20locator%20element%20locator",
+        "prevChunkIds": []
+      },
+      "294": {
+        "chunkId": "3fe0be",
+        "hash": "76a83cf9",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "295": {
+        "chunkId": "3fe0be",
+        "hash": "2e62a451",
+        "encoded": "public%20void%20doubleClick(final%20By%20locator)%20%7B",
+        "prevChunkIds": []
+      },
+      "296": {
+        "chunkId": "3fe0be",
+        "hash": "12afb211",
+        "encoded": "final%20WebElement%20element%20=%20waitForElementClickable(locator);",
+        "prevChunkIds": []
+      },
+      "297": {
+        "chunkId": "3fe0be",
+        "hash": "182f5777",
+        "encoded": "final%20org.openqa.selenium.interactions.Actions%20actions%20=%20new%20org.openqa.selenium.interactions.Actions(driver);",
+        "prevChunkIds": []
+      },
+      "298": {
+        "chunkId": "3fe0be",
+        "hash": "fd99bdb3",
+        "encoded": "actions.doubleClick(element).perform();",
+        "prevChunkIds": []
+      },
+      "299": {
+        "chunkId": "3fe0be",
+        "hash": "567d4637",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "301": {
+        "chunkId": "3fe0be",
+        "hash": "8eedf37f",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "302": {
+        "chunkId": "3fe0be",
+        "hash": "ddc777c4",
+        "encoded": "*%20Right%20clicks%20on%20an%20element.",
+        "prevChunkIds": []
+      },
+      "303": {
+        "chunkId": "3fe0be",
+        "hash": "130028a5",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "304": {
+        "chunkId": "3fe0be",
+        "hash": "33c6624a",
+        "encoded": "*%20@param%20locator%20element%20locator",
+        "prevChunkIds": []
+      },
+      "305": {
+        "chunkId": "3fe0be",
+        "hash": "7026700a",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "306": {
+        "chunkId": "3fe0be",
+        "hash": "da590a41",
+        "encoded": "public%20void%20rightClick(final%20By%20locator)%20%7B",
+        "prevChunkIds": []
+      },
+      "307": {
+        "chunkId": "3fe0be",
+        "hash": "1cd90a4a",
+        "encoded": "final%20WebElement%20element%20=%20waitForElementClickable(locator);",
+        "prevChunkIds": []
+      },
+      "308": {
+        "chunkId": "3fe0be",
+        "hash": "6ab634cc",
+        "encoded": "final%20org.openqa.selenium.interactions.Actions%20actions%20=%20new%20org.openqa.selenium.interactions.Actions(driver);",
+        "prevChunkIds": []
+      },
+      "309": {
+        "chunkId": "3fe0be",
+        "hash": "231a0472",
+        "encoded": "actions.contextClick(element).perform();",
+        "prevChunkIds": []
+      },
+      "310": {
+        "chunkId": "3fe0be",
+        "hash": "b19573d5",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "311": {
+        "chunkId": "3fe0be",
+        "hash": "972a0b71",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

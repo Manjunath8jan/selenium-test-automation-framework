@@ -1,0 +1,805 @@
+{
+  "src\\main\\java\\com\\example\\utils\\LoggingUtils.java": {
+    "filename": "LoggingUtils.java",
+    "path": "src\\main\\java\\com\\example\\utils\\LoggingUtils.java",
+    "version": "1.1",
+    "chunks": {
+      "c1a014": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771484094,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "caa5aab1",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "c1a014",
+        "hash": "6f3dc870",
+        "encoded": "package%20com.example.utils;",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "c1a014",
+        "hash": "8a37030e",
+        "encoded": "import%20java.time.LocalDateTime;",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "c1a014",
+        "hash": "1a68c189",
+        "encoded": "import%20java.time.format.DateTimeFormatter;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "c1a014",
+        "hash": "a9b81518",
+        "encoded": "import%20java.util.Objects;",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "c1a014",
+        "hash": "692dab65",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "c1a014",
+        "hash": "6f452a94",
+        "encoded": "*%20LoggingUtils%20class%20provides%20centralized%20logging%20functionality%20for%20the%20test%20framework.",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "c1a014",
+        "hash": "8389f80b",
+        "encoded": "*%20This%20utility%20class%20standardizes%20logging%20across%20the%20framework%20with%20different%20log%20levels.",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "c1a014",
+        "hash": "23d824e1",
+        "encoded": "*%20Supports%20structured%20logging%20with%20timestamps%20and%20categorization.",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "c1a014",
+        "hash": "f398d74c",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "c1a014",
+        "hash": "b49398f2",
+        "encoded": "public%20final%20class%20LoggingUtils%20%7B",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "c1a014",
+        "hash": "9c2b5303",
+        "encoded": "private%20static%20final%20DateTimeFormatter%20TIMESTAMP_FORMAT%20=%20DateTimeFormatter.ofPattern(%22yyyy-MM-dd%20HH:mm:ss.SSS%22);",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "c1a014",
+        "hash": "8dc5ece2",
+        "encoded": "private%20static%20final%20String%20LOG_FORMAT%20=%20%22%5B%25s%5D%20%5B%25s%5D%20%5B%25s%5D%20%25s%22;",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "c1a014",
+        "hash": "a4d4f7c2",
+        "encoded": "public%20enum%20LogLevel%20%7B",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "c1a014",
+        "hash": "822359c2",
+        "encoded": "INFO,%20DEBUG,%20WARN,%20ERROR",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "c1a014",
+        "hash": "76477189",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "c1a014",
+        "hash": "1fbc648f",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "c1a014",
+        "hash": "56cedafc",
+        "encoded": "*%20Private%20constructor%20to%20prevent%20instantiation.",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "c1a014",
+        "hash": "cc674971",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "c1a014",
+        "hash": "70cb637b",
+        "encoded": "private%20LoggingUtils()%20%7B",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "c1a014",
+        "hash": "18014e03",
+        "encoded": "//%20Utility%20class",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "c1a014",
+        "hash": "71870443",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "c1a014",
+        "hash": "f1583e66",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "c1a014",
+        "hash": "2792fb0c",
+        "encoded": "*%20Logs%20an%20info%20message.",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "c1a014",
+        "hash": "cd6e4789",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "c1a014",
+        "hash": "d8c1f7bf",
+        "encoded": "*%20@param%20category%20log%20category%20(e.g.,%20%22TEST%22,%20%22API%22,%20%22UI%22)",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "c1a014",
+        "hash": "2bb88dc6",
+        "encoded": "*%20@param%20message%20log%20message",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "c1a014",
+        "hash": "c26d7e8c",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "c1a014",
+        "hash": "4726ea7d",
+        "encoded": "public%20static%20void%20info(final%20String%20category,%20final%20String%20message)%20%7B",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "c1a014",
+        "hash": "9eb5bb80",
+        "encoded": "log(LogLevel.INFO,%20category,%20message);",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "c1a014",
+        "hash": "b8d59d8e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "c1a014",
+        "hash": "391bbb81",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "c1a014",
+        "hash": "0e245284",
+        "encoded": "*%20Logs%20a%20debug%20message.",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "c1a014",
+        "hash": "e94ae04d",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "c1a014",
+        "hash": "482735ef",
+        "encoded": "*%20@param%20category%20log%20category",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "c1a014",
+        "hash": "e6debb61",
+        "encoded": "*%20@param%20message%20log%20message",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "c1a014",
+        "hash": "ac7fba9c",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "c1a014",
+        "hash": "8e48c115",
+        "encoded": "public%20static%20void%20debug(final%20String%20category,%20final%20String%20message)%20%7B",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "c1a014",
+        "hash": "1acde691",
+        "encoded": "log(LogLevel.DEBUG,%20category,%20message);",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "c1a014",
+        "hash": "5046e502",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "c1a014",
+        "hash": "fe10bc0c",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "c1a014",
+        "hash": "1951d695",
+        "encoded": "*%20Logs%20a%20warning%20message.",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "c1a014",
+        "hash": "e6366ea3",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "c1a014",
+        "hash": "7e66fe9b",
+        "encoded": "*%20@param%20category%20log%20category",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "c1a014",
+        "hash": "22f010ce",
+        "encoded": "*%20@param%20message%20log%20message",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "c1a014",
+        "hash": "7e4503c1",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "c1a014",
+        "hash": "14fe03c7",
+        "encoded": "public%20static%20void%20warn(final%20String%20category,%20final%20String%20message)%20%7B",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "c1a014",
+        "hash": "f46ac6b1",
+        "encoded": "log(LogLevel.WARN,%20category,%20message);",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "c1a014",
+        "hash": "5c9d24d4",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "c1a014",
+        "hash": "6f323754",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "c1a014",
+        "hash": "648772cc",
+        "encoded": "*%20Logs%20an%20error%20message.",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "c1a014",
+        "hash": "b4277bf5",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "c1a014",
+        "hash": "dfde1dec",
+        "encoded": "*%20@param%20category%20log%20category",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "c1a014",
+        "hash": "d2efdcdb",
+        "encoded": "*%20@param%20message%20log%20message",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "c1a014",
+        "hash": "b3751ff8",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "c1a014",
+        "hash": "268417cf",
+        "encoded": "public%20static%20void%20error(final%20String%20category,%20final%20String%20message)%20%7B",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "c1a014",
+        "hash": "5dcf7cae",
+        "encoded": "log(LogLevel.ERROR,%20category,%20message);",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "c1a014",
+        "hash": "48dc6fe2",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "c1a014",
+        "hash": "731c559b",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "c1a014",
+        "hash": "045aa617",
+        "encoded": "*%20Logs%20an%20error%20message%20with%20exception.",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "c1a014",
+        "hash": "2051fcfc",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "c1a014",
+        "hash": "e37a3b00",
+        "encoded": "*%20@param%20category%20log%20category",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "c1a014",
+        "hash": "755bed98",
+        "encoded": "*%20@param%20message%20log%20message",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "c1a014",
+        "hash": "f1bc7b0d",
+        "encoded": "*%20@param%20throwable%20exception%20to%20log",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "c1a014",
+        "hash": "b8b760f8",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "c1a014",
+        "hash": "f1a6b775",
+        "encoded": "public%20static%20void%20error(final%20String%20category,%20final%20String%20message,%20final%20Throwable%20throwable)%20%7B",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "c1a014",
+        "hash": "af7e8acc",
+        "encoded": "log(LogLevel.ERROR,%20category,%20message%20+%20%22%20-%20Exception:%20%22%20+%20throwable.getMessage());",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "c1a014",
+        "hash": "a1e3d481",
+        "encoded": "throwable.printStackTrace();",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "c1a014",
+        "hash": "88f18366",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "c1a014",
+        "hash": "1439656b",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "c1a014",
+        "hash": "3761b280",
+        "encoded": "*%20Core%20logging%20method.",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "c1a014",
+        "hash": "fb2c96ac",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "c1a014",
+        "hash": "51acecae",
+        "encoded": "*%20@param%20level%20log%20level",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "c1a014",
+        "hash": "a252e387",
+        "encoded": "*%20@param%20category%20log%20category",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "c1a014",
+        "hash": "03c7ed23",
+        "encoded": "*%20@param%20message%20log%20message",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "c1a014",
+        "hash": "268bf65a",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "c1a014",
+        "hash": "bf5f704b",
+        "encoded": "private%20static%20void%20log(final%20LogLevel%20level,%20final%20String%20category,%20final%20String%20message)%20%7B",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "c1a014",
+        "hash": "7945a8a0",
+        "encoded": "Objects.requireNonNull(level,%20%22Log%20level%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "c1a014",
+        "hash": "930da026",
+        "encoded": "Objects.requireNonNull(category,%20%22Category%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "c1a014",
+        "hash": "4ba9c09b",
+        "encoded": "Objects.requireNonNull(message,%20%22Message%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "c1a014",
+        "hash": "281d6cc1",
+        "encoded": "final%20String%20timestamp%20=%20LocalDateTime.now().format(TIMESTAMP_FORMAT);",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "c1a014",
+        "hash": "2af97cb8",
+        "encoded": "final%20String%20logEntry%20=%20String.format(LOG_FORMAT,%20timestamp,%20level,%20category,%20message);",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "c1a014",
+        "hash": "1ad3e6ee",
+        "encoded": "//%20Print%20to%20console%20(can%20be%20extended%20to%20write%20to%20files)",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "c1a014",
+        "hash": "2a7e76d2",
+        "encoded": "System.out.println(logEntry);",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "c1a014",
+        "hash": "4cb4c387",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "c1a014",
+        "hash": "87fa6196",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "c1a014",
+        "hash": "fdb254db",
+        "encoded": "*%20Logs%20test%20step%20information.",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "c1a014",
+        "hash": "985767fe",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "c1a014",
+        "hash": "7bc87a63",
+        "encoded": "*%20@param%20stepDescription%20description%20of%20the%20test%20step",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "c1a014",
+        "hash": "90fc923b",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "c1a014",
+        "hash": "32cf7cd8",
+        "encoded": "public%20static%20void%20logTestStep(final%20String%20stepDescription)%20%7B",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "c1a014",
+        "hash": "edf695aa",
+        "encoded": "info(%22TEST_STEP%22,%20stepDescription);",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "c1a014",
+        "hash": "7a43bd29",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "c1a014",
+        "hash": "09438943",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "c1a014",
+        "hash": "aa0655e6",
+        "encoded": "*%20Logs%20test%20result.",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "c1a014",
+        "hash": "ff35f32a",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "c1a014",
+        "hash": "cb2e87b3",
+        "encoded": "*%20@param%20testName%20name%20of%20the%20test",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "c1a014",
+        "hash": "2c7da70a",
+        "encoded": "*%20@param%20result%20test%20result%20(PASS/FAIL)",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "c1a014",
+        "hash": "9765472e",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "c1a014",
+        "hash": "db9295e3",
+        "encoded": "public%20static%20void%20logTestResult(final%20String%20testName,%20final%20String%20result)%20%7B",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "c1a014",
+        "hash": "66fbb8e3",
+        "encoded": "info(%22TEST_RESULT%22,%20testName%20+%20%22%20-%20%22%20+%20result);",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "c1a014",
+        "hash": "d750d26f",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "c1a014",
+        "hash": "713d3843",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "c1a014",
+        "hash": "141b4974",
+        "encoded": "*%20Logs%20API%20request%20details.",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "c1a014",
+        "hash": "3c461e4d",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "c1a014",
+        "hash": "a3074e29",
+        "encoded": "*%20@param%20method%20HTTP%20method",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "c1a014",
+        "hash": "0feb0ab0",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "c1a014",
+        "hash": "7d9096ae",
+        "encoded": "*%20@param%20statusCode%20response%20status%20code",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "c1a014",
+        "hash": "71e6f43e",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "c1a014",
+        "hash": "1e0c3eda",
+        "encoded": "public%20static%20void%20logApiRequest(final%20String%20method,%20final%20String%20endpoint,%20final%20int%20statusCode)%20%7B",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "c1a014",
+        "hash": "d03476e1",
+        "encoded": "info(%22API%22,%20String.format(%22%25s%20%25s%20-%20Status:%20%25d%22,%20method,%20endpoint,%20statusCode));",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "c1a014",
+        "hash": "c4560e5f",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "c1a014",
+        "hash": "5547cf63",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "c1a014",
+        "hash": "fa15c02b",
+        "encoded": "*%20Logs%20UI%20action.",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "c1a014",
+        "hash": "2f71f898",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "c1a014",
+        "hash": "d7e237f9",
+        "encoded": "*%20@param%20action%20UI%20action%20performed",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "c1a014",
+        "hash": "cf81df69",
+        "encoded": "*%20@param%20element%20element%20description",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "c1a014",
+        "hash": "074ead2f",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "c1a014",
+        "hash": "533e4792",
+        "encoded": "public%20static%20void%20logUiAction(final%20String%20action,%20final%20String%20element)%20%7B",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "c1a014",
+        "hash": "709fe3f9",
+        "encoded": "info(%22UI%22,%20String.format(%22%25s%20on%20%25s%22,%20action,%20element));",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "c1a014",
+        "hash": "a1243e02",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "c1a014",
+        "hash": "73942890",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "c1a014",
+        "hash": "d2270f83",
+        "encoded": "*%20Logs%20configuration%20information.",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "c1a014",
+        "hash": "a82125a9",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "c1a014",
+        "hash": "6570bcf4",
+        "encoded": "*%20@param%20configKey%20configuration%20key",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "c1a014",
+        "hash": "02962bf7",
+        "encoded": "*%20@param%20configValue%20configuration%20value",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "c1a014",
+        "hash": "78e03fb5",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "c1a014",
+        "hash": "5aa2dc91",
+        "encoded": "public%20static%20void%20logConfig(final%20String%20configKey,%20final%20String%20configValue)%20%7B",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "c1a014",
+        "hash": "361e1552",
+        "encoded": "info(%22CONFIG%22,%20String.format(%22%25s%20=%20%25s%22,%20configKey,%20configValue));",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "c1a014",
+        "hash": "48cab207",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "c1a014",
+        "hash": "2d25e64b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

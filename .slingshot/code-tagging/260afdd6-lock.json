@@ -1,0 +1,709 @@
+{
+  "src\\main\\java\\com\\example\\utils\\ScreenshotUtils.java": {
+    "filename": "ScreenshotUtils.java",
+    "path": "src\\main\\java\\com\\example\\utils\\ScreenshotUtils.java",
+    "version": "1.1",
+    "chunks": {
+      "259962": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771484093,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "dfb8426a",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "259962",
+        "hash": "6f3dc870",
+        "encoded": "package%20com.example.utils;",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "259962",
+        "hash": "29c6eb97",
+        "encoded": "import%20org.apache.commons.io.FileUtils;",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "259962",
+        "hash": "554d6b25",
+        "encoded": "import%20org.openqa.selenium.OutputType;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "259962",
+        "hash": "531377f4",
+        "encoded": "import%20org.openqa.selenium.TakesScreenshot;",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "259962",
+        "hash": "3b617659",
+        "encoded": "import%20org.openqa.selenium.WebDriver;",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "259962",
+        "hash": "096df404",
+        "encoded": "import%20java.io.File;",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "259962",
+        "hash": "ffba2a99",
+        "encoded": "import%20java.io.IOException;",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "259962",
+        "hash": "aebb700a",
+        "encoded": "import%20java.time.LocalDateTime;",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "259962",
+        "hash": "c01edc91",
+        "encoded": "import%20java.time.format.DateTimeFormatter;",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "259962",
+        "hash": "eb3b839b",
+        "encoded": "import%20java.util.Objects;",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "259962",
+        "hash": "9560f07e",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "259962",
+        "hash": "786af6c9",
+        "encoded": "*%20ScreenshotUtils%20class%20provides%20utility%20methods%20for%20capturing%20and%20managing%20screenshots.",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "259962",
+        "hash": "d0b66241",
+        "encoded": "*%20This%20utility%20class%20supports%20taking%20screenshots%20on%20test%20failures%20and%20organizing%20them%20properly.",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "259962",
+        "hash": "00c6c5da",
+        "encoded": "*%20Integrates%20with%20the%20framework's%20configuration%20for%20screenshot%20paths%20and%20settings.",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "259962",
+        "hash": "fc142b2b",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "259962",
+        "hash": "9410a01e",
+        "encoded": "public%20final%20class%20ScreenshotUtils%20%7B",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "259962",
+        "hash": "118bc4ca",
+        "encoded": "private%20final%20ConfigReader%20configReader;",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "259962",
+        "hash": "854de5f9",
+        "encoded": "private%20final%20String%20screenshotPath;",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "259962",
+        "hash": "c9ebfe27",
+        "encoded": "private%20static%20final%20DateTimeFormatter%20DATE_FORMAT%20=%20DateTimeFormatter.ofPattern(%22yyyy-MM-dd_HH-mm-ss%22);",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "259962",
+        "hash": "aaf43556",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "259962",
+        "hash": "249dd565",
+        "encoded": "*%20Constructor%20initializes%20ScreenshotUtils%20with%20configuration%20settings.",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "259962",
+        "hash": "8b36099b",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "259962",
+        "hash": "1f8a8093",
+        "encoded": "public%20ScreenshotUtils()%20%7B",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "259962",
+        "hash": "496ba08a",
+        "encoded": "this.configReader%20=%20ConfigReader.getInstance();",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "259962",
+        "hash": "2e435204",
+        "encoded": "this.screenshotPath%20=%20configReader.getScreenshotPath();",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "259962",
+        "hash": "0dca7ccb",
+        "encoded": "createScreenshotDirectory();",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "259962",
+        "hash": "cfdac52c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "259962",
+        "hash": "de2fae64",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "259962",
+        "hash": "56e2c672",
+        "encoded": "*%20Creates%20screenshot%20directory%20if%20it%20doesn't%20exist.",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "259962",
+        "hash": "9358b5e7",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "259962",
+        "hash": "c3be5c97",
+        "encoded": "private%20void%20createScreenshotDirectory()%20%7B",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "259962",
+        "hash": "5d2e2e04",
+        "encoded": "final%20File%20directory%20=%20new%20File(screenshotPath);",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "259962",
+        "hash": "8a21d582",
+        "encoded": "if%20(!directory.exists())%20%7B",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "259962",
+        "hash": "83ce45a8",
+        "encoded": "directory.mkdirs();",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "259962",
+        "hash": "4771cdac",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "259962",
+        "hash": "792377b1",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "259962",
+        "hash": "6599f70a",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "259962",
+        "hash": "cdee1291",
+        "encoded": "*%20Takes%20a%20screenshot%20and%20saves%20it%20with%20a%20timestamp.",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "259962",
+        "hash": "29654f29",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "259962",
+        "hash": "ea2e9c93",
+        "encoded": "*%20@param%20driver%20WebDriver%20instance",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "259962",
+        "hash": "95b9f9e1",
+        "encoded": "*%20@param%20testName%20name%20of%20the%20test%20for%20screenshot%20naming",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "259962",
+        "hash": "2bd36b72",
+        "encoded": "*%20@return%20path%20to%20the%20saved%20screenshot",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "259962",
+        "hash": "d02f616b",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "259962",
+        "hash": "5cfd798d",
+        "encoded": "public%20String%20takeScreenshot(final%20WebDriver%20driver,%20final%20String%20testName)%20%7B",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "259962",
+        "hash": "986198b4",
+        "encoded": "Objects.requireNonNull(driver,%20%22WebDriver%20instance%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "259962",
+        "hash": "a94a9e17",
+        "encoded": "Objects.requireNonNull(testName,%20%22Test%20name%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "259962",
+        "hash": "1990c546",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "259962",
+        "hash": "2dc24e82",
+        "encoded": "final%20TakesScreenshot%20takesScreenshot%20=%20(TakesScreenshot)%20driver;",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "259962",
+        "hash": "74754c0b",
+        "encoded": "final%20File%20sourceFile%20=%20takesScreenshot.getScreenshotAs(OutputType.FILE);",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "259962",
+        "hash": "be0bdd92",
+        "encoded": "final%20String%20timestamp%20=%20LocalDateTime.now().format(DATE_FORMAT);",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "259962",
+        "hash": "eca577fb",
+        "encoded": "final%20String%20fileName%20=%20testName.replaceAll(%22%5B%5Ea-zA-Z0-9%5D%22,%20%22_%22)%20+%20%22_%22%20+%20timestamp%20+%20%22.png%22;",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "259962",
+        "hash": "75440036",
+        "encoded": "final%20File%20destinationFile%20=%20new%20File(screenshotPath,%20fileName);",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "259962",
+        "hash": "eabb2233",
+        "encoded": "FileUtils.copyFile(sourceFile,%20destinationFile);",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "259962",
+        "hash": "b51b16f7",
+        "encoded": "System.out.println(%22Screenshot%20captured:%20%22%20+%20destinationFile.getAbsolutePath());",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "259962",
+        "hash": "ba9a1f4e",
+        "encoded": "return%20destinationFile.getAbsolutePath();",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "259962",
+        "hash": "107c5ea6",
+        "encoded": "%7D%20catch%20(IOException%20e)%20%7B",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "259962",
+        "hash": "adf4bd7f",
+        "encoded": "System.err.println(%22Failed%20to%20capture%20screenshot:%20%22%20+%20e.getMessage());",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "259962",
+        "hash": "f1a74330",
+        "encoded": "throw%20new%20RuntimeException(%22Screenshot%20capture%20failed%22,%20e);",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "259962",
+        "hash": "9b4a30da",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "259962",
+        "hash": "352e9b23",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "259962",
+        "hash": "22bb1daa",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "259962",
+        "hash": "216ad90d",
+        "encoded": "*%20Takes%20a%20screenshot%20on%20test%20failure.",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "259962",
+        "hash": "95186858",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "259962",
+        "hash": "0e453325",
+        "encoded": "*%20@param%20driver%20WebDriver%20instance",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "259962",
+        "hash": "460484c2",
+        "encoded": "*%20@param%20testName%20name%20of%20the%20failed%20test",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "259962",
+        "hash": "4c07fbda",
+        "encoded": "*%20@return%20path%20to%20the%20saved%20screenshot",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "259962",
+        "hash": "9de63012",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "259962",
+        "hash": "c5ac0f9d",
+        "encoded": "public%20String%20takeFailureScreenshot(final%20WebDriver%20driver,%20final%20String%20testName)%20%7B",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "259962",
+        "hash": "05b0d3ae",
+        "encoded": "return%20takeScreenshot(driver,%20%22FAILED_%22%20+%20testName);",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "259962",
+        "hash": "d6938858",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "259962",
+        "hash": "665c720b",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "259962",
+        "hash": "9ecf3cad",
+        "encoded": "*%20Takes%20a%20screenshot%20if%20configured%20to%20do%20so%20on%20failure.",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "259962",
+        "hash": "21baa407",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "259962",
+        "hash": "c3c7eed0",
+        "encoded": "*%20@param%20driver%20WebDriver%20instance",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "259962",
+        "hash": "5fd6adbe",
+        "encoded": "*%20@param%20testName%20name%20of%20the%20test",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "259962",
+        "hash": "f99ecc8a",
+        "encoded": "*%20@return%20path%20to%20screenshot%20if%20taken,%20null%20otherwise",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "259962",
+        "hash": "0bf47674",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "259962",
+        "hash": "fd8c70fa",
+        "encoded": "public%20String%20takeScreenshotIfEnabled(final%20WebDriver%20driver,%20final%20String%20testName)%20%7B",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "259962",
+        "hash": "afa7a228",
+        "encoded": "if%20(configReader.isScreenshotOnFailure())%20%7B",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "259962",
+        "hash": "b1b3166c",
+        "encoded": "return%20takeFailureScreenshot(driver,%20testName);",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "259962",
+        "hash": "94b19f35",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "259962",
+        "hash": "c6d7c5a1",
+        "encoded": "return%20null;",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "259962",
+        "hash": "4cb4c387",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "259962",
+        "hash": "87fa6196",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "259962",
+        "hash": "2d29a3c0",
+        "encoded": "*%20Gets%20the%20screenshot%20directory%20path.",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "259962",
+        "hash": "985767fe",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "259962",
+        "hash": "d47b0769",
+        "encoded": "*%20@return%20screenshot%20directory%20path",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "259962",
+        "hash": "90fc923b",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "259962",
+        "hash": "7a339675",
+        "encoded": "public%20String%20getScreenshotPath()%20%7B",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "259962",
+        "hash": "587c930c",
+        "encoded": "return%20screenshotPath;",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "259962",
+        "hash": "7a43bd29",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "259962",
+        "hash": "09438943",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "259962",
+        "hash": "08ada4db",
+        "encoded": "*%20Cleans%20up%20old%20screenshots%20(older%20than%20specified%20days).",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "259962",
+        "hash": "ff35f32a",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "259962",
+        "hash": "96686ed6",
+        "encoded": "*%20@param%20daysToKeep%20number%20of%20days%20to%20keep%20screenshots",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "259962",
+        "hash": "02342709",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "259962",
+        "hash": "412745af",
+        "encoded": "public%20void%20cleanupOldScreenshots(final%20int%20daysToKeep)%20%7B",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "259962",
+        "hash": "bde5fa82",
+        "encoded": "final%20File%20directory%20=%20new%20File(screenshotPath);",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "259962",
+        "hash": "7aa440a1",
+        "encoded": "if%20(!directory.exists())%20%7B",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "259962",
+        "hash": "08ba7f32",
+        "encoded": "return;",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "259962",
+        "hash": "a9314f3f",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "259962",
+        "hash": "79f60c52",
+        "encoded": "final%20long%20cutoffTime%20=%20System.currentTimeMillis()%20-%20(daysToKeep%20*%2024L%20*%2060L%20*%2060L%20*%201000L);",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "259962",
+        "hash": "7412381a",
+        "encoded": "final%20File%5B%5D%20files%20=%20directory.listFiles((dir,%20name)%20-%3E%20name.toLowerCase().endsWith(%22.png%22));",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "259962",
+        "hash": "4a4bc289",
+        "encoded": "if%20(files%20!=%20null)%20%7B",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "259962",
+        "hash": "8629b1c8",
+        "encoded": "for%20(File%20file%20:%20files)%20%7B",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "259962",
+        "hash": "1573c944",
+        "encoded": "if%20(file.lastModified()%20%3C%20cutoffTime)%20%7B",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "259962",
+        "hash": "8f17563d",
+        "encoded": "if%20(file.delete())%20%7B",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "259962",
+        "hash": "cb77cf51",
+        "encoded": "System.out.println(%22Deleted%20old%20screenshot:%20%22%20+%20file.getName());",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "259962",
+        "hash": "c4560e5f",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "259962",
+        "hash": "5513b7ee",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "259962",
+        "hash": "b945986d",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "259962",
+        "hash": "74f7c40c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "259962",
+        "hash": "ff6991dc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "259962",
+        "hash": "14fa0baa",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

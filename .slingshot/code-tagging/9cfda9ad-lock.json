@@ -1,0 +1,181 @@
+{
+  "src\\test\\resources\\config.properties": {
+    "filename": "config.properties",
+    "path": "src\\test\\resources\\config.properties",
+    "version": "1.1",
+    "chunks": {
+      "73ae73": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771483352,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "94dd7a3e",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "73ae73",
+        "hash": "5bfc8c2a",
+        "encoded": "#%20Browser%20Configuration",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "73ae73",
+        "hash": "53863336",
+        "encoded": "browser=chrome",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "73ae73",
+        "hash": "f488304f",
+        "encoded": "headless=false",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "73ae73",
+        "hash": "14ba46df",
+        "encoded": "implicitWait=10",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "73ae73",
+        "hash": "705e870d",
+        "encoded": "explicitWait=20",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "73ae73",
+        "hash": "b9408861",
+        "encoded": "pageLoadTimeout=30",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "73ae73",
+        "hash": "f0d819dd",
+        "encoded": "#%20Application%20URLs",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "73ae73",
+        "hash": "afc3e313",
+        "encoded": "baseUrl=https://the-internet.herokuapp.com",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "73ae73",
+        "hash": "22adb019",
+        "encoded": "apiBaseUrl=https://reqres.in/api",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "73ae73",
+        "hash": "8a0a3bcf",
+        "encoded": "#%20Test%20Data%20Configuration",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "73ae73",
+        "hash": "e3ca902a",
+        "encoded": "testDataFile=testdata.json",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "73ae73",
+        "hash": "5950caeb",
+        "encoded": "screenshotPath=target/screenshots",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "73ae73",
+        "hash": "7f953ed5",
+        "encoded": "#%20Environment%20Configuration",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "73ae73",
+        "hash": "36df8556",
+        "encoded": "environment=QA",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "73ae73",
+        "hash": "a1d6fa01",
+        "encoded": "#%20API%20Configuration",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "73ae73",
+        "hash": "0a4f5b10",
+        "encoded": "api.timeout=30",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "73ae73",
+        "hash": "c3722217",
+        "encoded": "api.contentType=application/json",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "73ae73",
+        "hash": "2398a464",
+        "encoded": "#%20Reporting%20Configuration",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "73ae73",
+        "hash": "ccd337e9",
+        "encoded": "report.title=Hybrid%20Test%20Automation%20Framework%20Report",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "73ae73",
+        "hash": "9f29c43b",
+        "encoded": "report.name=Test%20Execution%20Report",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "73ae73",
+        "hash": "877fdeb6",
+        "encoded": "#%20Parallel%20Execution%20Configuration",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "73ae73",
+        "hash": "ac0fdb48",
+        "encoded": "thread.count=3",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "73ae73",
+        "hash": "d11c4051",
+        "encoded": "parallel.mode=methods",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "73ae73",
+        "hash": "0d63cd20",
+        "encoded": "#%20Screenshot%20Configuration",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "73ae73",
+        "hash": "3a6db691",
+        "encoded": "screenshot.onFailure=true",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "73ae73",
+        "hash": "4b90089f",
+        "encoded": "screenshot.onPass=false",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

@@ -1,0 +1,1141 @@
+{
+  "src\\main\\java\\com\\example\\pages\\LoginPage.java": {
+    "filename": "LoginPage.java",
+    "path": "src\\main\\java\\com\\example\\pages\\LoginPage.java",
+    "version": "1.1",
+    "chunks": {
+      "9f51c3": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771482759,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "27f1525c",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "9f51c3",
+        "hash": "ce57d3bc",
+        "encoded": "package%20com.example.pages;",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "9f51c3",
+        "hash": "a36b8cfe",
+        "encoded": "import%20com.example.utils.ElementUtils;",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "9f51c3",
+        "hash": "f9a88de1",
+        "encoded": "import%20org.openqa.selenium.By;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "9f51c3",
+        "hash": "55d0c1c3",
+        "encoded": "import%20org.openqa.selenium.WebDriver;",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "9f51c3",
+        "hash": "ab54fa7c",
+        "encoded": "import%20java.util.Objects;",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "9f51c3",
+        "hash": "cfd8e328",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "9f51c3",
+        "hash": "fc089ada",
+        "encoded": "*%20LoginPage%20class%20represents%20the%20login%20page%20of%20the%20application%20under%20test.",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "9f51c3",
+        "hash": "0f3ab3fc",
+        "encoded": "*%20This%20class%20follows%20Page%20Object%20Model%20(POM)%20pattern%20by%20encapsulating%20web%20element%20locators",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "9f51c3",
+        "hash": "b07dac72",
+        "encoded": "*%20and%20methods%20that%20interact%20with%20those%20elements%20within%20the%20page%20class.",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "9f51c3",
+        "hash": "c29a6582",
+        "encoded": "*%20All%20WebDriver%20interactions%20are%20abstracted%20through%20ElementUtils%20for%20better%20maintainability.",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "9f51c3",
+        "hash": "e0d506f1",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "9f51c3",
+        "hash": "d1c9f267",
+        "encoded": "public%20final%20class%20LoginPage%20%7B",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "9f51c3",
+        "hash": "53684b79",
+        "encoded": "private%20final%20WebDriver%20driver;",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "9f51c3",
+        "hash": "20ee275c",
+        "encoded": "private%20final%20ElementUtils%20elementUtils;",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "9f51c3",
+        "hash": "d524bd26",
+        "encoded": "//%20Page%20element%20locators",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "9f51c3",
+        "hash": "7e8c9db1",
+        "encoded": "private%20static%20final%20By%20USERNAME_FIELD%20=%20By.id(%22username%22);",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "9f51c3",
+        "hash": "62fdb41b",
+        "encoded": "private%20static%20final%20By%20PASSWORD_FIELD%20=%20By.id(%22password%22);",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "9f51c3",
+        "hash": "38689b16",
+        "encoded": "private%20static%20final%20By%20LOGIN_BUTTON%20=%20By.id(%22login-button%22);",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "9f51c3",
+        "hash": "9ebcb54e",
+        "encoded": "private%20static%20final%20By%20ERROR_MESSAGE%20=%20By.className(%22error-message%22);",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "9f51c3",
+        "hash": "519c13bc",
+        "encoded": "private%20static%20final%20By%20LOGOUT_BUTTON%20=%20By.id(%22logout%22);",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "9f51c3",
+        "hash": "41f87a82",
+        "encoded": "private%20static%20final%20By%20WELCOME_MESSAGE%20=%20By.className(%22welcome-message%22);",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "9f51c3",
+        "hash": "c3cef775",
+        "encoded": "private%20static%20final%20By%20FORGOT_PASSWORD_LINK%20=%20By.linkText(%22Forgot%20Password?%22);",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "9f51c3",
+        "hash": "c4ae011c",
+        "encoded": "private%20static%20final%20By%20REMEMBER_ME_CHECKBOX%20=%20By.id(%22remember-me%22);",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "9f51c3",
+        "hash": "86e1a908",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "9f51c3",
+        "hash": "d5ebd657",
+        "encoded": "*%20Constructor%20initializes%20LoginPage%20with%20WebDriver%20instance.",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "9f51c3",
+        "hash": "e5d2e24d",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "9f51c3",
+        "hash": "557e0aa2",
+        "encoded": "*%20@param%20driver%20WebDriver%20instance",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "9f51c3",
+        "hash": "3516e988",
+        "encoded": "*%20@throws%20IllegalArgumentException%20if%20driver%20is%20null",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "9f51c3",
+        "hash": "25af1a60",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "9f51c3",
+        "hash": "a74a0c01",
+        "encoded": "public%20LoginPage(final%20WebDriver%20driver)%20%7B",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "9f51c3",
+        "hash": "69eb9356",
+        "encoded": "this.driver%20=%20Objects.requireNonNull(driver,%20%22WebDriver%20instance%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "9f51c3",
+        "hash": "977835ed",
+        "encoded": "this.elementUtils%20=%20new%20ElementUtils(driver);",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "9f51c3",
+        "hash": "880eeeff",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "9f51c3",
+        "hash": "74bd4e46",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "9f51c3",
+        "hash": "fbe55a7e",
+        "encoded": "*%20Enters%20username%20in%20the%20username%20field.",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "9f51c3",
+        "hash": "81caf9bb",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "9f51c3",
+        "hash": "05a2dcba",
+        "encoded": "*%20@param%20username%20username%20to%20enter",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "9f51c3",
+        "hash": "5498a5a2",
+        "encoded": "*%20@throws%20IllegalArgumentException%20if%20username%20is%20null",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "9f51c3",
+        "hash": "2a068bde",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "9f51c3",
+        "hash": "711d145a",
+        "encoded": "public%20void%20enterUsername(final%20String%20username)%20%7B",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "9f51c3",
+        "hash": "221de563",
+        "encoded": "Objects.requireNonNull(username,%20%22Username%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "9f51c3",
+        "hash": "5f99128d",
+        "encoded": "elementUtils.enterText(USERNAME_FIELD,%20username);",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "9f51c3",
+        "hash": "d90811a0",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "9f51c3",
+        "hash": "8ff6f0eb",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "9f51c3",
+        "hash": "ba04224a",
+        "encoded": "*%20Enters%20password%20in%20the%20password%20field.",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "9f51c3",
+        "hash": "5115a374",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "9f51c3",
+        "hash": "d66c618d",
+        "encoded": "*%20@param%20password%20password%20to%20enter",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "9f51c3",
+        "hash": "d1d5f9d0",
+        "encoded": "*%20@throws%20IllegalArgumentException%20if%20password%20is%20null",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "9f51c3",
+        "hash": "b02fb1f0",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "9f51c3",
+        "hash": "e519b81e",
+        "encoded": "public%20void%20enterPassword(final%20String%20password)%20%7B",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "9f51c3",
+        "hash": "25086b5d",
+        "encoded": "Objects.requireNonNull(password,%20%22Password%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "9f51c3",
+        "hash": "47924119",
+        "encoded": "elementUtils.enterText(PASSWORD_FIELD,%20password);",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "9f51c3",
+        "hash": "309dd352",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "9f51c3",
+        "hash": "725e598b",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "9f51c3",
+        "hash": "8e5fbca1",
+        "encoded": "*%20Clicks%20the%20login%20button.",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "9f51c3",
+        "hash": "d837873d",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "9f51c3",
+        "hash": "c546ebc7",
+        "encoded": "public%20void%20clickLoginButton()%20%7B",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "9f51c3",
+        "hash": "d379c190",
+        "encoded": "elementUtils.clickWhenReady(LOGIN_BUTTON);",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "9f51c3",
+        "hash": "f706ff69",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "9f51c3",
+        "hash": "c07a803a",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "9f51c3",
+        "hash": "4dac2758",
+        "encoded": "*%20Performs%20complete%20login%20operation%20with%20username%20and%20password.",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "9f51c3",
+        "hash": "9106f50a",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "9f51c3",
+        "hash": "c4ce40b5",
+        "encoded": "*%20@param%20username%20username%20to%20login%20with",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "9f51c3",
+        "hash": "0bfcc337",
+        "encoded": "*%20@param%20password%20password%20to%20login%20with",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "9f51c3",
+        "hash": "2928f0cc",
+        "encoded": "*%20@throws%20IllegalArgumentException%20if%20username%20or%20password%20is%20null",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "9f51c3",
+        "hash": "e3774e70",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "9f51c3",
+        "hash": "157838e0",
+        "encoded": "public%20void%20login(final%20String%20username,%20final%20String%20password)%20%7B",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "9f51c3",
+        "hash": "14a27069",
+        "encoded": "Objects.requireNonNull(username,%20%22Username%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "9f51c3",
+        "hash": "289c597e",
+        "encoded": "Objects.requireNonNull(password,%20%22Password%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "9f51c3",
+        "hash": "2f11e7a3",
+        "encoded": "enterUsername(username);",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "9f51c3",
+        "hash": "d0d38d0c",
+        "encoded": "enterPassword(password);",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "9f51c3",
+        "hash": "5312e423",
+        "encoded": "clickLoginButton();",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "9f51c3",
+        "hash": "74977a35",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "9f51c3",
+        "hash": "ee0892c9",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "9f51c3",
+        "hash": "9683c580",
+        "encoded": "*%20Gets%20the%20error%20message%20displayed%20on%20login%20failure.",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "9f51c3",
+        "hash": "d28c0db3",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "9f51c3",
+        "hash": "58146656",
+        "encoded": "*%20@return%20error%20message%20text",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "9f51c3",
+        "hash": "6f88d05c",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "9f51c3",
+        "hash": "a0eecc16",
+        "encoded": "public%20String%20getErrorMessage()%20%7B",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "9f51c3",
+        "hash": "c6532b8a",
+        "encoded": "return%20elementUtils.getText(ERROR_MESSAGE);",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "9f51c3",
+        "hash": "70416dc1",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "9f51c3",
+        "hash": "b7b4eba7",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "9f51c3",
+        "hash": "43e5aeb7",
+        "encoded": "*%20Checks%20if%20error%20message%20is%20displayed.",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "9f51c3",
+        "hash": "6f2c4777",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "9f51c3",
+        "hash": "04da9302",
+        "encoded": "*%20@return%20true%20if%20error%20message%20is%20displayed,%20false%20otherwise",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "9f51c3",
+        "hash": "2ed3f9b0",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "9f51c3",
+        "hash": "4137d741",
+        "encoded": "public%20boolean%20isErrorMessageDisplayed()%20%7B",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "9f51c3",
+        "hash": "e7e75d52",
+        "encoded": "return%20elementUtils.isElementDisplayed(ERROR_MESSAGE);",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "9f51c3",
+        "hash": "020d2fe1",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "9f51c3",
+        "hash": "a51d4938",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "9f51c3",
+        "hash": "180c195f",
+        "encoded": "*%20Gets%20the%20welcome%20message%20displayed%20after%20successful%20login.",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "9f51c3",
+        "hash": "3e676839",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "9f51c3",
+        "hash": "5fee0a8b",
+        "encoded": "*%20@return%20welcome%20message%20text",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "9f51c3",
+        "hash": "e22a6724",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "9f51c3",
+        "hash": "10f342a0",
+        "encoded": "public%20String%20getWelcomeMessage()%20%7B",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "9f51c3",
+        "hash": "5e2db170",
+        "encoded": "return%20elementUtils.getText(WELCOME_MESSAGE);",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "9f51c3",
+        "hash": "7e03f6ac",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "9f51c3",
+        "hash": "8b126dc4",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "9f51c3",
+        "hash": "3e7d21aa",
+        "encoded": "*%20Checks%20if%20welcome%20message%20is%20displayed.",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "9f51c3",
+        "hash": "6ebf107b",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "9f51c3",
+        "hash": "177bf63a",
+        "encoded": "*%20@return%20true%20if%20welcome%20message%20is%20displayed,%20false%20otherwise",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "9f51c3",
+        "hash": "12ad0cfd",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "9f51c3",
+        "hash": "0a03966e",
+        "encoded": "public%20boolean%20isWelcomeMessageDisplayed()%20%7B",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "9f51c3",
+        "hash": "f3dec158",
+        "encoded": "return%20elementUtils.isElementDisplayed(WELCOME_MESSAGE);",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "9f51c3",
+        "hash": "715028b0",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "9f51c3",
+        "hash": "1dd233db",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "9f51c3",
+        "hash": "f107359a",
+        "encoded": "*%20Checks%20if%20logout%20button%20is%20displayed%20(indicates%20successful%20login).",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "9f51c3",
+        "hash": "8dbd0a95",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "9f51c3",
+        "hash": "f5bc6ed9",
+        "encoded": "*%20@return%20true%20if%20logout%20button%20is%20displayed,%20false%20otherwise",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "9f51c3",
+        "hash": "d81d1d3c",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "9f51c3",
+        "hash": "1b6ba4fc",
+        "encoded": "public%20boolean%20isLogoutButtonDisplayed()%20%7B",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "9f51c3",
+        "hash": "8e42af8d",
+        "encoded": "return%20elementUtils.isElementDisplayed(LOGOUT_BUTTON);",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "9f51c3",
+        "hash": "b945986d",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "9f51c3",
+        "hash": "9bf8f6d9",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "9f51c3",
+        "hash": "b3236e2c",
+        "encoded": "*%20Clicks%20the%20logout%20button.",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "9f51c3",
+        "hash": "87d7d6b1",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "9f51c3",
+        "hash": "d8e77a8a",
+        "encoded": "public%20void%20clickLogoutButton()%20%7B",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "9f51c3",
+        "hash": "21529522",
+        "encoded": "elementUtils.clickWhenReady(LOGOUT_BUTTON);",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "9f51c3",
+        "hash": "59c23335",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "9f51c3",
+        "hash": "d0afabef",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "9f51c3",
+        "hash": "2cd1931c",
+        "encoded": "*%20Clicks%20the%20forgot%20password%20link.",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "9f51c3",
+        "hash": "0372fac6",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "9f51c3",
+        "hash": "c5d031a2",
+        "encoded": "public%20void%20clickForgotPasswordLink()%20%7B",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "9f51c3",
+        "hash": "cf4742d1",
+        "encoded": "elementUtils.clickWhenReady(FORGOT_PASSWORD_LINK);",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "9f51c3",
+        "hash": "4e2389e2",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "9f51c3",
+        "hash": "000f98e6",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "9f51c3",
+        "hash": "45fa49d0",
+        "encoded": "*%20Checks%20or%20unchecks%20the%20remember%20me%20checkbox.",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "9f51c3",
+        "hash": "492328f3",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "9f51c3",
+        "hash": "d9bee875",
+        "encoded": "*%20@param%20check%20true%20to%20check,%20false%20to%20uncheck",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "9f51c3",
+        "hash": "6a0e900a",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "9f51c3",
+        "hash": "97d7e422",
+        "encoded": "public%20void%20setRememberMeCheckbox(final%20boolean%20check)%20%7B",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "9f51c3",
+        "hash": "bcda1254",
+        "encoded": "final%20boolean%20isChecked%20=%20elementUtils.getAttribute(REMEMBER_ME_CHECKBOX,%20%22checked%22)%20!=%20null;",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "9f51c3",
+        "hash": "9e7d1d89",
+        "encoded": "if%20(check%20&&%20!isChecked)%20%7B",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "9f51c3",
+        "hash": "62268a45",
+        "encoded": "elementUtils.clickWhenReady(REMEMBER_ME_CHECKBOX);",
+        "prevChunkIds": []
+      },
+      "153": {
+        "chunkId": "9f51c3",
+        "hash": "4f22644c",
+        "encoded": "%7D%20else%20if%20(!check%20&&%20isChecked)%20%7B",
+        "prevChunkIds": []
+      },
+      "154": {
+        "chunkId": "9f51c3",
+        "hash": "598709b4",
+        "encoded": "elementUtils.clickWhenReady(REMEMBER_ME_CHECKBOX);",
+        "prevChunkIds": []
+      },
+      "155": {
+        "chunkId": "9f51c3",
+        "hash": "0b3cc65a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "156": {
+        "chunkId": "9f51c3",
+        "hash": "c2938672",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "158": {
+        "chunkId": "9f51c3",
+        "hash": "be488223",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "159": {
+        "chunkId": "9f51c3",
+        "hash": "1daeb981",
+        "encoded": "*%20Checks%20if%20remember%20me%20checkbox%20is%20selected.",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "9f51c3",
+        "hash": "3e0bfebf",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "161": {
+        "chunkId": "9f51c3",
+        "hash": "5e8b6a88",
+        "encoded": "*%20@return%20true%20if%20checkbox%20is%20selected,%20false%20otherwise",
+        "prevChunkIds": []
+      },
+      "162": {
+        "chunkId": "9f51c3",
+        "hash": "4c5253b9",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "163": {
+        "chunkId": "9f51c3",
+        "hash": "df04d943",
+        "encoded": "public%20boolean%20isRememberMeChecked()%20%7B",
+        "prevChunkIds": []
+      },
+      "164": {
+        "chunkId": "9f51c3",
+        "hash": "60077616",
+        "encoded": "return%20elementUtils.getAttribute(REMEMBER_ME_CHECKBOX,%20%22checked%22)%20!=%20null;",
+        "prevChunkIds": []
+      },
+      "165": {
+        "chunkId": "9f51c3",
+        "hash": "a4485fa2",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "9f51c3",
+        "hash": "73babf68",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "9f51c3",
+        "hash": "a27b18c7",
+        "encoded": "*%20Checks%20if%20login%20button%20is%20enabled.",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "9f51c3",
+        "hash": "830e16db",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "170": {
+        "chunkId": "9f51c3",
+        "hash": "4375fd77",
+        "encoded": "*%20@return%20true%20if%20login%20button%20is%20enabled,%20false%20otherwise",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "9f51c3",
+        "hash": "57024170",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "172": {
+        "chunkId": "9f51c3",
+        "hash": "00f9372b",
+        "encoded": "public%20boolean%20isLoginButtonEnabled()%20%7B",
+        "prevChunkIds": []
+      },
+      "173": {
+        "chunkId": "9f51c3",
+        "hash": "b1457df4",
+        "encoded": "return%20elementUtils.isElementEnabled(LOGIN_BUTTON);",
+        "prevChunkIds": []
+      },
+      "174": {
+        "chunkId": "9f51c3",
+        "hash": "b117a754",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "176": {
+        "chunkId": "9f51c3",
+        "hash": "56ef284e",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "9f51c3",
+        "hash": "38e943ad",
+        "encoded": "*%20Gets%20the%20current%20page%20title.",
+        "prevChunkIds": []
+      },
+      "178": {
+        "chunkId": "9f51c3",
+        "hash": "8612837f",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "179": {
+        "chunkId": "9f51c3",
+        "hash": "c3322457",
+        "encoded": "*%20@return%20page%20title",
+        "prevChunkIds": []
+      },
+      "180": {
+        "chunkId": "9f51c3",
+        "hash": "8b6714ad",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "9f51c3",
+        "hash": "1eacb099",
+        "encoded": "public%20String%20getPageTitle()%20%7B",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "9f51c3",
+        "hash": "fff13bc3",
+        "encoded": "return%20driver.getTitle();",
+        "prevChunkIds": []
+      },
+      "183": {
+        "chunkId": "9f51c3",
+        "hash": "98787a28",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "9f51c3",
+        "hash": "dbce507e",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "186": {
+        "chunkId": "9f51c3",
+        "hash": "2342ab62",
+        "encoded": "*%20Gets%20the%20current%20page%20URL.",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "9f51c3",
+        "hash": "2d365e8f",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "188": {
+        "chunkId": "9f51c3",
+        "hash": "4c9d5830",
+        "encoded": "*%20@return%20current%20page%20URL",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "9f51c3",
+        "hash": "8beaf36f",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "9f51c3",
+        "hash": "2bdc6eca",
+        "encoded": "public%20String%20getCurrentUrl()%20%7B",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "9f51c3",
+        "hash": "0ee4a8f6",
+        "encoded": "return%20driver.getCurrentUrl();",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "9f51c3",
+        "hash": "bd24004b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "194": {
+        "chunkId": "9f51c3",
+        "hash": "6b26878e",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "195": {
+        "chunkId": "9f51c3",
+        "hash": "3a81d5ba",
+        "encoded": "*%20Waits%20for%20the%20login%20page%20to%20load%20completely.",
+        "prevChunkIds": []
+      },
+      "196": {
+        "chunkId": "9f51c3",
+        "hash": "cfbba28c",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "197": {
+        "chunkId": "9f51c3",
+        "hash": "3808ff48",
+        "encoded": "public%20void%20waitForPageToLoad()%20%7B",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "9f51c3",
+        "hash": "60deeae4",
+        "encoded": "elementUtils.waitForElementVisible(USERNAME_FIELD);",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "9f51c3",
+        "hash": "64dbd28a",
+        "encoded": "elementUtils.waitForElementVisible(PASSWORD_FIELD);",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "9f51c3",
+        "hash": "f630eea8",
+        "encoded": "elementUtils.waitForElementVisible(LOGIN_BUTTON);",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "9f51c3",
+        "hash": "521bae97",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "9f51c3",
+        "hash": "b87eec69",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "204": {
+        "chunkId": "9f51c3",
+        "hash": "a1afe8fe",
+        "encoded": "*%20Clears%20all%20input%20fields%20on%20the%20login%20page.",
+        "prevChunkIds": []
+      },
+      "205": {
+        "chunkId": "9f51c3",
+        "hash": "d9a8e8c7",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "206": {
+        "chunkId": "9f51c3",
+        "hash": "89dc6b06",
+        "encoded": "public%20void%20clearAllFields()%20%7B",
+        "prevChunkIds": []
+      },
+      "207": {
+        "chunkId": "9f51c3",
+        "hash": "d95ec88b",
+        "encoded": "elementUtils.enterText(USERNAME_FIELD,%20%22%22);",
+        "prevChunkIds": []
+      },
+      "208": {
+        "chunkId": "9f51c3",
+        "hash": "dff33b3e",
+        "encoded": "elementUtils.enterText(PASSWORD_FIELD,%20%22%22);",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "9f51c3",
+        "hash": "6f114cf9",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "210": {
+        "chunkId": "9f51c3",
+        "hash": "6d1e7132",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

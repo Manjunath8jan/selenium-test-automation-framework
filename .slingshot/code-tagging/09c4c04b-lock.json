@@ -1,0 +1,241 @@
+{
+  "src\\test\\java\\com\\example\\runners\\TestRunner.java": {
+    "filename": "TestRunner.java",
+    "path": "src\\test\\java\\com\\example\\runners\\TestRunner.java",
+    "version": "1.1",
+    "chunks": {
+      "ce7006": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771482953,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "9d1ecb3e",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "ce7006",
+        "hash": "551c642d",
+        "encoded": "package%20com.example.runners;",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "ce7006",
+        "hash": "175025a0",
+        "encoded": "import%20io.cucumber.testng.AbstractTestNGCucumberTests;",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "ce7006",
+        "hash": "d62d04b1",
+        "encoded": "import%20io.cucumber.testng.CucumberOptions;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "ce7006",
+        "hash": "fa26bfc4",
+        "encoded": "import%20org.testng.annotations.DataProvider;",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "ce7006",
+        "hash": "692dab65",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "ce7006",
+        "hash": "02b82385",
+        "encoded": "*%20TestRunner%20class%20configures%20and%20executes%20Cucumber%20scenarios%20using%20TestNG.",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "ce7006",
+        "hash": "8c329927",
+        "encoded": "*%20This%20runner%20is%20configured%20to%20generate%20JSON%20reports%20and%20support%20tag-based%20execution.",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "ce7006",
+        "hash": "cb643137",
+        "encoded": "*%20Supports%20parallel%20execution%20for%20improved%20test%20performance.",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "ce7006",
+        "hash": "f398d74c",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "ce7006",
+        "hash": "a8562980",
+        "encoded": "@CucumberOptions(",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "ce7006",
+        "hash": "04bde948",
+        "encoded": "features%20=%20%22src/test/resources/features%22,",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "ce7006",
+        "hash": "2c0dca06",
+        "encoded": "glue%20=%20%7B%22com.example.stepdefinitions%22,%20%22com.example.hooks%22%7D,",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "ce7006",
+        "hash": "b7cc8fe9",
+        "encoded": "plugin%20=%20%7B",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "ce7006",
+        "hash": "5f9709af",
+        "encoded": "%22pretty%22,",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "ce7006",
+        "hash": "22cbee5e",
+        "encoded": "%22html:target/cucumber-reports/cucumber-html-report%22,",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "ce7006",
+        "hash": "2151a8fc",
+        "encoded": "%22json:target/cucumber-reports/Cucumber.json%22,",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "ce7006",
+        "hash": "0c6d3ab0",
+        "encoded": "%22junit:target/cucumber-reports/Cucumber.xml%22,",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "ce7006",
+        "hash": "c06852b1",
+        "encoded": "%22timeline:target/cucumber-reports/timeline%22",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "ce7006",
+        "hash": "7ce81970",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "ce7006",
+        "hash": "03cd0e60",
+        "encoded": "monochrome%20=%20true,",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "ce7006",
+        "hash": "5d43cb60",
+        "encoded": "publish%20=%20false,",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "ce7006",
+        "hash": "d815babd",
+        "encoded": "tags%20=%20%22@Regression%20or%20@Smoke%22",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "ce7006",
+        "hash": "e30ea252",
+        "encoded": ")",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "ce7006",
+        "hash": "4797d7dd",
+        "encoded": "public%20final%20class%20TestRunner%20extends%20AbstractTestNGCucumberTests%20%7B",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "ce7006",
+        "hash": "accdc651",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "ce7006",
+        "hash": "f6c5edbd",
+        "encoded": "*%20Configures%20parallel%20execution%20of%20scenarios.",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "ce7006",
+        "hash": "b30e7452",
+        "encoded": "*%20Each%20scenario%20runs%20in%20a%20separate%20thread%20for%20better%20performance.",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "ce7006",
+        "hash": "e5d2e24d",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "ce7006",
+        "hash": "0969df9e",
+        "encoded": "*%20@return%20Object%20array%20for%20TestNG%20data%20provider",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "ce7006",
+        "hash": "6040d704",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "ce7006",
+        "hash": "cd4b6304",
+        "encoded": "@Override",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "ce7006",
+        "hash": "496e7486",
+        "encoded": "@DataProvider(parallel%20=%20true)",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "ce7006",
+        "hash": "91647a3b",
+        "encoded": "public%20Object%5B%5D%5B%5D%20scenarios()%20%7B",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "ce7006",
+        "hash": "1a1ce965",
+        "encoded": "return%20super.scenarios();",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "ce7006",
+        "hash": "880eeeff",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "ce7006",
+        "hash": "1b754c76",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

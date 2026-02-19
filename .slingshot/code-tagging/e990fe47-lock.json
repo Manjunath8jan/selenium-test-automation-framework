@@ -1,0 +1,109 @@
+{
+  "src\\test\\resources\\testng.xml": {
+    "filename": "testng.xml",
+    "path": "src\\test\\resources\\testng.xml",
+    "version": "1.1",
+    "chunks": {
+      "956ccf": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771483352,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "d39f72fd",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "956ccf",
+        "hash": "2df1e6ca",
+        "encoded": "%3C?xml%20version=%221.0%22%20encoding=%22UTF-8%22?%3E",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "956ccf",
+        "hash": "edd8fff3",
+        "encoded": "%3C!DOCTYPE%20suite%20SYSTEM%20%22http://testng.org/testng-1.0.dtd%22%3E",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "956ccf",
+        "hash": "3ecfd232",
+        "encoded": "%3Csuite%20name=%22HybridTestAutomationSuite%22%20parallel=%22methods%22%20thread-count=%223%22%3E",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "956ccf",
+        "hash": "5116a53b",
+        "encoded": "%3Ctest%20name=%22SmokeTests%22%3E",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "956ccf",
+        "hash": "f7f6138f",
+        "encoded": "%3Cclasses%3E",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "956ccf",
+        "hash": "5c5c7c1f",
+        "encoded": "%3Cclass%20name=%22com.example.runners.SmokeTestRunner%22/%3E",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "956ccf",
+        "hash": "d2a9cd95",
+        "encoded": "%3C/classes%3E",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "956ccf",
+        "hash": "b7919a8c",
+        "encoded": "%3C/test%3E",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "956ccf",
+        "hash": "4b8df663",
+        "encoded": "%3Ctest%20name=%22RegressionTests%22%3E",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "956ccf",
+        "hash": "22672e18",
+        "encoded": "%3Cclasses%3E",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "956ccf",
+        "hash": "1273b644",
+        "encoded": "%3Cclass%20name=%22com.example.runners.TestRunner%22/%3E",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "956ccf",
+        "hash": "c339430a",
+        "encoded": "%3C/classes%3E",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "956ccf",
+        "hash": "ec85c727",
+        "encoded": "%3C/test%3E",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "956ccf",
+        "hash": "44aba899",
+        "encoded": "%3C/suite%3E",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "src\\test\\java\\com\\example\\runners\\UITestRunner.java": {
+    "filename": "UITestRunner.java",
+    "path": "src\\test\\java\\com\\example\\runners\\UITestRunner.java",
+    "version": "1.1",
+    "chunks": {
+      "21fd6a": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771483978,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "6bd51c67",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "21fd6a",
+        "hash": "551c642d",
+        "encoded": "package%20com.example.runners;",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "21fd6a",
+        "hash": "175025a0",
+        "encoded": "import%20io.cucumber.testng.AbstractTestNGCucumberTests;",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "21fd6a",
+        "hash": "d62d04b1",
+        "encoded": "import%20io.cucumber.testng.CucumberOptions;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "21fd6a",
+        "hash": "fa26bfc4",
+        "encoded": "import%20org.testng.annotations.DataProvider;",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "21fd6a",
+        "hash": "692dab65",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "21fd6a",
+        "hash": "711541ad",
+        "encoded": "*%20UITestRunner%20class%20configures%20and%20executes%20UI%20test%20scenarios%20using%20TestNG.",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "21fd6a",
+        "hash": "ce6818b2",
+        "encoded": "*%20This%20runner%20is%20specifically%20configured%20for%20UI%20testing%20with%20@UI%20tag.",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "21fd6a",
+        "hash": "cb643137",
+        "encoded": "*%20Supports%20parallel%20execution%20for%20improved%20test%20performance.",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "21fd6a",
+        "hash": "f398d74c",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "21fd6a",
+        "hash": "a8562980",
+        "encoded": "@CucumberOptions(",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "21fd6a",
+        "hash": "04bde948",
+        "encoded": "features%20=%20%22src/test/resources/features%22,",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "21fd6a",
+        "hash": "2c0dca06",
+        "encoded": "glue%20=%20%7B%22com.example.stepdefinitions%22,%20%22com.example.hooks%22%7D,",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "21fd6a",
+        "hash": "b7cc8fe9",
+        "encoded": "plugin%20=%20%7B",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "21fd6a",
+        "hash": "5f9709af",
+        "encoded": "%22pretty%22,",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "21fd6a",
+        "hash": "eb4ae74e",
+        "encoded": "%22html:target/cucumber-reports/ui-html-report%22,",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "21fd6a",
+        "hash": "bc22ff47",
+        "encoded": "%22json:target/cucumber-reports/UI.json%22,",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "21fd6a",
+        "hash": "e0f96521",
+        "encoded": "%22junit:target/cucumber-reports/UI.xml%22",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "21fd6a",
+        "hash": "0b42153b",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "21fd6a",
+        "hash": "19de558d",
+        "encoded": "monochrome%20=%20true,",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "21fd6a",
+        "hash": "c7599c95",
+        "encoded": "publish%20=%20false,",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "21fd6a",
+        "hash": "773cdd44",
+        "encoded": "tags%20=%20%22@UI%22",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "21fd6a",
+        "hash": "b4c7234c",
+        "encoded": ")",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "21fd6a",
+        "hash": "8af58180",
+        "encoded": "public%20final%20class%20UITestRunner%20extends%20AbstractTestNGCucumberTests%20%7B",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "21fd6a",
+        "hash": "f1583e66",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "21fd6a",
+        "hash": "e4c717eb",
+        "encoded": "*%20Configures%20parallel%20execution%20of%20scenarios.",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "21fd6a",
+        "hash": "06261a5b",
+        "encoded": "*%20Each%20scenario%20runs%20in%20a%20separate%20thread%20for%20better%20performance.",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "21fd6a",
+        "hash": "f6f0ff56",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "21fd6a",
+        "hash": "f743e731",
+        "encoded": "*%20@return%20Object%20array%20for%20TestNG%20data%20provider",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "21fd6a",
+        "hash": "c26d7e8c",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "21fd6a",
+        "hash": "da7dd21d",
+        "encoded": "@Override",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "21fd6a",
+        "hash": "d6cbd526",
+        "encoded": "@DataProvider(parallel%20=%20true)",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "21fd6a",
+        "hash": "eba07caa",
+        "encoded": "public%20Object%5B%5D%5B%5D%20scenarios()%20%7B",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "21fd6a",
+        "hash": "1bd50a3f",
+        "encoded": "return%20super.scenarios();",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "21fd6a",
+        "hash": "b14d68ea",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "21fd6a",
+        "hash": "880eeeff",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

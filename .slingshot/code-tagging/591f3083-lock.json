@@ -1,0 +1,295 @@
+{
+  "src\\test\\resources\\testdata.json": {
+    "filename": "testdata.json",
+    "path": "src\\test\\resources\\testdata.json",
+    "version": "1.1",
+    "chunks": {
+      "43479b": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771483352,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "4b21a0a7",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "1": {
+        "chunkId": "43479b",
+        "hash": "ea20506e",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "43479b",
+        "hash": "7a2bc439",
+        "encoded": "%22users%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "43479b",
+        "hash": "f0985b22",
+        "encoded": "%22validUser%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "43479b",
+        "hash": "7656ae77",
+        "encoded": "%22username%22:%20%22tomsmith%22,",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "43479b",
+        "hash": "5244be11",
+        "encoded": "%22password%22:%20%22SuperSecretPassword!%22",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "43479b",
+        "hash": "4401be13",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "43479b",
+        "hash": "1137274b",
+        "encoded": "%22invalidUser%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "43479b",
+        "hash": "58e82e10",
+        "encoded": "%22username%22:%20%22invaliduser%22,",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "43479b",
+        "hash": "828e8759",
+        "encoded": "%22password%22:%20%22wrongpassword%22",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "43479b",
+        "hash": "c2f1edd6",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "43479b",
+        "hash": "23312e7d",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "43479b",
+        "hash": "4fda6db6",
+        "encoded": "%22api%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "43479b",
+        "hash": "3e02be7a",
+        "encoded": "%22endpoints%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "43479b",
+        "hash": "418d88de",
+        "encoded": "%22users%22:%20%22/users%22,",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "43479b",
+        "hash": "4a0650b4",
+        "encoded": "%22login%22:%20%22/login%22,",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "43479b",
+        "hash": "4bd49e94",
+        "encoded": "%22register%22:%20%22/register%22",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "43479b",
+        "hash": "220c9b6d",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "43479b",
+        "hash": "37b4ee2f",
+        "encoded": "%22testData%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "43479b",
+        "hash": "3eaaae52",
+        "encoded": "%22newUser%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "43479b",
+        "hash": "5382c694",
+        "encoded": "%22name%22:%20%22John%20Doe%22,",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "43479b",
+        "hash": "103d097f",
+        "encoded": "%22job%22:%20%22Test%20Engineer%22",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "43479b",
+        "hash": "6d666e52",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "43479b",
+        "hash": "5d8ba798",
+        "encoded": "%22loginCredentials%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "43479b",
+        "hash": "d9d9075b",
+        "encoded": "%22email%22:%20%22eve.holt@reqres.in%22,",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "43479b",
+        "hash": "49c080bb",
+        "encoded": "%22password%22:%20%22cityslicka%22",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "43479b",
+        "hash": "e256b81a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "43479b",
+        "hash": "a7947416",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "43479b",
+        "hash": "da01a3bd",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "43479b",
+        "hash": "bd9fe632",
+        "encoded": "%22testScenarios%22:%20%7B",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "43479b",
+        "hash": "84a457a6",
+        "encoded": "%22login%22:%20%5B",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "43479b",
+        "hash": "ebf3f52a",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "43479b",
+        "hash": "45fbef6e",
+        "encoded": "%22scenario%22:%20%22Valid%20Login%22,",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "43479b",
+        "hash": "45e5340e",
+        "encoded": "%22username%22:%20%22tomsmith%22,",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "43479b",
+        "hash": "0f45ab61",
+        "encoded": "%22password%22:%20%22SuperSecretPassword!%22,",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "43479b",
+        "hash": "f1ad2e8a",
+        "encoded": "%22expectedResult%22:%20%22success%22",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "43479b",
+        "hash": "6bb93cd8",
+        "encoded": "%7D,",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "43479b",
+        "hash": "84cc2b15",
+        "encoded": "%7B",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "43479b",
+        "hash": "5f546569",
+        "encoded": "%22scenario%22:%20%22Invalid%20Login%22,",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "43479b",
+        "hash": "b85eaa64",
+        "encoded": "%22username%22:%20%22invaliduser%22,",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "43479b",
+        "hash": "2c8449f2",
+        "encoded": "%22password%22:%20%22wrongpassword%22,",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "43479b",
+        "hash": "4c1e4980",
+        "encoded": "%22expectedResult%22:%20%22failure%22",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "43479b",
+        "hash": "5663967b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "43479b",
+        "hash": "78cd792f",
+        "encoded": "%5D",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "43479b",
+        "hash": "5046e502",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "43479b",
+        "hash": "8b687a61",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

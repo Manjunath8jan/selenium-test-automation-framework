@@ -1,0 +1,45 @@
+{
+  "users": {
+    "validUser": {
+      "username": "tomsmith",
+      "password": "SuperSecretPassword!"
+    },
+    "invalidUser": {
+      "username": "invaliduser",
+      "password": "wrongpassword"
+    }
+  },
+  "api": {
+    "endpoints": {
+      "users": "/users",
+      "login": "/login",
+      "register": "/register"
+    },
+    "testData": {
+      "newUser": {
+        "name": "John Doe",
+        "job": "Test Engineer"
+      },
+      "loginCredentials": {
+        "email": "eve.holt@reqres.in",
+        "password": "cityslicka"
+      }
+    }
+  },
+  "testScenarios": {
+    "login": [
+      {
+        "scenario": "Valid Login",
+        "username": "tomsmith",
+        "password": "SuperSecretPassword!",
+        "expectedResult": "success"
+      },
+      {
+        "scenario": "Invalid Login",
+        "username": "invaliduser",
+        "password": "wrongpassword",
+        "expectedResult": "failure"
+      }
+    ]
+  }
+}

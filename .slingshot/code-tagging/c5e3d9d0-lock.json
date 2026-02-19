@@ -1,0 +1,1075 @@
+{
+  "src\\main\\java\\com\\example\\hooks\\Hooks.java": {
+    "filename": "Hooks.java",
+    "path": "src\\main\\java\\com\\example\\hooks\\Hooks.java",
+    "version": "1.1",
+    "chunks": {
+      "b4d5af": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771482829,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "4d450a46",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "b4d5af",
+        "hash": "4484d82b",
+        "encoded": "package%20com.example.hooks;",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "b4d5af",
+        "hash": "5ef4b750",
+        "encoded": "import%20com.example.utils.ConfigReader;",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "b4d5af",
+        "hash": "e130c516",
+        "encoded": "import%20com.example.utils.DriverFactory;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "b4d5af",
+        "hash": "db087e56",
+        "encoded": "import%20io.cucumber.java.After;",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "b4d5af",
+        "hash": "5b477f7f",
+        "encoded": "import%20io.cucumber.java.Before;",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "b4d5af",
+        "hash": "a1809475",
+        "encoded": "import%20io.cucumber.java.Scenario;",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "b4d5af",
+        "hash": "60125d6e",
+        "encoded": "import%20org.apache.commons.io.FileUtils;",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "b4d5af",
+        "hash": "5928e34d",
+        "encoded": "import%20org.openqa.selenium.OutputType;",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "b4d5af",
+        "hash": "221e74ac",
+        "encoded": "import%20org.openqa.selenium.TakesScreenshot;",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "b4d5af",
+        "hash": "429e1166",
+        "encoded": "import%20org.openqa.selenium.WebDriver;",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "b4d5af",
+        "hash": "39f3ce15",
+        "encoded": "import%20java.io.File;",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "b4d5af",
+        "hash": "fd45eea0",
+        "encoded": "import%20java.io.IOException;",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "b4d5af",
+        "hash": "4f5c32eb",
+        "encoded": "import%20java.time.LocalDateTime;",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "b4d5af",
+        "hash": "5286a27d",
+        "encoded": "import%20java.time.format.DateTimeFormatter;",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "b4d5af",
+        "hash": "2e247e35",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "b4d5af",
+        "hash": "08167733",
+        "encoded": "*%20Hooks%20class%20contains%20Cucumber%20hooks%20for%20test%20setup%20and%20teardown.",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "b4d5af",
+        "hash": "06dd69d5",
+        "encoded": "*%20This%20class%20manages%20WebDriver%20lifecycle%20and%20handles%20screenshot%20capture%20on%20test%20failures.",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "b4d5af",
+        "hash": "904e5e57",
+        "encoded": "*%20Uses%20dependency%20injection%20to%20share%20WebDriver%20instance%20across%20step%20definitions.",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "b4d5af",
+        "hash": "cc674971",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "b4d5af",
+        "hash": "fd6f71e3",
+        "encoded": "public%20final%20class%20Hooks%20%7B",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "b4d5af",
+        "hash": "9f1c4a61",
+        "encoded": "private%20final%20DriverFactory%20driverFactory;",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "b4d5af",
+        "hash": "eb5a6b22",
+        "encoded": "private%20final%20ConfigReader%20configReader;",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "b4d5af",
+        "hash": "2a4fd30b",
+        "encoded": "private%20WebDriver%20driver;",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "b4d5af",
+        "hash": "accdc651",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "b4d5af",
+        "hash": "6032f14d",
+        "encoded": "*%20Constructor%20initializes%20Hooks%20with%20required%20dependencies.",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "b4d5af",
+        "hash": "fc05b72a",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "b4d5af",
+        "hash": "fb480ea6",
+        "encoded": "public%20Hooks()%20%7B",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "b4d5af",
+        "hash": "d37bd16d",
+        "encoded": "this.driverFactory%20=%20DriverFactory.getInstance();",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "b4d5af",
+        "hash": "d3c3e2fb",
+        "encoded": "this.configReader%20=%20ConfigReader.getInstance();",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "b4d5af",
+        "hash": "0e2c0edc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "b4d5af",
+        "hash": "bfb1acd4",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "b4d5af",
+        "hash": "456260b7",
+        "encoded": "*%20Before%20hook%20executed%20before%20each%20scenario.",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "b4d5af",
+        "hash": "713da030",
+        "encoded": "*%20Initializes%20WebDriver%20and%20navigates%20to%20base%20URL.",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "b4d5af",
+        "hash": "e94ae04d",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "b4d5af",
+        "hash": "8edd35b6",
+        "encoded": "*%20@param%20scenario%20Cucumber%20scenario%20object",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "b4d5af",
+        "hash": "4059174a",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "b4d5af",
+        "hash": "07feccaa",
+        "encoded": "@Before",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "b4d5af",
+        "hash": "85601ffb",
+        "encoded": "public%20void%20setUp(final%20Scenario%20scenario)%20%7B",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "b4d5af",
+        "hash": "36826643",
+        "encoded": "System.out.println(%22===%20Starting%20Scenario:%20%22%20+%20scenario.getName()%20+%20%22%20===%22);",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "b4d5af",
+        "hash": "f42648a5",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "b4d5af",
+        "hash": "9e6d0fa1",
+        "encoded": "//%20Initialize%20WebDriver",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "b4d5af",
+        "hash": "404afd3e",
+        "encoded": "driver%20=%20driverFactory.initializeDriver();",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "b4d5af",
+        "hash": "8befcd1c",
+        "encoded": "System.out.println(%22WebDriver%20initialized%20successfully%20for%20browser:%20%22%20+%20configReader.getBrowser());",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "b4d5af",
+        "hash": "d5dda39e",
+        "encoded": "//%20Navigate%20to%20base%20URL%20for%20UI%20tests",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "b4d5af",
+        "hash": "1638e30b",
+        "encoded": "if%20(isUIScenario(scenario))%20%7B",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "b4d5af",
+        "hash": "2a460f16",
+        "encoded": "driverFactory.navigateToBaseUrl();",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "b4d5af",
+        "hash": "ef0006c9",
+        "encoded": "System.out.println(%22Navigated%20to%20base%20URL:%20%22%20+%20configReader.getBaseUrl());",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "b4d5af",
+        "hash": "5c9d24d4",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "b4d5af",
+        "hash": "2b8b482d",
+        "encoded": "%7D%20catch%20(Exception%20e)%20%7B",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "b4d5af",
+        "hash": "d6c31ec4",
+        "encoded": "System.err.println(%22Failed%20to%20initialize%20WebDriver:%20%22%20+%20e.getMessage());",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "b4d5af",
+        "hash": "e1985334",
+        "encoded": "throw%20new%20RuntimeException(%22WebDriver%20initialization%20failed%22,%20e);",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "b4d5af",
+        "hash": "309dd352",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "b4d5af",
+        "hash": "42f7c135",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "b4d5af",
+        "hash": "78315c35",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "b4d5af",
+        "hash": "914c237a",
+        "encoded": "*%20After%20hook%20executed%20after%20each%20scenario.",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "b4d5af",
+        "hash": "ee7a3063",
+        "encoded": "*%20Captures%20screenshot%20on%20failure%20and%20quits%20WebDriver.",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "b4d5af",
+        "hash": "9c782a19",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "b4d5af",
+        "hash": "5469de5d",
+        "encoded": "*%20@param%20scenario%20Cucumber%20scenario%20object",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "b4d5af",
+        "hash": "8d2db5fd",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "b4d5af",
+        "hash": "a80bc315",
+        "encoded": "@After",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "b4d5af",
+        "hash": "9de52016",
+        "encoded": "public%20void%20tearDown(final%20Scenario%20scenario)%20%7B",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "b4d5af",
+        "hash": "ad55274c",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "b4d5af",
+        "hash": "aac969b2",
+        "encoded": "//%20Capture%20screenshot%20if%20scenario%20failed",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "b4d5af",
+        "hash": "62487465",
+        "encoded": "if%20(scenario.isFailed()%20&&%20isUIScenario(scenario))%20%7B",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "b4d5af",
+        "hash": "a9adbc65",
+        "encoded": "captureScreenshot(scenario);",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "b4d5af",
+        "hash": "6387e751",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "b4d5af",
+        "hash": "626ba147",
+        "encoded": "//%20Print%20scenario%20result",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "b4d5af",
+        "hash": "261b3a1e",
+        "encoded": "final%20String%20status%20=%20scenario.isFailed()%20?%20%22FAILED%22%20:%20%22PASSED%22;",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "b4d5af",
+        "hash": "2dc88113",
+        "encoded": "System.out.println(%22===%20Scenario%20%22%20+%20scenario.getName()%20+%20%22%20%22%20+%20status%20+%20%22%20===%22);",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "b4d5af",
+        "hash": "a4fa4075",
+        "encoded": "%7D%20catch%20(Exception%20e)%20%7B",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "b4d5af",
+        "hash": "216c022d",
+        "encoded": "System.err.println(%22Error%20in%20tearDown:%20%22%20+%20e.getMessage());",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "b4d5af",
+        "hash": "18f0d821",
+        "encoded": "%7D%20finally%20%7B",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "b4d5af",
+        "hash": "675486e9",
+        "encoded": "//%20Always%20quit%20WebDriver%20to%20prevent%20memory%20leaks",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "b4d5af",
+        "hash": "434a2152",
+        "encoded": "if%20(driverFactory.isDriverInitialized())%20%7B",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "b4d5af",
+        "hash": "ce49fdbc",
+        "encoded": "driverFactory.quitDriver();",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "b4d5af",
+        "hash": "c4707e8d",
+        "encoded": "System.out.println(%22WebDriver%20quit%20successfully%22);",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "b4d5af",
+        "hash": "f4ff50cd",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "b4d5af",
+        "hash": "726efa75",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "b4d5af",
+        "hash": "9b477039",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "b4d5af",
+        "hash": "78465aaa",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "b4d5af",
+        "hash": "a754b228",
+        "encoded": "*%20Captures%20screenshot%20and%20attaches%20it%20to%20the%20Cucumber%20scenario.",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "b4d5af",
+        "hash": "1100cd88",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "b4d5af",
+        "hash": "3fec9e66",
+        "encoded": "*%20@param%20scenario%20Cucumber%20scenario%20object",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "b4d5af",
+        "hash": "46534e49",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "b4d5af",
+        "hash": "44ddb078",
+        "encoded": "private%20void%20captureScreenshot(final%20Scenario%20scenario)%20%7B",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "b4d5af",
+        "hash": "d8b0c224",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "b4d5af",
+        "hash": "088f9db9",
+        "encoded": "if%20(driver%20!=%20null%20&&%20driver%20instanceof%20TakesScreenshot)%20%7B",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "b4d5af",
+        "hash": "93e864bd",
+        "encoded": "//%20Take%20screenshot%20as%20bytes",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "b4d5af",
+        "hash": "85f4aeec",
+        "encoded": "final%20byte%5B%5D%20screenshot%20=%20((TakesScreenshot)%20driver).getScreenshotAs(OutputType.BYTES);",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "b4d5af",
+        "hash": "d4713fe3",
+        "encoded": "//%20Attach%20screenshot%20to%20Cucumber%20report",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "b4d5af",
+        "hash": "f9e629af",
+        "encoded": "scenario.attach(screenshot,%20%22image/png%22,%20%22Screenshot%22);",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "b4d5af",
+        "hash": "a9d4b51f",
+        "encoded": "//%20Save%20screenshot%20to%20file%20system",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "b4d5af",
+        "hash": "85214e65",
+        "encoded": "saveScreenshotToFile(screenshot,%20scenario.getName());",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "b4d5af",
+        "hash": "f7d32352",
+        "encoded": "System.out.println(%22Screenshot%20captured%20for%20failed%20scenario:%20%22%20+%20scenario.getName());",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "b4d5af",
+        "hash": "7e03f6ac",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "b4d5af",
+        "hash": "b5a10322",
+        "encoded": "%7D%20catch%20(Exception%20e)%20%7B",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "b4d5af",
+        "hash": "225a4401",
+        "encoded": "System.err.println(%22Failed%20to%20capture%20screenshot:%20%22%20+%20e.getMessage());",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "b4d5af",
+        "hash": "3674f723",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "b4d5af",
+        "hash": "fd8e1155",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "b4d5af",
+        "hash": "818e54cf",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "b4d5af",
+        "hash": "7c6512ec",
+        "encoded": "*%20Saves%20screenshot%20to%20file%20system.",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "b4d5af",
+        "hash": "6ed4fd88",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "b4d5af",
+        "hash": "af292982",
+        "encoded": "*%20@param%20screenshot%20screenshot%20bytes",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "b4d5af",
+        "hash": "0a4bcad2",
+        "encoded": "*%20@param%20scenarioName%20scenario%20name%20for%20file%20naming",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "b4d5af",
+        "hash": "c5da5116",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "b4d5af",
+        "hash": "dc6e4e7c",
+        "encoded": "private%20void%20saveScreenshotToFile(final%20byte%5B%5D%20screenshot,%20final%20String%20scenarioName)%20%7B",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "b4d5af",
+        "hash": "e5f153af",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "b4d5af",
+        "hash": "e93e45bd",
+        "encoded": "//%20Create%20screenshots%20directory%20if%20it%20doesn't%20exist",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "b4d5af",
+        "hash": "d7996ade",
+        "encoded": "final%20File%20screenshotsDir%20=%20new%20File(%22target/screenshots%22);",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "b4d5af",
+        "hash": "f1f049e5",
+        "encoded": "if%20(!screenshotsDir.exists())%20%7B",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "b4d5af",
+        "hash": "ed530cb3",
+        "encoded": "screenshotsDir.mkdirs();",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "b4d5af",
+        "hash": "b945986d",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "b4d5af",
+        "hash": "2a4c730e",
+        "encoded": "//%20Generate%20timestamp%20for%20unique%20filename",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "b4d5af",
+        "hash": "ccea2b12",
+        "encoded": "final%20String%20timestamp%20=%20LocalDateTime.now().format(",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "b4d5af",
+        "hash": "2af8c886",
+        "encoded": "DateTimeFormatter.ofPattern(%22yyyy-MM-dd_HH-mm-ss%22)",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "b4d5af",
+        "hash": "da8c8dc3",
+        "encoded": ");",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "b4d5af",
+        "hash": "7c3e502e",
+        "encoded": "//%20Clean%20scenario%20name%20for%20filename",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "b4d5af",
+        "hash": "5acef3ee",
+        "encoded": "final%20String%20cleanScenarioName%20=%20scenarioName.replaceAll(%22%5B%5Ea-zA-Z0-9%5D%22,%20%22_%22);",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "b4d5af",
+        "hash": "65b7bfe6",
+        "encoded": "//%20Create%20screenshot%20file",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "b4d5af",
+        "hash": "39653ba2",
+        "encoded": "final%20String%20fileName%20=%20String.format(%22screenshot_%25s_%25s.png%22,%20cleanScenarioName,%20timestamp);",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "b4d5af",
+        "hash": "c475f887",
+        "encoded": "final%20File%20screenshotFile%20=%20new%20File(screenshotsDir,%20fileName);",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "b4d5af",
+        "hash": "111e7266",
+        "encoded": "//%20Write%20screenshot%20to%20file",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "b4d5af",
+        "hash": "7da69e70",
+        "encoded": "FileUtils.writeByteArrayToFile(screenshotFile,%20screenshot);",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "b4d5af",
+        "hash": "d3d36f22",
+        "encoded": "System.out.println(%22Screenshot%20saved%20to:%20%22%20+%20screenshotFile.getAbsolutePath());",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "b4d5af",
+        "hash": "9360b3b1",
+        "encoded": "%7D%20catch%20(IOException%20e)%20%7B",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "b4d5af",
+        "hash": "6c08ecc7",
+        "encoded": "System.err.println(%22Failed%20to%20save%20screenshot%20to%20file:%20%22%20+%20e.getMessage());",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "b4d5af",
+        "hash": "a6adb000",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "b4d5af",
+        "hash": "44e12b83",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "b4d5af",
+        "hash": "ae7ba39d",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "b4d5af",
+        "hash": "71656798",
+        "encoded": "*%20Determines%20if%20the%20scenario%20is%20a%20UI%20test%20based%20on%20tags.",
+        "prevChunkIds": []
+      },
+      "153": {
+        "chunkId": "b4d5af",
+        "hash": "005af2a4",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "154": {
+        "chunkId": "b4d5af",
+        "hash": "1a0cdc7c",
+        "encoded": "*%20@param%20scenario%20Cucumber%20scenario%20object",
+        "prevChunkIds": []
+      },
+      "155": {
+        "chunkId": "b4d5af",
+        "hash": "546baac9",
+        "encoded": "*%20@return%20true%20if%20scenario%20is%20UI%20test,%20false%20otherwise",
+        "prevChunkIds": []
+      },
+      "156": {
+        "chunkId": "b4d5af",
+        "hash": "193ec8df",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "157": {
+        "chunkId": "b4d5af",
+        "hash": "69fea47f",
+        "encoded": "private%20boolean%20isUIScenario(final%20Scenario%20scenario)%20%7B",
+        "prevChunkIds": []
+      },
+      "158": {
+        "chunkId": "b4d5af",
+        "hash": "6dcc0f93",
+        "encoded": "return%20scenario.getSourceTagNames().stream()",
+        "prevChunkIds": []
+      },
+      "159": {
+        "chunkId": "b4d5af",
+        "hash": "4982e0ae",
+        "encoded": ".anyMatch(tag%20-%3E%20tag.contains(%22@UI%22)%20%7C%7C%20tag.contains(%22@Web%22)%20%7C%7C%20tag.contains(%22@Login%22));",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "b4d5af",
+        "hash": "10c4a851",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "162": {
+        "chunkId": "b4d5af",
+        "hash": "bb035687",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "163": {
+        "chunkId": "b4d5af",
+        "hash": "b60986f2",
+        "encoded": "*%20Gets%20the%20current%20WebDriver%20instance.",
+        "prevChunkIds": []
+      },
+      "164": {
+        "chunkId": "b4d5af",
+        "hash": "e69d8a46",
+        "encoded": "*%20This%20method%20can%20be%20used%20by%20step%20definitions%20to%20access%20the%20driver.",
+        "prevChunkIds": []
+      },
+      "165": {
+        "chunkId": "b4d5af",
+        "hash": "50aaec01",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "166": {
+        "chunkId": "b4d5af",
+        "hash": "8b6b2d55",
+        "encoded": "*%20@return%20WebDriver%20instance",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "b4d5af",
+        "hash": "2f6a2378",
+        "encoded": "*%20@throws%20IllegalStateException%20if%20WebDriver%20is%20not%20initialized",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "b4d5af",
+        "hash": "3fb59be9",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "b4d5af",
+        "hash": "5d965878",
+        "encoded": "public%20WebDriver%20getDriver()%20%7B",
+        "prevChunkIds": []
+      },
+      "170": {
+        "chunkId": "b4d5af",
+        "hash": "cd5d186d",
+        "encoded": "if%20(driver%20==%20null)%20%7B",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "b4d5af",
+        "hash": "05d4a74c",
+        "encoded": "throw%20new%20IllegalStateException(%22WebDriver%20is%20not%20initialized.%20%22%20+",
+        "prevChunkIds": []
+      },
+      "172": {
+        "chunkId": "b4d5af",
+        "hash": "113ac873",
+        "encoded": "%22Make%20sure%20@Before%20hook%20has%20been%20executed.%22);",
+        "prevChunkIds": []
+      },
+      "173": {
+        "chunkId": "b4d5af",
+        "hash": "2107d871",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "174": {
+        "chunkId": "b4d5af",
+        "hash": "c5a2a3ed",
+        "encoded": "return%20driver;",
+        "prevChunkIds": []
+      },
+      "175": {
+        "chunkId": "b4d5af",
+        "hash": "cc7af933",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "b4d5af",
+        "hash": "c40554e4",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "178": {
+        "chunkId": "b4d5af",
+        "hash": "d2ef7df8",
+        "encoded": "*%20Logs%20test%20environment%20information.",
+        "prevChunkIds": []
+      },
+      "179": {
+        "chunkId": "b4d5af",
+        "hash": "c7de4cc1",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "180": {
+        "chunkId": "b4d5af",
+        "hash": "2108cea3",
+        "encoded": "@Before(order%20=%200)",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "b4d5af",
+        "hash": "f8e5908f",
+        "encoded": "public%20void%20logTestEnvironment()%20%7B",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "b4d5af",
+        "hash": "ce01a474",
+        "encoded": "System.out.println(%22===%20Test%20Environment%20Information%20===%22);",
+        "prevChunkIds": []
+      },
+      "183": {
+        "chunkId": "b4d5af",
+        "hash": "ecaf4af4",
+        "encoded": "System.out.println(%22Browser:%20%22%20+%20configReader.getBrowser());",
+        "prevChunkIds": []
+      },
+      "184": {
+        "chunkId": "b4d5af",
+        "hash": "3989f827",
+        "encoded": "System.out.println(%22Base%20URL:%20%22%20+%20configReader.getBaseUrl());",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "b4d5af",
+        "hash": "2884737d",
+        "encoded": "System.out.println(%22Headless%20Mode:%20%22%20+%20configReader.isHeadless());",
+        "prevChunkIds": []
+      },
+      "186": {
+        "chunkId": "b4d5af",
+        "hash": "b21d1d3b",
+        "encoded": "System.out.println(%22Implicit%20Wait:%20%22%20+%20configReader.getImplicitWait()%20+%20%22%20seconds%22);",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "b4d5af",
+        "hash": "7d186c77",
+        "encoded": "System.out.println(%22Explicit%20Wait:%20%22%20+%20configReader.getExplicitWait()%20+%20%22%20seconds%22);",
+        "prevChunkIds": []
+      },
+      "188": {
+        "chunkId": "b4d5af",
+        "hash": "17c8ca78",
+        "encoded": "System.out.println(%22API%20Base%20URL:%20%22%20+%20configReader.getApiBaseUrl());",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "b4d5af",
+        "hash": "2aa61a63",
+        "encoded": "System.out.println(%22===================================%22);",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "b4d5af",
+        "hash": "6e59ae01",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "b4d5af",
+        "hash": "ea2e24ec",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "193": {
+        "chunkId": "b4d5af",
+        "hash": "0a01923d",
+        "encoded": "*%20Cleanup%20hook%20executed%20after%20all%20scenarios.",
+        "prevChunkIds": []
+      },
+      "194": {
+        "chunkId": "b4d5af",
+        "hash": "2cbc588f",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "195": {
+        "chunkId": "b4d5af",
+        "hash": "6c714264",
+        "encoded": "@After(order%20=%200)",
+        "prevChunkIds": []
+      },
+      "196": {
+        "chunkId": "b4d5af",
+        "hash": "4248e8e7",
+        "encoded": "public%20void%20globalCleanup()%20%7B",
+        "prevChunkIds": []
+      },
+      "197": {
+        "chunkId": "b4d5af",
+        "hash": "e537f4ee",
+        "encoded": "//%20Perform%20any%20global%20cleanup%20if%20needed",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "b4d5af",
+        "hash": "f107e7b3",
+        "encoded": "System.out.println(%22Global%20cleanup%20completed%22);",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "b4d5af",
+        "hash": "62b6bc21",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "b4d5af",
+        "hash": "5c0d681d",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "src\\test\\resources\\features\\APITesting.feature": {
+    "filename": "APITesting.feature",
+    "path": "src\\test\\resources\\features\\APITesting.feature",
+    "version": "1.1",
+    "chunks": {
+      "098c2c": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771483640,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "baf8688c",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "098c2c",
+        "hash": "38bf8b36",
+        "encoded": "@API%20@Smoke%20@Regression",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "098c2c",
+        "hash": "0820d282",
+        "encoded": "Feature:%20API%20Testing%20for%20User%20Management",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "098c2c",
+        "hash": "2cbf4049",
+        "encoded": "As%20an%20API%20consumer",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "098c2c",
+        "hash": "7ceefe3a",
+        "encoded": "I%20want%20to%20interact%20with%20user%20management%20endpoints",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "098c2c",
+        "hash": "50e3950d",
+        "encoded": "So%20that%20I%20can%20perform%20CRUD%20operations%20on%20user%20data",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "098c2c",
+        "hash": "20d60d23",
+        "encoded": "@GetUsers",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "098c2c",
+        "hash": "6da3f342",
+        "encoded": "Scenario:%20Get%20list%20of%20users",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "098c2c",
+        "hash": "f173a713",
+        "encoded": "When%20I%20send%20a%20GET%20request%20to%20%22/users%22%20endpoint",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "098c2c",
+        "hash": "bff8a8a2",
+        "encoded": "Then%20the%20response%20status%20code%20should%20be%20200",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "098c2c",
+        "hash": "437f22bb",
+        "encoded": "And%20the%20response%20should%20contain%20user%20data",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "098c2c",
+        "hash": "b309268d",
+        "encoded": "And%20the%20response%20time%20should%20be%20less%20than%203000%20milliseconds",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "098c2c",
+        "hash": "c1b5cd1e",
+        "encoded": "@GetUserById",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "098c2c",
+        "hash": "5e6f91a8",
+        "encoded": "Scenario:%20Get%20user%20by%20ID",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "098c2c",
+        "hash": "bceb2357",
+        "encoded": "When%20I%20send%20a%20GET%20request%20to%20%22/users/2%22%20endpoint",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "098c2c",
+        "hash": "4de214d4",
+        "encoded": "Then%20the%20response%20status%20code%20should%20be%20200",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "098c2c",
+        "hash": "cd25e8fd",
+        "encoded": "And%20the%20response%20should%20contain%20user%20with%20id%20%222%22",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "098c2c",
+        "hash": "349af46c",
+        "encoded": "And%20the%20user%20should%20have%20%22email%22%20field",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "098c2c",
+        "hash": "a2c4b7a4",
+        "encoded": "And%20the%20user%20should%20have%20%22first_name%22%20field",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "098c2c",
+        "hash": "58d103b4",
+        "encoded": "@CreateUser",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "098c2c",
+        "hash": "c555fde0",
+        "encoded": "Scenario:%20Create%20a%20new%20user",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "098c2c",
+        "hash": "bcfdce29",
+        "encoded": "Given%20I%20have%20user%20data:",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "098c2c",
+        "hash": "83116728",
+        "encoded": "%7C%20name%20%7C%20John%20Doe%20%20%20%20%20%20%7C",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "098c2c",
+        "hash": "cbb4aa5b",
+        "encoded": "%7C%20job%20%20%7C%20Test%20Engineer%20%7C",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "098c2c",
+        "hash": "429aee0a",
+        "encoded": "When%20I%20send%20a%20POST%20request%20to%20%22/users%22%20endpoint%20with%20the%20user%20data",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "098c2c",
+        "hash": "31d59886",
+        "encoded": "Then%20the%20response%20status%20code%20should%20be%20201",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "098c2c",
+        "hash": "87ffca19",
+        "encoded": "And%20the%20response%20should%20contain%20the%20created%20user%20data",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "098c2c",
+        "hash": "341f8f6f",
+        "encoded": "And%20the%20response%20should%20have%20%22id%22%20field",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "098c2c",
+        "hash": "4077daeb",
+        "encoded": "And%20the%20response%20should%20have%20%22createdAt%22%20field",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "098c2c",
+        "hash": "8fe9d5b4",
+        "encoded": "@UpdateUser",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "098c2c",
+        "hash": "d095aa9d",
+        "encoded": "Scenario:%20Update%20existing%20user",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "098c2c",
+        "hash": "1698ce71",
+        "encoded": "Given%20I%20have%20updated%20user%20data:",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "098c2c",
+        "hash": "c8e2b07f",
+        "encoded": "%7C%20name%20%7C%20John%20Smith%20%20%20%20%7C",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "098c2c",
+        "hash": "68f91cd6",
+        "encoded": "%7C%20job%20%20%7C%20Senior%20Tester%20%7C",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "098c2c",
+        "hash": "6761d793",
+        "encoded": "When%20I%20send%20a%20PUT%20request%20to%20%22/users/2%22%20endpoint%20with%20the%20updated%20data",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "098c2c",
+        "hash": "e2fe3521",
+        "encoded": "Then%20the%20response%20status%20code%20should%20be%20200",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "098c2c",
+        "hash": "badc13a3",
+        "encoded": "And%20the%20response%20should%20contain%20the%20updated%20user%20data",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "098c2c",
+        "hash": "b01b2f7e",
+        "encoded": "And%20the%20response%20should%20have%20%22updatedAt%22%20field",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "098c2c",
+        "hash": "e468537b",
+        "encoded": "@DeleteUser",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "098c2c",
+        "hash": "7f48cd4e",
+        "encoded": "Scenario:%20Delete%20a%20user",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "098c2c",
+        "hash": "9bdefb36",
+        "encoded": "When%20I%20send%20a%20DELETE%20request%20to%20%22/users/2%22%20endpoint",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "098c2c",
+        "hash": "4e93e724",
+        "encoded": "Then%20the%20response%20status%20code%20should%20be%20204",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "098c2c",
+        "hash": "71cec8b7",
+        "encoded": "And%20the%20response%20body%20should%20be%20empty",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "098c2c",
+        "hash": "df225fe0",
+        "encoded": "@LoginAPI",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "098c2c",
+        "hash": "645ca0bf",
+        "encoded": "Scenario:%20User%20login%20via%20API",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "098c2c",
+        "hash": "4b0dcf78",
+        "encoded": "Given%20I%20have%20login%20credentials:",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "098c2c",
+        "hash": "92bf60dc",
+        "encoded": "%7C%20email%20%20%20%20%7C%20eve.holt@reqres.in%20%7C",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "098c2c",
+        "hash": "1927675e",
+        "encoded": "%7C%20password%20%7C%20cityslicka%20%20%20%20%20%20%20%20%20%7C",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "098c2c",
+        "hash": "05f8bbd7",
+        "encoded": "When%20I%20send%20a%20POST%20request%20to%20%22/login%22%20endpoint%20with%20credentials",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "098c2c",
+        "hash": "f814f4d6",
+        "encoded": "Then%20the%20response%20status%20code%20should%20be%20200",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "098c2c",
+        "hash": "0bcd677d",
+        "encoded": "And%20the%20response%20should%20contain%20%22token%22%20field",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "098c2c",
+        "hash": "4901e866",
+        "encoded": "And%20the%20token%20should%20not%20be%20empty",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "098c2c",
+        "hash": "931f780b",
+        "encoded": "@RegisterAPI",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "098c2c",
+        "hash": "c01e26dc",
+        "encoded": "Scenario:%20User%20registration%20via%20API",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "098c2c",
+        "hash": "137e6a5a",
+        "encoded": "Given%20I%20have%20registration%20data:",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "098c2c",
+        "hash": "69b6a7bd",
+        "encoded": "%7C%20email%20%20%20%20%7C%20eve.holt@reqres.in%20%7C",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "098c2c",
+        "hash": "af03c153",
+        "encoded": "%7C%20password%20%7C%20pistol%20%20%20%20%20%20%20%20%20%20%20%20%20%7C",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "098c2c",
+        "hash": "d7b21312",
+        "encoded": "When%20I%20send%20a%20POST%20request%20to%20%22/register%22%20endpoint%20with%20registration%20data",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "098c2c",
+        "hash": "7f91794a",
+        "encoded": "Then%20the%20response%20status%20code%20should%20be%20200",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "098c2c",
+        "hash": "7c561865",
+        "encoded": "And%20the%20response%20should%20contain%20%22id%22%20field",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "098c2c",
+        "hash": "919133b3",
+        "encoded": "And%20the%20response%20should%20contain%20%22token%22%20field",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "098c2c",
+        "hash": "446ebcee",
+        "encoded": "@InvalidEndpoint",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "098c2c",
+        "hash": "e201b529",
+        "encoded": "Scenario:%20Request%20to%20invalid%20endpoint",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "098c2c",
+        "hash": "90fa7af1",
+        "encoded": "When%20I%20send%20a%20GET%20request%20to%20%22/invalid-endpoint%22%20endpoint",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "098c2c",
+        "hash": "6722074d",
+        "encoded": "Then%20the%20response%20status%20code%20should%20be%20404",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "098c2c",
+        "hash": "648a68af",
+        "encoded": "And%20the%20response%20should%20contain%20error%20message",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "098c2c",
+        "hash": "3289d650",
+        "encoded": "@DataValidation",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "098c2c",
+        "hash": "44d6f090",
+        "encoded": "Scenario%20Outline:%20API%20data%20validation",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "098c2c",
+        "hash": "7ea1dae0",
+        "encoded": "When%20I%20send%20a%20GET%20request%20to%20%22%3Cendpoint%3E%22%20endpoint",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "098c2c",
+        "hash": "fddbc4e0",
+        "encoded": "Then%20the%20response%20status%20code%20should%20be%20%3CstatusCode%3E",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "098c2c",
+        "hash": "0aa5efc9",
+        "encoded": "And%20the%20response%20time%20should%20be%20less%20than%20%3CmaxResponseTime%3E%20milliseconds",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "098c2c",
+        "hash": "62939250",
+        "encoded": "Examples:",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "098c2c",
+        "hash": "b5bea905",
+        "encoded": "%7C%20endpoint%20%20%20%20%20%20%20%20%7C%20statusCode%20%7C%20maxResponseTime%20%7C",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "098c2c",
+        "hash": "19a41d76",
+        "encoded": "%7C%20/users%20%20%20%20%20%20%20%20%20%20%7C%20200%20%20%20%20%20%20%20%20%7C%203000%20%20%20%20%20%20%20%20%20%20%20%20%7C",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "098c2c",
+        "hash": "860ef141",
+        "encoded": "%7C%20/users/1%20%20%20%20%20%20%20%20%7C%20200%20%20%20%20%20%20%20%20%7C%202000%20%20%20%20%20%20%20%20%20%20%20%20%7C",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "098c2c",
+        "hash": "5419f027",
+        "encoded": "%7C%20/users/999%20%20%20%20%20%20%7C%20404%20%20%20%20%20%20%20%20%7C%202000%20%20%20%20%20%20%20%20%20%20%20%20%7C",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "098c2c",
+        "hash": "699c70a8",
+        "encoded": "%7C%20/unknown%20%20%20%20%20%20%20%20%7C%20404%20%20%20%20%20%20%20%20%7C%202000%20%20%20%20%20%20%20%20%20%20%20%20%7C",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

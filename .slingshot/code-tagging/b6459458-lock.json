@@ -1,0 +1,469 @@
+{
+  ".gitignore": {
+    "filename": ".gitignore",
+    "path": ".gitignore",
+    "version": "1.1",
+    "chunks": {
+      "200446": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771490097,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "4e9454f1",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "200446",
+        "hash": "d0758a28",
+        "encoded": "#%20Compiled%20class%20files",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "200446",
+        "hash": "1db225a1",
+        "encoded": "*.class",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "200446",
+        "hash": "188bb9d4",
+        "encoded": "#%20Log%20files",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "200446",
+        "hash": "1fa3b973",
+        "encoded": "*.log",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "200446",
+        "hash": "6486e864",
+        "encoded": "#%20BlueJ%20files",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "200446",
+        "hash": "d13d2f7c",
+        "encoded": "*.ctxt",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "200446",
+        "hash": "cad0b973",
+        "encoded": "#%20Mobile%20Tools%20for%20Java%20(J2ME)",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "200446",
+        "hash": "c0e2af85",
+        "encoded": ".mtj.tmp/",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "200446",
+        "hash": "22bd6e47",
+        "encoded": "#%20Package%20Files%20#",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "200446",
+        "hash": "88b696d5",
+        "encoded": "*.jar",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "200446",
+        "hash": "23f29cb8",
+        "encoded": "*.war",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "200446",
+        "hash": "54673593",
+        "encoded": "*.nar",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "200446",
+        "hash": "905382cf",
+        "encoded": "*.ear",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "200446",
+        "hash": "ef5236a6",
+        "encoded": "*.zip",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "200446",
+        "hash": "c18562e2",
+        "encoded": "*.tar.gz",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "200446",
+        "hash": "a3154c7a",
+        "encoded": "*.rar",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "200446",
+        "hash": "596c3adb",
+        "encoded": "#%20Virtual%20machine%20crash%20logs",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "200446",
+        "hash": "2159d722",
+        "encoded": "hs_err_pid*",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "200446",
+        "hash": "f9304999",
+        "encoded": "replay_pid*",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "200446",
+        "hash": "ecd0c9d9",
+        "encoded": "#%20Maven",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "200446",
+        "hash": "0878ca58",
+        "encoded": "target/",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "200446",
+        "hash": "902f4491",
+        "encoded": "pom.xml.tag",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "200446",
+        "hash": "af448684",
+        "encoded": "pom.xml.releaseBackup",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "200446",
+        "hash": "25d6d1cf",
+        "encoded": "pom.xml.versionsBackup",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "200446",
+        "hash": "1cc97d9a",
+        "encoded": "pom.xml.next",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "200446",
+        "hash": "d86d6450",
+        "encoded": "release.properties",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "200446",
+        "hash": "400b0aa6",
+        "encoded": "dependency-reduced-pom.xml",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "200446",
+        "hash": "db8df519",
+        "encoded": "buildNumber.properties",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "200446",
+        "hash": "40d67e1b",
+        "encoded": ".mvn/timing.properties",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "200446",
+        "hash": "5bd40839",
+        "encoded": ".mvn/wrapper/maven-wrapper.jar",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "200446",
+        "hash": "2ddf5135",
+        "encoded": "#%20IDE%20Files",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "200446",
+        "hash": "0dc7db0b",
+        "encoded": ".idea/",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "200446",
+        "hash": "fee9a06a",
+        "encoded": "*.iml",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "200446",
+        "hash": "71d662b3",
+        "encoded": "*.ipr",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "200446",
+        "hash": "93b02e56",
+        "encoded": "*.iws",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "200446",
+        "hash": "f286d756",
+        "encoded": ".vscode/",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "200446",
+        "hash": "9de22678",
+        "encoded": "*.swp",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "200446",
+        "hash": "c26c520a",
+        "encoded": "*.swo",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "200446",
+        "hash": "baead090",
+        "encoded": "*~",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "200446",
+        "hash": "3b5bf39a",
+        "encoded": "#%20OS%20generated%20files",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "200446",
+        "hash": "2b2da8e4",
+        "encoded": ".DS_Store",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "200446",
+        "hash": "c567aa57",
+        "encoded": ".DS_Store?",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "200446",
+        "hash": "656c0d68",
+        "encoded": "._*",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "200446",
+        "hash": "f8541733",
+        "encoded": ".Spotlight-V100",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "200446",
+        "hash": "4b8d3444",
+        "encoded": ".Trashes",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "200446",
+        "hash": "cd85130a",
+        "encoded": "ehthumbs.db",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "200446",
+        "hash": "6e893b0c",
+        "encoded": "Thumbs.db",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "200446",
+        "hash": "8fb711a4",
+        "encoded": "#%20Test%20Reports",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "200446",
+        "hash": "1dd31b07",
+        "encoded": "test-output/",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "200446",
+        "hash": "019d7171",
+        "encoded": "target/",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "200446",
+        "hash": "9c90c87f",
+        "encoded": "cucumber-reports/",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "200446",
+        "hash": "20242581",
+        "encoded": "allure-results/",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "200446",
+        "hash": "2fd6e549",
+        "encoded": "allure-report/",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "200446",
+        "hash": "50cd2c63",
+        "encoded": "screenshots/",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "200446",
+        "hash": "87329d69",
+        "encoded": "#%20Selenium%20WebDriver",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "200446",
+        "hash": "99f0952c",
+        "encoded": "webdriver/",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "200446",
+        "hash": "347ae35c",
+        "encoded": "drivers/",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "200446",
+        "hash": "92a65b62",
+        "encoded": "#%20Environment%20variables",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "200446",
+        "hash": "600a6429",
+        "encoded": ".env",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "200446",
+        "hash": "3d496eb4",
+        "encoded": ".env.local",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "200446",
+        "hash": "e51d00fb",
+        "encoded": ".env.development.local",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "200446",
+        "hash": "a388297a",
+        "encoded": ".env.test.local",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "200446",
+        "hash": "e8e12278",
+        "encoded": ".env.production.local",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "200446",
+        "hash": "66efc609",
+        "encoded": "#%20Node%20modules%20(if%20any%20frontend%20dependencies)",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "200446",
+        "hash": "23503565",
+        "encoded": "node_modules/",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "200446",
+        "hash": "0f534b02",
+        "encoded": "npm-debug.log*",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "200446",
+        "hash": "21798f56",
+        "encoded": "yarn-debug.log*",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "200446",
+        "hash": "492460c3",
+        "encoded": "yarn-error.log*",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "200446",
+        "hash": "10714bf3",
+        "encoded": "#%20Temporary%20files",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "200446",
+        "hash": "d773dfd9",
+        "encoded": "*.tmp",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "200446",
+        "hash": "cb81df8f",
+        "encoded": "*.temp",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "200446",
+        "hash": "5ecefc14",
+        "encoded": "#%20Configuration%20files%20with%20sensitive%20data",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "200446",
+        "hash": "899c7aa2",
+        "encoded": "config/local.properties",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "200446",
+        "hash": "b46d6db2",
+        "encoded": "config/secrets.properties",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

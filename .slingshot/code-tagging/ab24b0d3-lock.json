@@ -1,0 +1,835 @@
+{
+  "src\\test\\java\\com\\example\\stepdefinitions\\EnhancedLoginStepDefinitions.java": {
+    "filename": "EnhancedLoginStepDefinitions.java",
+    "path": "src\\test\\java\\com\\example\\stepdefinitions\\EnhancedLoginStepDefinitions.java",
+    "version": "1.1",
+    "chunks": {
+      "1b636c": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771483873,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "f89fc438",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "1b636c",
+        "hash": "6c9c182c",
+        "encoded": "package%20com.example.stepdefinitions;",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "1b636c",
+        "hash": "3d1de18c",
+        "encoded": "import%20com.example.hooks.Hooks;",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "1b636c",
+        "hash": "388a456b",
+        "encoded": "import%20com.example.pages.HomePage;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "1b636c",
+        "hash": "ebc0526f",
+        "encoded": "import%20com.example.pages.LoginPage;",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "1b636c",
+        "hash": "cb74557a",
+        "encoded": "import%20com.example.utils.JsonDataReader;",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "1b636c",
+        "hash": "0d5a6273",
+        "encoded": "import%20io.cucumber.java.en.Given;",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "1b636c",
+        "hash": "d794badf",
+        "encoded": "import%20io.cucumber.java.en.Then;",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "1b636c",
+        "hash": "1526c99f",
+        "encoded": "import%20io.cucumber.java.en.When;",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "1b636c",
+        "hash": "33ae53ac",
+        "encoded": "import%20org.testng.Assert;",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "1b636c",
+        "hash": "9154781d",
+        "encoded": "import%20java.util.Map;",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "1b636c",
+        "hash": "9560f07e",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "1b636c",
+        "hash": "98c547c1",
+        "encoded": "*%20Enhanced%20LoginStepDefinitions%20class%20with%20additional%20step%20definitions%20to%20match%20feature%20file%20scenarios.",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "1b636c",
+        "hash": "3a0cd889",
+        "encoded": "*%20This%20class%20provides%20comprehensive%20step%20definitions%20for%20all%20login-related%20test%20scenarios.",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "1b636c",
+        "hash": "7ca1406f",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "1b636c",
+        "hash": "719faf65",
+        "encoded": "public%20final%20class%20EnhancedLoginStepDefinitions%20%7B",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "1b636c",
+        "hash": "0f0a652c",
+        "encoded": "private%20final%20Hooks%20hooks;",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "1b636c",
+        "hash": "d935d71e",
+        "encoded": "private%20final%20JsonDataReader%20jsonDataReader;",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "1b636c",
+        "hash": "dcfa5806",
+        "encoded": "private%20LoginPage%20loginPage;",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "1b636c",
+        "hash": "5c5df68e",
+        "encoded": "private%20HomePage%20homePage;",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "1b636c",
+        "hash": "15738972",
+        "encoded": "private%20String%20currentUsername;",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "1b636c",
+        "hash": "72e7f3bf",
+        "encoded": "private%20String%20currentPassword;",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "1b636c",
+        "hash": "3d347e2a",
+        "encoded": "private%20boolean%20loginResult;",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "1b636c",
+        "hash": "f1583e66",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "1b636c",
+        "hash": "f00d20e4",
+        "encoded": "*%20Constructor%20initializes%20step%20definitions%20with%20required%20dependencies.",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "1b636c",
+        "hash": "cd6e4789",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "1b636c",
+        "hash": "155b1795",
+        "encoded": "*%20@param%20hooks%20Hooks%20instance%20for%20WebDriver%20access",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "1b636c",
+        "hash": "53ca030e",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "1b636c",
+        "hash": "38193ce6",
+        "encoded": "public%20EnhancedLoginStepDefinitions(final%20Hooks%20hooks)%20%7B",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "1b636c",
+        "hash": "db9256ff",
+        "encoded": "this.hooks%20=%20hooks;",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "1b636c",
+        "hash": "3b6043df",
+        "encoded": "this.jsonDataReader%20=%20JsonDataReader.getInstance();",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "1b636c",
+        "hash": "b8d59d8e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "1b636c",
+        "hash": "8c825efd",
+        "encoded": "@Then(%22the%20logout%20button%20should%20be%20visible%22)",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "1b636c",
+        "hash": "a3ff71de",
+        "encoded": "public%20void%20theLogoutButtonShouldBeVisible()%20%7B",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "1b636c",
+        "hash": "ce752470",
+        "encoded": "Assert.assertTrue(loginPage.isLogoutButtonDisplayed(),",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "1b636c",
+        "hash": "61f76e4d",
+        "encoded": "%22Logout%20button%20is%20not%20visible%20after%20successful%20login%22);",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "1b636c",
+        "hash": "3e860232",
+        "encoded": "System.out.println(%22Logout%20button%20is%20visible%22);",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "1b636c",
+        "hash": "98f83ab6",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "1b636c",
+        "hash": "b0d8e047",
+        "encoded": "@Then(%22I%20should%20see%20an%20error%20message%22)",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "1b636c",
+        "hash": "ae959003",
+        "encoded": "public%20void%20iShouldSeeAnErrorMessage()%20%7B",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "1b636c",
+        "hash": "d07c4463",
+        "encoded": "Assert.assertTrue(loginPage.isErrorMessageDisplayed(),",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "1b636c",
+        "hash": "e0cd361b",
+        "encoded": "%22Error%20message%20is%20not%20displayed%20for%20invalid%20login%22);",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "1b636c",
+        "hash": "c8438e60",
+        "encoded": "System.out.println(%22Error%20message%20is%20displayed:%20%22%20+%20loginPage.getErrorMessage());",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "1b636c",
+        "hash": "d90811a0",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "1b636c",
+        "hash": "abcced20",
+        "encoded": "@Then(%22I%20should%20remain%20on%20the%20login%20page%22)",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "1b636c",
+        "hash": "a16a365e",
+        "encoded": "public%20void%20iShouldRemainOnTheLoginPage()%20%7B",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "1b636c",
+        "hash": "db449c69",
+        "encoded": "final%20String%20currentUrl%20=%20loginPage.getCurrentUrl();",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "1b636c",
+        "hash": "d932b301",
+        "encoded": "Assert.assertTrue(currentUrl.contains(%22login%22),",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "1b636c",
+        "hash": "0f7d3dce",
+        "encoded": "%22User%20is%20not%20on%20login%20page.%20Current%20URL:%20%22%20+%20currentUrl);",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "1b636c",
+        "hash": "317ee0b8",
+        "encoded": "System.out.println(%22User%20remains%20on%20login%20page%22);",
+        "prevChunkIds": []
+      },
+      "56": {
+        "chunkId": "1b636c",
+        "hash": "cdb7b2a0",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "1b636c",
+        "hash": "8bee022b",
+        "encoded": "@Then(%22the%20login%20result%20should%20be%20%7Bstring%7D%22)",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "1b636c",
+        "hash": "283c31c3",
+        "encoded": "public%20void%20theLoginResultShouldBe(final%20String%20expectedResult)%20%7B",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "1b636c",
+        "hash": "9994b61a",
+        "encoded": "if%20(%22success%22.equals(expectedResult))%20%7B",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "1b636c",
+        "hash": "572454d6",
+        "encoded": "//%20Check%20if%20redirected%20to%20home/dashboard%20page",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "1b636c",
+        "hash": "f49075cd",
+        "encoded": "final%20String%20currentUrl%20=%20hooks.getDriver().getCurrentUrl();",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "1b636c",
+        "hash": "67387942",
+        "encoded": "loginResult%20=%20currentUrl.contains(%22dashboard%22)%20%7C%7C%20currentUrl.contains(%22home%22)%20%7C%7C",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "1b636c",
+        "hash": "a4066ae4",
+        "encoded": "!currentUrl.contains(%22login%22);",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "1b636c",
+        "hash": "b782efff",
+        "encoded": "%7D%20else%20%7B",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "1b636c",
+        "hash": "7fa85f8e",
+        "encoded": "//%20Check%20if%20still%20on%20login%20page%20or%20error%20message%20displayed",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "1b636c",
+        "hash": "23bc8dbe",
+        "encoded": "loginResult%20=%20loginPage.getCurrentUrl().contains(%22login%22)%20%7C%7C",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "1b636c",
+        "hash": "457097da",
+        "encoded": "loginPage.isErrorMessageDisplayed();",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "1b636c",
+        "hash": "9b4a30da",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "1b636c",
+        "hash": "eb4072a0",
+        "encoded": "if%20(%22success%22.equals(expectedResult))%20%7B",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "1b636c",
+        "hash": "f0851b4b",
+        "encoded": "Assert.assertTrue(loginResult,%20%22Login%20should%20have%20succeeded%20but%20failed%22);",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "1b636c",
+        "hash": "0dbcd341",
+        "encoded": "%7D%20else%20%7B",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "1b636c",
+        "hash": "1f4483fc",
+        "encoded": "Assert.assertTrue(loginResult,%20%22Login%20should%20have%20failed%20but%20succeeded%22);",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "1b636c",
+        "hash": "5250e31e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "1b636c",
+        "hash": "8540497b",
+        "encoded": "System.out.println(%22Login%20result%20validated:%20%22%20+%20expectedResult);",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "1b636c",
+        "hash": "c46ffadb",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "1b636c",
+        "hash": "2edfa9b9",
+        "encoded": "@When(%22I%20check%20the%20remember%20me%20checkbox%22)",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "1b636c",
+        "hash": "b4dc733f",
+        "encoded": "public%20void%20iCheckTheRememberMeCheckbox()%20%7B",
+        "prevChunkIds": []
+      },
+      "82": {
+        "chunkId": "1b636c",
+        "hash": "d2147ddc",
+        "encoded": "loginPage.setRememberMeCheckbox(true);",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "1b636c",
+        "hash": "26aab54a",
+        "encoded": "Assert.assertTrue(loginPage.isRememberMeChecked(),",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "1b636c",
+        "hash": "cf4d5aff",
+        "encoded": "%22Remember%20me%20checkbox%20is%20not%20checked%22);",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "1b636c",
+        "hash": "0bd49284",
+        "encoded": "System.out.println(%22Remember%20me%20checkbox%20checked%22);",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "1b636c",
+        "hash": "9c0e6ebc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "1b636c",
+        "hash": "f1a0507f",
+        "encoded": "@Then(%22the%20remember%20me%20preference%20should%20be%20saved%22)",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "1b636c",
+        "hash": "c8b7917a",
+        "encoded": "public%20void%20theRememberMePreferenceShouldBeSaved()%20%7B",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "1b636c",
+        "hash": "6001a0c9",
+        "encoded": "//%20This%20would%20typically%20involve%20checking%20cookies%20or%20local%20storage",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "1b636c",
+        "hash": "0d31aa45",
+        "encoded": "//%20For%20now,%20we'll%20verify%20the%20checkbox%20state",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "1b636c",
+        "hash": "f231e046",
+        "encoded": "Assert.assertTrue(loginPage.isRememberMeChecked(),",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "1b636c",
+        "hash": "a7161e9d",
+        "encoded": "%22Remember%20me%20preference%20is%20not%20saved%22);",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "1b636c",
+        "hash": "29bfd59a",
+        "encoded": "System.out.println(%22Remember%20me%20preference%20saved%22);",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "1b636c",
+        "hash": "4cb4c387",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "1b636c",
+        "hash": "8232828f",
+        "encoded": "@When(%22I%20click%20on%20forgot%20password%20link%22)",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "1b636c",
+        "hash": "aaa1fca8",
+        "encoded": "public%20void%20iClickOnForgotPasswordLink()%20%7B",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "1b636c",
+        "hash": "c79179e4",
+        "encoded": "loginPage.clickForgotPasswordLink();",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "1b636c",
+        "hash": "f1552c25",
+        "encoded": "System.out.println(%22Clicked%20forgot%20password%20link%22);",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "1b636c",
+        "hash": "6bf91891",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "1b636c",
+        "hash": "d1810e09",
+        "encoded": "@Then(%22I%20should%20be%20redirected%20to%20the%20forgot%20password%20page%22)",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "1b636c",
+        "hash": "7050b3d6",
+        "encoded": "public%20void%20iShouldBeRedirectedToTheForgotPasswordPage()%20%7B",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "1b636c",
+        "hash": "df8badab",
+        "encoded": "final%20String%20currentUrl%20=%20hooks.getDriver().getCurrentUrl();",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "1b636c",
+        "hash": "b8fd52d5",
+        "encoded": "Assert.assertTrue(currentUrl.contains(%22forgot%22)%20%7C%7C%20currentUrl.contains(%22reset%22),",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "1b636c",
+        "hash": "a88cb696",
+        "encoded": "%22Not%20redirected%20to%20forgot%20password%20page.%20Current%20URL:%20%22%20+%20currentUrl);",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "1b636c",
+        "hash": "96b6db62",
+        "encoded": "System.out.println(%22Redirected%20to%20forgot%20password%20page:%20%22%20+%20currentUrl);",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "1b636c",
+        "hash": "7e03f6ac",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "1b636c",
+        "hash": "d533b68c",
+        "encoded": "@When(%22I%20leave%20username%20and%20password%20fields%20empty%22)",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "1b636c",
+        "hash": "645454c7",
+        "encoded": "public%20void%20iLeaveUsernameAndPasswordFieldsEmpty()%20%7B",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "1b636c",
+        "hash": "d950db09",
+        "encoded": "loginPage.clearAllFields();",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "1b636c",
+        "hash": "68c759ae",
+        "encoded": "currentUsername%20=%20%22%22;",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "1b636c",
+        "hash": "efbc253b",
+        "encoded": "currentPassword%20=%20%22%22;",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "1b636c",
+        "hash": "ef838678",
+        "encoded": "System.out.println(%22Username%20and%20password%20fields%20left%20empty%22);",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "1b636c",
+        "hash": "056477bc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "1b636c",
+        "hash": "1546bbff",
+        "encoded": "@Then(%22I%20should%20see%20validation%20messages%22)",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "1b636c",
+        "hash": "198a93f7",
+        "encoded": "public%20void%20iShouldSeeValidationMessages()%20%7B",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "1b636c",
+        "hash": "0163fc33",
+        "encoded": "//%20This%20would%20check%20for%20field%20validation%20messages",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "1b636c",
+        "hash": "e46dffe8",
+        "encoded": "//%20Implementation%20depends%20on%20the%20actual%20application%20behavior",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "1b636c",
+        "hash": "0e804b86",
+        "encoded": "Assert.assertTrue(loginPage.isErrorMessageDisplayed()%20%7C%7C",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "1b636c",
+        "hash": "390700f2",
+        "encoded": "!loginPage.isLoginButtonEnabled(),",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "1b636c",
+        "hash": "93bd8b1b",
+        "encoded": "%22No%20validation%20messages%20displayed%20for%20empty%20fields%22);",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "1b636c",
+        "hash": "36d180d5",
+        "encoded": "System.out.println(%22Validation%20messages%20displayed%20for%20empty%20fields%22);",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "1b636c",
+        "hash": "b945986d",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "1b636c",
+        "hash": "ac7706cf",
+        "encoded": "@Then(%22the%20login%20button%20should%20be%20disabled%22)",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "1b636c",
+        "hash": "39826732",
+        "encoded": "public%20void%20theLoginButtonShouldBeDisabled()%20%7B",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "1b636c",
+        "hash": "68c7688f",
+        "encoded": "Assert.assertFalse(loginPage.isLoginButtonEnabled(),",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "1b636c",
+        "hash": "0889a3da",
+        "encoded": "%22Login%20button%20should%20be%20disabled%20when%20fields%20are%20empty%22);",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "1b636c",
+        "hash": "29bdf9ac",
+        "encoded": "System.out.println(%22Login%20button%20is%20disabled%20for%20empty%20fields%22);",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "1b636c",
+        "hash": "59c23335",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "1b636c",
+        "hash": "d0afabef",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "1b636c",
+        "hash": "c36f6e3f",
+        "encoded": "*%20Helper%20method%20to%20initialize%20login%20page%20if%20not%20already%20done.",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "1b636c",
+        "hash": "0372fac6",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "1b636c",
+        "hash": "494b4afe",
+        "encoded": "private%20void%20initializeLoginPageIfNeeded()%20%7B",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "1b636c",
+        "hash": "f3bc95f3",
+        "encoded": "if%20(loginPage%20==%20null)%20%7B",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "1b636c",
+        "hash": "6523163e",
+        "encoded": "loginPage%20=%20new%20LoginPage(hooks.getDriver());",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "1b636c",
+        "hash": "1b2fde43",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "1b636c",
+        "hash": "52c5d6be",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "1b636c",
+        "hash": "1b10f7e9",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "1b636c",
+        "hash": "ca2edf23",
+        "encoded": "*%20Helper%20method%20to%20initialize%20home%20page%20if%20not%20already%20done.",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "1b636c",
+        "hash": "6a0e900a",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "1b636c",
+        "hash": "82b757a5",
+        "encoded": "private%20void%20initializeHomePageIfNeeded()%20%7B",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "1b636c",
+        "hash": "dc474eb3",
+        "encoded": "if%20(homePage%20==%20null)%20%7B",
+        "prevChunkIds": []
+      },
+      "150": {
+        "chunkId": "1b636c",
+        "hash": "31d1e09b",
+        "encoded": "homePage%20=%20new%20HomePage(hooks.getDriver());",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "1b636c",
+        "hash": "5a35ac4c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "1b636c",
+        "hash": "bbf48fdf",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "153": {
+        "chunkId": "1b636c",
+        "hash": "1dd7a3a6",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

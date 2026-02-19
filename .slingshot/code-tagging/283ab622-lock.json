@@ -1,0 +1,1771 @@
+{
+  "src\\main\\java\\com\\example\\utils\\ApiUtils.java": {
+    "filename": "ApiUtils.java",
+    "path": "src\\main\\java\\com\\example\\utils\\ApiUtils.java",
+    "version": "1.1",
+    "chunks": {
+      "ec701d": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771482681,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "3ccf0afc",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "ec701d",
+        "hash": "6f3dc870",
+        "encoded": "package%20com.example.utils;",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "ec701d",
+        "hash": "7da04bf2",
+        "encoded": "import%20io.restassured.RestAssured;",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "ec701d",
+        "hash": "7c5a5169",
+        "encoded": "import%20io.restassured.http.ContentType;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "ec701d",
+        "hash": "8a779263",
+        "encoded": "import%20io.restassured.response.Response;",
+        "prevChunkIds": []
+      },
+      "5": {
+        "chunkId": "ec701d",
+        "hash": "59721aa4",
+        "encoded": "import%20io.restassured.specification.RequestSpecification;",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "ec701d",
+        "hash": "330a1d52",
+        "encoded": "import%20java.util.Map;",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "ec701d",
+        "hash": "580617d3",
+        "encoded": "import%20java.util.Objects;",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "ec701d",
+        "hash": "87707c3e",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "ec701d",
+        "hash": "6002a8b2",
+        "encoded": "*%20ApiUtils%20class%20provides%20wrapper%20methods%20for%20common%20RestAssured%20operations.",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "ec701d",
+        "hash": "ae4be0e3",
+        "encoded": "*%20This%20utility%20class%20abstracts%20the%20complexities%20of%20setting%20up%20HTTP%20requests%20and%20responses.",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "ec701d",
+        "hash": "cf766215",
+        "encoded": "*%20All%20methods%20return%20RestAssured%20Response%20objects%20for%20flexible%20validation%20in%20test%20scenarios.",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "ec701d",
+        "hash": "8080ad43",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "ec701d",
+        "hash": "b264e108",
+        "encoded": "public%20final%20class%20ApiUtils%20%7B",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "ec701d",
+        "hash": "e3099033",
+        "encoded": "private%20final%20ConfigReader%20configReader;",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "ec701d",
+        "hash": "397f401e",
+        "encoded": "private%20final%20String%20baseUri;",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "ec701d",
+        "hash": "7b6e6e62",
+        "encoded": "private%20final%20int%20timeout;",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "ec701d",
+        "hash": "6fcead9b",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "ec701d",
+        "hash": "f0493ef4",
+        "encoded": "*%20Constructor%20initializes%20ApiUtils%20with%20configuration%20settings.",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "ec701d",
+        "hash": "d3c91f81",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "ec701d",
+        "hash": "b9109d6b",
+        "encoded": "public%20ApiUtils()%20%7B",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "ec701d",
+        "hash": "cc560c17",
+        "encoded": "this.configReader%20=%20ConfigReader.getInstance();",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "ec701d",
+        "hash": "02097364",
+        "encoded": "this.baseUri%20=%20configReader.getApiBaseUrl();",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "ec701d",
+        "hash": "241e8a49",
+        "encoded": "this.timeout%20=%20configReader.getApiTimeout();",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "ec701d",
+        "hash": "876bef43",
+        "encoded": "//%20Set%20base%20URI%20for%20RestAssured",
+        "prevChunkIds": []
+      },
+      "29": {
+        "chunkId": "ec701d",
+        "hash": "120de35d",
+        "encoded": "RestAssured.baseURI%20=%20baseUri;",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "ec701d",
+        "hash": "cfdac52c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "ec701d",
+        "hash": "de2fae64",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "ec701d",
+        "hash": "7e5aabba",
+        "encoded": "*%20Creates%20a%20basic%20request%20specification%20with%20common%20settings.",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "ec701d",
+        "hash": "ad2e9b88",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "ec701d",
+        "hash": "88e9c808",
+        "encoded": "*%20@return%20RequestSpecification%20with%20default%20settings",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "ec701d",
+        "hash": "ca9f8ba0",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "ec701d",
+        "hash": "3f8ab6d2",
+        "encoded": "private%20RequestSpecification%20createBaseRequest()%20%7B",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "ec701d",
+        "hash": "59185d26",
+        "encoded": "return%20RestAssured.given()",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "ec701d",
+        "hash": "4b824fb3",
+        "encoded": ".contentType(ContentType.JSON)",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "ec701d",
+        "hash": "1b9a53b9",
+        "encoded": ".accept(ContentType.JSON)",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "ec701d",
+        "hash": "97fa4972",
+        "encoded": ".timeout(timeout);",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "ec701d",
+        "hash": "5663967b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "ec701d",
+        "hash": "acdd418f",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "ec701d",
+        "hash": "d904a82b",
+        "encoded": "*%20Sends%20a%20GET%20request%20to%20the%20specified%20endpoint.",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "ec701d",
+        "hash": "9fb4c19d",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "ec701d",
+        "hash": "638a840d",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint%20path",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "ec701d",
+        "hash": "bea195ce",
+        "encoded": "*%20@return%20Response%20object",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "ec701d",
+        "hash": "de9b4ec8",
+        "encoded": "*%20@throws%20IllegalArgumentException%20if%20endpoint%20is%20null%20or%20empty",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "ec701d",
+        "hash": "2afef828",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "ec701d",
+        "hash": "6a74d798",
+        "encoded": "public%20Response%20sendGetRequest(final%20String%20endpoint)%20%7B",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "ec701d",
+        "hash": "8a09286e",
+        "encoded": "Objects.requireNonNull(endpoint,%20%22Endpoint%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "ec701d",
+        "hash": "a04302a5",
+        "encoded": "if%20(endpoint.trim().isEmpty())%20%7B",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "ec701d",
+        "hash": "46bf3b52",
+        "encoded": "throw%20new%20IllegalArgumentException(%22Endpoint%20cannot%20be%20empty%22);",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "ec701d",
+        "hash": "2ef1d392",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "ec701d",
+        "hash": "7fade2a9",
+        "encoded": "return%20createBaseRequest()",
+        "prevChunkIds": []
+      },
+      "58": {
+        "chunkId": "ec701d",
+        "hash": "4eef68c0",
+        "encoded": ".when()",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "ec701d",
+        "hash": "fbf80b44",
+        "encoded": ".get(endpoint)",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "ec701d",
+        "hash": "a9a89f71",
+        "encoded": ".then()",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "ec701d",
+        "hash": "273270ae",
+        "encoded": ".extract()",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "ec701d",
+        "hash": "785db93c",
+        "encoded": ".response();",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "ec701d",
+        "hash": "78db855a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "ec701d",
+        "hash": "c50c01c3",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "ec701d",
+        "hash": "af7a1fc1",
+        "encoded": "*%20Sends%20a%20GET%20request%20with%20query%20parameters.",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "ec701d",
+        "hash": "58dd3c54",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "68": {
+        "chunkId": "ec701d",
+        "hash": "70696795",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint%20path",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "ec701d",
+        "hash": "f40f29c4",
+        "encoded": "*%20@param%20queryParams%20query%20parameters%20as%20key-value%20pairs",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "ec701d",
+        "hash": "645ce49b",
+        "encoded": "*%20@return%20Response%20object",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "ec701d",
+        "hash": "848553ec",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "ec701d",
+        "hash": "37a2e612",
+        "encoded": "public%20Response%20sendGetRequest(final%20String%20endpoint,%20final%20Map%3CString,%20Object%3E%20queryParams)%20%7B",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "ec701d",
+        "hash": "23e791b6",
+        "encoded": "Objects.requireNonNull(endpoint,%20%22Endpoint%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "ec701d",
+        "hash": "40280d82",
+        "encoded": "Objects.requireNonNull(queryParams,%20%22Query%20parameters%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "ec701d",
+        "hash": "ddfeb8cd",
+        "encoded": "RequestSpecification%20request%20=%20createBaseRequest();",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "ec701d",
+        "hash": "2e3f0bdd",
+        "encoded": "//%20Add%20query%20parameters",
+        "prevChunkIds": []
+      },
+      "79": {
+        "chunkId": "ec701d",
+        "hash": "0e46d251",
+        "encoded": "for%20(Map.Entry%3CString,%20Object%3E%20param%20:%20queryParams.entrySet())%20%7B",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "ec701d",
+        "hash": "93a66dc4",
+        "encoded": "request.queryParam(param.getKey(),%20param.getValue());",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "ec701d",
+        "hash": "d6938858",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "ec701d",
+        "hash": "b924e5eb",
+        "encoded": "return%20request",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "ec701d",
+        "hash": "b23f42de",
+        "encoded": ".when()",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "ec701d",
+        "hash": "77321dbd",
+        "encoded": ".get(endpoint)",
+        "prevChunkIds": []
+      },
+      "86": {
+        "chunkId": "ec701d",
+        "hash": "33d0245e",
+        "encoded": ".then()",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "ec701d",
+        "hash": "5598f7c3",
+        "encoded": ".extract()",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "ec701d",
+        "hash": "7e82f3bc",
+        "encoded": ".response();",
+        "prevChunkIds": []
+      },
+      "89": {
+        "chunkId": "ec701d",
+        "hash": "9b477039",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "ec701d",
+        "hash": "78465aaa",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "ec701d",
+        "hash": "b6e39bf9",
+        "encoded": "*%20Sends%20a%20GET%20request%20with%20headers.",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "ec701d",
+        "hash": "1100cd88",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "ec701d",
+        "hash": "62d746b7",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint%20path",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "ec701d",
+        "hash": "c4e55ecb",
+        "encoded": "*%20@param%20headers%20request%20headers%20as%20key-value%20pairs",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "ec701d",
+        "hash": "82242275",
+        "encoded": "*%20@return%20Response%20object",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "ec701d",
+        "hash": "2ed3f9b0",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "ec701d",
+        "hash": "4c43f7f1",
+        "encoded": "public%20Response%20sendGetRequestWithHeaders(final%20String%20endpoint,%20final%20Map%3CString,%20String%3E%20headers)%20%7B",
+        "prevChunkIds": []
+      },
+      "99": {
+        "chunkId": "ec701d",
+        "hash": "217c5956",
+        "encoded": "Objects.requireNonNull(endpoint,%20%22Endpoint%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "ec701d",
+        "hash": "7bb916a3",
+        "encoded": "Objects.requireNonNull(headers,%20%22Headers%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "ec701d",
+        "hash": "802c44a9",
+        "encoded": "return%20createBaseRequest()",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "ec701d",
+        "hash": "317142ff",
+        "encoded": ".headers(headers)",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "ec701d",
+        "hash": "01abac3b",
+        "encoded": ".when()",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "ec701d",
+        "hash": "0b20e4c7",
+        "encoded": ".get(endpoint)",
+        "prevChunkIds": []
+      },
+      "106": {
+        "chunkId": "ec701d",
+        "hash": "a01d2390",
+        "encoded": ".then()",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "ec701d",
+        "hash": "14e28b65",
+        "encoded": ".extract()",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "ec701d",
+        "hash": "681a35e6",
+        "encoded": ".response();",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "ec701d",
+        "hash": "7e03f6ac",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "ec701d",
+        "hash": "8b126dc4",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "ec701d",
+        "hash": "1e132f48",
+        "encoded": "*%20Sends%20a%20POST%20request%20with%20JSON%20body.",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "ec701d",
+        "hash": "6ebf107b",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "ec701d",
+        "hash": "233bee15",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint%20path",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "ec701d",
+        "hash": "462eaf07",
+        "encoded": "*%20@param%20requestBody%20request%20body%20as%20JSON%20string%20or%20object",
+        "prevChunkIds": []
+      },
+      "116": {
+        "chunkId": "ec701d",
+        "hash": "e8b75b9b",
+        "encoded": "*%20@return%20Response%20object",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "ec701d",
+        "hash": "7db054a7",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "ec701d",
+        "hash": "35088603",
+        "encoded": "public%20Response%20sendPostRequest(final%20String%20endpoint,%20final%20Object%20requestBody)%20%7B",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "ec701d",
+        "hash": "5c5f678e",
+        "encoded": "Objects.requireNonNull(endpoint,%20%22Endpoint%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "ec701d",
+        "hash": "2f36677e",
+        "encoded": "Objects.requireNonNull(requestBody,%20%22Request%20body%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "ec701d",
+        "hash": "7d38829e",
+        "encoded": "return%20createBaseRequest()",
+        "prevChunkIds": []
+      },
+      "123": {
+        "chunkId": "ec701d",
+        "hash": "933e0dde",
+        "encoded": ".body(requestBody)",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "ec701d",
+        "hash": "367582e8",
+        "encoded": ".when()",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "ec701d",
+        "hash": "7434531c",
+        "encoded": ".post(endpoint)",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "ec701d",
+        "hash": "d19d4275",
+        "encoded": ".then()",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "ec701d",
+        "hash": "e7ce7f25",
+        "encoded": ".extract()",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "ec701d",
+        "hash": "24e5dd9f",
+        "encoded": ".response();",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "ec701d",
+        "hash": "ff6991dc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "ec701d",
+        "hash": "62e7f37b",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "ec701d",
+        "hash": "6f0056a7",
+        "encoded": "*%20Sends%20a%20POST%20request%20with%20headers%20and%20JSON%20body.",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "ec701d",
+        "hash": "bf49a931",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "134": {
+        "chunkId": "ec701d",
+        "hash": "3ca6a0e1",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint%20path",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "ec701d",
+        "hash": "96b45394",
+        "encoded": "*%20@param%20requestBody%20request%20body%20as%20JSON%20string%20or%20object",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "ec701d",
+        "hash": "49df84a7",
+        "encoded": "*%20@param%20headers%20request%20headers%20as%20key-value%20pairs",
+        "prevChunkIds": []
+      },
+      "137": {
+        "chunkId": "ec701d",
+        "hash": "9ec516a6",
+        "encoded": "*%20@return%20Response%20object",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "ec701d",
+        "hash": "0372fac6",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "ec701d",
+        "hash": "265f9205",
+        "encoded": "public%20Response%20sendPostRequest(final%20String%20endpoint,%20final%20Object%20requestBody,%20final%20Map%3CString,%20String%3E%20headers)%20%7B",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "ec701d",
+        "hash": "c023ac6a",
+        "encoded": "Objects.requireNonNull(endpoint,%20%22Endpoint%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "141": {
+        "chunkId": "ec701d",
+        "hash": "10e00421",
+        "encoded": "Objects.requireNonNull(requestBody,%20%22Request%20body%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "ec701d",
+        "hash": "e91e96d2",
+        "encoded": "Objects.requireNonNull(headers,%20%22Headers%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "144": {
+        "chunkId": "ec701d",
+        "hash": "7c71202d",
+        "encoded": "return%20createBaseRequest()",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "ec701d",
+        "hash": "4f40a051",
+        "encoded": ".headers(headers)",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "ec701d",
+        "hash": "0c4d5181",
+        "encoded": ".body(requestBody)",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "ec701d",
+        "hash": "d8b1043b",
+        "encoded": ".when()",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "ec701d",
+        "hash": "cc6f6d68",
+        "encoded": ".post(endpoint)",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "ec701d",
+        "hash": "e5409ec8",
+        "encoded": ".then()",
+        "prevChunkIds": []
+      },
+      "150": {
+        "chunkId": "ec701d",
+        "hash": "90fd4528",
+        "encoded": ".extract()",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "ec701d",
+        "hash": "9c6bd4c9",
+        "encoded": ".response();",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "ec701d",
+        "hash": "bbf48fdf",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "154": {
+        "chunkId": "ec701d",
+        "hash": "d8f5956c",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "155": {
+        "chunkId": "ec701d",
+        "hash": "d9f800da",
+        "encoded": "*%20Sends%20a%20PUT%20request%20with%20JSON%20body.",
+        "prevChunkIds": []
+      },
+      "156": {
+        "chunkId": "ec701d",
+        "hash": "79ef074c",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "157": {
+        "chunkId": "ec701d",
+        "hash": "ccc08dd8",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint%20path",
+        "prevChunkIds": []
+      },
+      "158": {
+        "chunkId": "ec701d",
+        "hash": "1038dcfe",
+        "encoded": "*%20@param%20requestBody%20request%20body%20as%20JSON%20string%20or%20object",
+        "prevChunkIds": []
+      },
+      "159": {
+        "chunkId": "ec701d",
+        "hash": "26897aab",
+        "encoded": "*%20@return%20Response%20object",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "ec701d",
+        "hash": "b03d2119",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "161": {
+        "chunkId": "ec701d",
+        "hash": "d7838a00",
+        "encoded": "public%20Response%20sendPutRequest(final%20String%20endpoint,%20final%20Object%20requestBody)%20%7B",
+        "prevChunkIds": []
+      },
+      "162": {
+        "chunkId": "ec701d",
+        "hash": "2f11c474",
+        "encoded": "Objects.requireNonNull(endpoint,%20%22Endpoint%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "163": {
+        "chunkId": "ec701d",
+        "hash": "6a029883",
+        "encoded": "Objects.requireNonNull(requestBody,%20%22Request%20body%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "165": {
+        "chunkId": "ec701d",
+        "hash": "b42fccc0",
+        "encoded": "return%20createBaseRequest()",
+        "prevChunkIds": []
+      },
+      "166": {
+        "chunkId": "ec701d",
+        "hash": "808ebf38",
+        "encoded": ".body(requestBody)",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "ec701d",
+        "hash": "1c3adf9e",
+        "encoded": ".when()",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "ec701d",
+        "hash": "ef703c33",
+        "encoded": ".put(endpoint)",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "ec701d",
+        "hash": "1c4be09a",
+        "encoded": ".then()",
+        "prevChunkIds": []
+      },
+      "170": {
+        "chunkId": "ec701d",
+        "hash": "0cb1ae13",
+        "encoded": ".extract()",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "ec701d",
+        "hash": "494ebd5d",
+        "encoded": ".response();",
+        "prevChunkIds": []
+      },
+      "172": {
+        "chunkId": "ec701d",
+        "hash": "6577ae4e",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "174": {
+        "chunkId": "ec701d",
+        "hash": "27dc3225",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "175": {
+        "chunkId": "ec701d",
+        "hash": "d18ba809",
+        "encoded": "*%20Sends%20a%20PUT%20request%20with%20headers%20and%20JSON%20body.",
+        "prevChunkIds": []
+      },
+      "176": {
+        "chunkId": "ec701d",
+        "hash": "73ca4176",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "ec701d",
+        "hash": "f2b85a7d",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint%20path",
+        "prevChunkIds": []
+      },
+      "178": {
+        "chunkId": "ec701d",
+        "hash": "e80cb97c",
+        "encoded": "*%20@param%20requestBody%20request%20body%20as%20JSON%20string%20or%20object",
+        "prevChunkIds": []
+      },
+      "179": {
+        "chunkId": "ec701d",
+        "hash": "aeaec106",
+        "encoded": "*%20@param%20headers%20request%20headers%20as%20key-value%20pairs",
+        "prevChunkIds": []
+      },
+      "180": {
+        "chunkId": "ec701d",
+        "hash": "351c56ec",
+        "encoded": "*%20@return%20Response%20object",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "ec701d",
+        "hash": "68078d53",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "ec701d",
+        "hash": "e3673fdf",
+        "encoded": "public%20Response%20sendPutRequest(final%20String%20endpoint,%20final%20Object%20requestBody,%20final%20Map%3CString,%20String%3E%20headers)%20%7B",
+        "prevChunkIds": []
+      },
+      "183": {
+        "chunkId": "ec701d",
+        "hash": "00810429",
+        "encoded": "Objects.requireNonNull(endpoint,%20%22Endpoint%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "184": {
+        "chunkId": "ec701d",
+        "hash": "c5b187d3",
+        "encoded": "Objects.requireNonNull(requestBody,%20%22Request%20body%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "ec701d",
+        "hash": "17d52363",
+        "encoded": "Objects.requireNonNull(headers,%20%22Headers%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "ec701d",
+        "hash": "d07f0097",
+        "encoded": "return%20createBaseRequest()",
+        "prevChunkIds": []
+      },
+      "188": {
+        "chunkId": "ec701d",
+        "hash": "ca0f2a58",
+        "encoded": ".headers(headers)",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "ec701d",
+        "hash": "fcf42e74",
+        "encoded": ".body(requestBody)",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "ec701d",
+        "hash": "d46c4a20",
+        "encoded": ".when()",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "ec701d",
+        "hash": "fecd15da",
+        "encoded": ".put(endpoint)",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "ec701d",
+        "hash": "3c44547e",
+        "encoded": ".then()",
+        "prevChunkIds": []
+      },
+      "193": {
+        "chunkId": "ec701d",
+        "hash": "51407f16",
+        "encoded": ".extract()",
+        "prevChunkIds": []
+      },
+      "194": {
+        "chunkId": "ec701d",
+        "hash": "cafe06c9",
+        "encoded": ".response();",
+        "prevChunkIds": []
+      },
+      "195": {
+        "chunkId": "ec701d",
+        "hash": "ca78192d",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "197": {
+        "chunkId": "ec701d",
+        "hash": "80482c40",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "ec701d",
+        "hash": "1a1f26a8",
+        "encoded": "*%20Sends%20a%20PATCH%20request%20with%20JSON%20body.",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "ec701d",
+        "hash": "b89723b6",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "ec701d",
+        "hash": "21c84796",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint%20path",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "ec701d",
+        "hash": "493db665",
+        "encoded": "*%20@param%20requestBody%20request%20body%20as%20JSON%20string%20or%20object",
+        "prevChunkIds": []
+      },
+      "202": {
+        "chunkId": "ec701d",
+        "hash": "23bf7aea",
+        "encoded": "*%20@return%20Response%20object",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "ec701d",
+        "hash": "1bead71e",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "204": {
+        "chunkId": "ec701d",
+        "hash": "6d482091",
+        "encoded": "public%20Response%20sendPatchRequest(final%20String%20endpoint,%20final%20Object%20requestBody)%20%7B",
+        "prevChunkIds": []
+      },
+      "205": {
+        "chunkId": "ec701d",
+        "hash": "49d58f70",
+        "encoded": "Objects.requireNonNull(endpoint,%20%22Endpoint%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "206": {
+        "chunkId": "ec701d",
+        "hash": "abb41d16",
+        "encoded": "Objects.requireNonNull(requestBody,%20%22Request%20body%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "208": {
+        "chunkId": "ec701d",
+        "hash": "96a68af1",
+        "encoded": "return%20createBaseRequest()",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "ec701d",
+        "hash": "6e0f7833",
+        "encoded": ".body(requestBody)",
+        "prevChunkIds": []
+      },
+      "210": {
+        "chunkId": "ec701d",
+        "hash": "df0f3c35",
+        "encoded": ".when()",
+        "prevChunkIds": []
+      },
+      "211": {
+        "chunkId": "ec701d",
+        "hash": "7ac7f9e5",
+        "encoded": ".patch(endpoint)",
+        "prevChunkIds": []
+      },
+      "212": {
+        "chunkId": "ec701d",
+        "hash": "c04edc69",
+        "encoded": ".then()",
+        "prevChunkIds": []
+      },
+      "213": {
+        "chunkId": "ec701d",
+        "hash": "9b2529d7",
+        "encoded": ".extract()",
+        "prevChunkIds": []
+      },
+      "214": {
+        "chunkId": "ec701d",
+        "hash": "d65969e4",
+        "encoded": ".response();",
+        "prevChunkIds": []
+      },
+      "215": {
+        "chunkId": "ec701d",
+        "hash": "8da2b88b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "217": {
+        "chunkId": "ec701d",
+        "hash": "0da6a98d",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "218": {
+        "chunkId": "ec701d",
+        "hash": "4e7f671a",
+        "encoded": "*%20Sends%20a%20DELETE%20request.",
+        "prevChunkIds": []
+      },
+      "219": {
+        "chunkId": "ec701d",
+        "hash": "1ff42d43",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "220": {
+        "chunkId": "ec701d",
+        "hash": "e0caa3fd",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint%20path",
+        "prevChunkIds": []
+      },
+      "221": {
+        "chunkId": "ec701d",
+        "hash": "1f3685ed",
+        "encoded": "*%20@return%20Response%20object",
+        "prevChunkIds": []
+      },
+      "222": {
+        "chunkId": "ec701d",
+        "hash": "69d3e05d",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "223": {
+        "chunkId": "ec701d",
+        "hash": "31a84750",
+        "encoded": "public%20Response%20sendDeleteRequest(final%20String%20endpoint)%20%7B",
+        "prevChunkIds": []
+      },
+      "224": {
+        "chunkId": "ec701d",
+        "hash": "81190f26",
+        "encoded": "Objects.requireNonNull(endpoint,%20%22Endpoint%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "226": {
+        "chunkId": "ec701d",
+        "hash": "a6283cb6",
+        "encoded": "return%20createBaseRequest()",
+        "prevChunkIds": []
+      },
+      "227": {
+        "chunkId": "ec701d",
+        "hash": "c2ef3180",
+        "encoded": ".when()",
+        "prevChunkIds": []
+      },
+      "228": {
+        "chunkId": "ec701d",
+        "hash": "9e11eeb7",
+        "encoded": ".delete(endpoint)",
+        "prevChunkIds": []
+      },
+      "229": {
+        "chunkId": "ec701d",
+        "hash": "4cef4072",
+        "encoded": ".then()",
+        "prevChunkIds": []
+      },
+      "230": {
+        "chunkId": "ec701d",
+        "hash": "b91a5041",
+        "encoded": ".extract()",
+        "prevChunkIds": []
+      },
+      "231": {
+        "chunkId": "ec701d",
+        "hash": "9e74b42c",
+        "encoded": ".response();",
+        "prevChunkIds": []
+      },
+      "232": {
+        "chunkId": "ec701d",
+        "hash": "156d2c96",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "234": {
+        "chunkId": "ec701d",
+        "hash": "dfc52cd7",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "235": {
+        "chunkId": "ec701d",
+        "hash": "f5567d28",
+        "encoded": "*%20Sends%20a%20DELETE%20request%20with%20headers.",
+        "prevChunkIds": []
+      },
+      "236": {
+        "chunkId": "ec701d",
+        "hash": "235d936c",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "237": {
+        "chunkId": "ec701d",
+        "hash": "b86ff1ea",
+        "encoded": "*%20@param%20endpoint%20API%20endpoint%20path",
+        "prevChunkIds": []
+      },
+      "238": {
+        "chunkId": "ec701d",
+        "hash": "19c7ead4",
+        "encoded": "*%20@param%20headers%20request%20headers%20as%20key-value%20pairs",
+        "prevChunkIds": []
+      },
+      "239": {
+        "chunkId": "ec701d",
+        "hash": "e9a5cba6",
+        "encoded": "*%20@return%20Response%20object",
+        "prevChunkIds": []
+      },
+      "240": {
+        "chunkId": "ec701d",
+        "hash": "07c951c9",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "241": {
+        "chunkId": "ec701d",
+        "hash": "f3f30bb7",
+        "encoded": "public%20Response%20sendDeleteRequest(final%20String%20endpoint,%20final%20Map%3CString,%20String%3E%20headers)%20%7B",
+        "prevChunkIds": []
+      },
+      "242": {
+        "chunkId": "ec701d",
+        "hash": "48c12720",
+        "encoded": "Objects.requireNonNull(endpoint,%20%22Endpoint%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "243": {
+        "chunkId": "ec701d",
+        "hash": "2292fc5a",
+        "encoded": "Objects.requireNonNull(headers,%20%22Headers%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "245": {
+        "chunkId": "ec701d",
+        "hash": "bfba2e70",
+        "encoded": "return%20createBaseRequest()",
+        "prevChunkIds": []
+      },
+      "246": {
+        "chunkId": "ec701d",
+        "hash": "daa0d2bc",
+        "encoded": ".headers(headers)",
+        "prevChunkIds": []
+      },
+      "247": {
+        "chunkId": "ec701d",
+        "hash": "8c4c2625",
+        "encoded": ".when()",
+        "prevChunkIds": []
+      },
+      "248": {
+        "chunkId": "ec701d",
+        "hash": "6e59644c",
+        "encoded": ".delete(endpoint)",
+        "prevChunkIds": []
+      },
+      "249": {
+        "chunkId": "ec701d",
+        "hash": "168a40e2",
+        "encoded": ".then()",
+        "prevChunkIds": []
+      },
+      "250": {
+        "chunkId": "ec701d",
+        "hash": "dc238f23",
+        "encoded": ".extract()",
+        "prevChunkIds": []
+      },
+      "251": {
+        "chunkId": "ec701d",
+        "hash": "e8801c51",
+        "encoded": ".response();",
+        "prevChunkIds": []
+      },
+      "252": {
+        "chunkId": "ec701d",
+        "hash": "7ac490fc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "254": {
+        "chunkId": "ec701d",
+        "hash": "94fd679e",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "255": {
+        "chunkId": "ec701d",
+        "hash": "6b69d246",
+        "encoded": "*%20Validates%20response%20status%20code.",
+        "prevChunkIds": []
+      },
+      "256": {
+        "chunkId": "ec701d",
+        "hash": "ea82b205",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "257": {
+        "chunkId": "ec701d",
+        "hash": "7c7ce3d3",
+        "encoded": "*%20@param%20response%20Response%20object",
+        "prevChunkIds": []
+      },
+      "258": {
+        "chunkId": "ec701d",
+        "hash": "e435499e",
+        "encoded": "*%20@param%20expectedStatusCode%20expected%20HTTP%20status%20code",
+        "prevChunkIds": []
+      },
+      "259": {
+        "chunkId": "ec701d",
+        "hash": "4ba23b87",
+        "encoded": "*%20@throws%20AssertionError%20if%20status%20code%20doesn't%20match",
+        "prevChunkIds": []
+      },
+      "260": {
+        "chunkId": "ec701d",
+        "hash": "67dec936",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "261": {
+        "chunkId": "ec701d",
+        "hash": "c455b63c",
+        "encoded": "public%20void%20validateStatusCode(final%20Response%20response,%20final%20int%20expectedStatusCode)%20%7B",
+        "prevChunkIds": []
+      },
+      "262": {
+        "chunkId": "ec701d",
+        "hash": "3a01a7c3",
+        "encoded": "Objects.requireNonNull(response,%20%22Response%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "264": {
+        "chunkId": "ec701d",
+        "hash": "4e3f715d",
+        "encoded": "final%20int%20actualStatusCode%20=%20response.getStatusCode();",
+        "prevChunkIds": []
+      },
+      "265": {
+        "chunkId": "ec701d",
+        "hash": "df3f94bc",
+        "encoded": "if%20(actualStatusCode%20!=%20expectedStatusCode)%20%7B",
+        "prevChunkIds": []
+      },
+      "266": {
+        "chunkId": "ec701d",
+        "hash": "b7cd0f1b",
+        "encoded": "throw%20new%20AssertionError(%22Expected%20status%20code:%20%22%20+%20expectedStatusCode%20+",
+        "prevChunkIds": []
+      },
+      "267": {
+        "chunkId": "ec701d",
+        "hash": "18fd61b8",
+        "encoded": "%22,%20but%20got:%20%22%20+%20actualStatusCode%20+",
+        "prevChunkIds": []
+      },
+      "268": {
+        "chunkId": "ec701d",
+        "hash": "5abef74b",
+        "encoded": "%22.%20Response%20body:%20%22%20+%20response.getBody().asString());",
+        "prevChunkIds": []
+      },
+      "269": {
+        "chunkId": "ec701d",
+        "hash": "61d1130a",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "270": {
+        "chunkId": "ec701d",
+        "hash": "7357472c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "272": {
+        "chunkId": "ec701d",
+        "hash": "704d8234",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "273": {
+        "chunkId": "ec701d",
+        "hash": "cc24ae56",
+        "encoded": "*%20Validates%20response%20contains%20specific%20text.",
+        "prevChunkIds": []
+      },
+      "274": {
+        "chunkId": "ec701d",
+        "hash": "86d8a17f",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "275": {
+        "chunkId": "ec701d",
+        "hash": "4eb1ea34",
+        "encoded": "*%20@param%20response%20Response%20object",
+        "prevChunkIds": []
+      },
+      "276": {
+        "chunkId": "ec701d",
+        "hash": "c9a30fc6",
+        "encoded": "*%20@param%20expectedText%20expected%20text%20in%20response%20body",
+        "prevChunkIds": []
+      },
+      "277": {
+        "chunkId": "ec701d",
+        "hash": "bb1f5013",
+        "encoded": "*%20@throws%20AssertionError%20if%20text%20is%20not%20found",
+        "prevChunkIds": []
+      },
+      "278": {
+        "chunkId": "ec701d",
+        "hash": "d3593d9b",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "279": {
+        "chunkId": "ec701d",
+        "hash": "35dadaf2",
+        "encoded": "public%20void%20validateResponseContains(final%20Response%20response,%20final%20String%20expectedText)%20%7B",
+        "prevChunkIds": []
+      },
+      "280": {
+        "chunkId": "ec701d",
+        "hash": "81dc0ce8",
+        "encoded": "Objects.requireNonNull(response,%20%22Response%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "281": {
+        "chunkId": "ec701d",
+        "hash": "b591bdb0",
+        "encoded": "Objects.requireNonNull(expectedText,%20%22Expected%20text%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "283": {
+        "chunkId": "ec701d",
+        "hash": "c69fa1b6",
+        "encoded": "final%20String%20responseBody%20=%20response.getBody().asString();",
+        "prevChunkIds": []
+      },
+      "284": {
+        "chunkId": "ec701d",
+        "hash": "4a431632",
+        "encoded": "if%20(!responseBody.contains(expectedText))%20%7B",
+        "prevChunkIds": []
+      },
+      "285": {
+        "chunkId": "ec701d",
+        "hash": "c26c7050",
+        "encoded": "throw%20new%20AssertionError(%22Response%20does%20not%20contain%20expected%20text:%20'%22%20+%20expectedText%20+%20%22'.%20%22%20+",
+        "prevChunkIds": []
+      },
+      "286": {
+        "chunkId": "ec701d",
+        "hash": "d54653d9",
+        "encoded": "%22Actual%20response:%20%22%20+%20responseBody);",
+        "prevChunkIds": []
+      },
+      "287": {
+        "chunkId": "ec701d",
+        "hash": "c89f6ffc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "288": {
+        "chunkId": "ec701d",
+        "hash": "bf9641d2",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "290": {
+        "chunkId": "ec701d",
+        "hash": "fa7e3461",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "291": {
+        "chunkId": "ec701d",
+        "hash": "7d5c416d",
+        "encoded": "*%20Validates%20response%20header%20value.",
+        "prevChunkIds": []
+      },
+      "292": {
+        "chunkId": "ec701d",
+        "hash": "f5f3c0a5",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "293": {
+        "chunkId": "ec701d",
+        "hash": "b68cbc0d",
+        "encoded": "*%20@param%20response%20Response%20object",
+        "prevChunkIds": []
+      },
+      "294": {
+        "chunkId": "ec701d",
+        "hash": "b87857fd",
+        "encoded": "*%20@param%20headerName%20header%20name",
+        "prevChunkIds": []
+      },
+      "295": {
+        "chunkId": "ec701d",
+        "hash": "4510be9c",
+        "encoded": "*%20@param%20expectedValue%20expected%20header%20value",
+        "prevChunkIds": []
+      },
+      "296": {
+        "chunkId": "ec701d",
+        "hash": "a689fd9e",
+        "encoded": "*%20@throws%20AssertionError%20if%20header%20value%20doesn't%20match",
+        "prevChunkIds": []
+      },
+      "297": {
+        "chunkId": "ec701d",
+        "hash": "6fdc39f8",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "298": {
+        "chunkId": "ec701d",
+        "hash": "4b909b4a",
+        "encoded": "public%20void%20validateHeader(final%20Response%20response,%20final%20String%20headerName,%20final%20String%20expectedValue)%20%7B",
+        "prevChunkIds": []
+      },
+      "299": {
+        "chunkId": "ec701d",
+        "hash": "9d557459",
+        "encoded": "Objects.requireNonNull(response,%20%22Response%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "300": {
+        "chunkId": "ec701d",
+        "hash": "4632d329",
+        "encoded": "Objects.requireNonNull(headerName,%20%22Header%20name%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "301": {
+        "chunkId": "ec701d",
+        "hash": "1362aaf9",
+        "encoded": "Objects.requireNonNull(expectedValue,%20%22Expected%20value%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "303": {
+        "chunkId": "ec701d",
+        "hash": "00e5861d",
+        "encoded": "final%20String%20actualValue%20=%20response.getHeader(headerName);",
+        "prevChunkIds": []
+      },
+      "304": {
+        "chunkId": "ec701d",
+        "hash": "d0faa797",
+        "encoded": "if%20(!expectedValue.equals(actualValue))%20%7B",
+        "prevChunkIds": []
+      },
+      "305": {
+        "chunkId": "ec701d",
+        "hash": "294b7b1e",
+        "encoded": "throw%20new%20AssertionError(%22Expected%20header%20'%22%20+%20headerName%20+%20%22'%20value:%20'%22%20+%20expectedValue%20+%20%22',%20%22%20+",
+        "prevChunkIds": []
+      },
+      "306": {
+        "chunkId": "ec701d",
+        "hash": "2ed7a596",
+        "encoded": "%22but%20got:%20'%22%20+%20actualValue%20+%20%22'%22);",
+        "prevChunkIds": []
+      },
+      "307": {
+        "chunkId": "ec701d",
+        "hash": "a5e1e4c3",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "308": {
+        "chunkId": "ec701d",
+        "hash": "759cd168",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "310": {
+        "chunkId": "ec701d",
+        "hash": "245f3cf3",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "311": {
+        "chunkId": "ec701d",
+        "hash": "d7398a78",
+        "encoded": "*%20Prints%20response%20details%20for%20debugging.",
+        "prevChunkIds": []
+      },
+      "312": {
+        "chunkId": "ec701d",
+        "hash": "1bbc016c",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "313": {
+        "chunkId": "ec701d",
+        "hash": "6ba7d645",
+        "encoded": "*%20@param%20response%20Response%20object",
+        "prevChunkIds": []
+      },
+      "314": {
+        "chunkId": "ec701d",
+        "hash": "491e140c",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "315": {
+        "chunkId": "ec701d",
+        "hash": "e308c3f1",
+        "encoded": "public%20void%20printResponse(final%20Response%20response)%20%7B",
+        "prevChunkIds": []
+      },
+      "316": {
+        "chunkId": "ec701d",
+        "hash": "66967e95",
+        "encoded": "Objects.requireNonNull(response,%20%22Response%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "318": {
+        "chunkId": "ec701d",
+        "hash": "34cfb538",
+        "encoded": "System.out.println(%22===%20API%20Response%20Details%20===%22);",
+        "prevChunkIds": []
+      },
+      "319": {
+        "chunkId": "ec701d",
+        "hash": "4fccf256",
+        "encoded": "System.out.println(%22Status%20Code:%20%22%20+%20response.getStatusCode());",
+        "prevChunkIds": []
+      },
+      "320": {
+        "chunkId": "ec701d",
+        "hash": "3ab0d06f",
+        "encoded": "System.out.println(%22Status%20Line:%20%22%20+%20response.getStatusLine());",
+        "prevChunkIds": []
+      },
+      "321": {
+        "chunkId": "ec701d",
+        "hash": "6a9e2a9d",
+        "encoded": "System.out.println(%22Headers:%20%22%20+%20response.getHeaders());",
+        "prevChunkIds": []
+      },
+      "322": {
+        "chunkId": "ec701d",
+        "hash": "bd0e1733",
+        "encoded": "System.out.println(%22Response%20Time:%20%22%20+%20response.getTime()%20+%20%22%20ms%22);",
+        "prevChunkIds": []
+      },
+      "323": {
+        "chunkId": "ec701d",
+        "hash": "a248b22a",
+        "encoded": "System.out.println(%22Response%20Body:%20%22%20+%20response.getBody().asPrettyString());",
+        "prevChunkIds": []
+      },
+      "324": {
+        "chunkId": "ec701d",
+        "hash": "70d8a15e",
+        "encoded": "System.out.println(%22============================%22);",
+        "prevChunkIds": []
+      },
+      "325": {
+        "chunkId": "ec701d",
+        "hash": "895a4ec6",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "326": {
+        "chunkId": "ec701d",
+        "hash": "1645d962",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

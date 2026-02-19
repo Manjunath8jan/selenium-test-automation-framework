@@ -1,0 +1,1327 @@
+{
+  "src\\main\\java\\com\\example\\utils\\JsonDataReader.java": {
+    "filename": "JsonDataReader.java",
+    "path": "src\\main\\java\\com\\example\\utils\\JsonDataReader.java",
+    "version": "1.1",
+    "chunks": {
+      "850597": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771482639,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "a8ced0e2",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "850597",
+        "hash": "6f3dc870",
+        "encoded": "package%20com.example.utils;",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "850597",
+        "hash": "7000862a",
+        "encoded": "import%20com.fasterxml.jackson.core.type.TypeReference;",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "850597",
+        "hash": "b41d3a92",
+        "encoded": "import%20com.fasterxml.jackson.databind.JsonNode;",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "850597",
+        "hash": "3ad3614a",
+        "encoded": "import%20com.fasterxml.jackson.databind.ObjectMapper;",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "850597",
+        "hash": "8e1b277c",
+        "encoded": "import%20java.io.IOException;",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "850597",
+        "hash": "3403eaf1",
+        "encoded": "import%20java.io.InputStream;",
+        "prevChunkIds": []
+      },
+      "8": {
+        "chunkId": "850597",
+        "hash": "aab68ad2",
+        "encoded": "import%20java.util.List;",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "850597",
+        "hash": "09928c24",
+        "encoded": "import%20java.util.Map;",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "850597",
+        "hash": "3c4a6ff8",
+        "encoded": "import%20java.util.Objects;",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "850597",
+        "hash": "06067327",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "850597",
+        "hash": "770fc746",
+        "encoded": "*%20JsonDataReader%20utility%20class%20for%20parsing%20JSON%20files%20and%20providing%20data-driven%20testing%20capabilities.",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "850597",
+        "hash": "5dac2dda",
+        "encoded": "*%20This%20class%20supports%20reading%20test%20data%20from%20JSON%20files%20and%20fetching%20data%20sets%20by%20specific%20keys%20or%20identifiers.",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "850597",
+        "hash": "6ffe2c2e",
+        "encoded": "*%20Implements%20singleton%20pattern%20to%20ensure%20efficient%20resource%20utilization.",
+        "prevChunkIds": []
+      },
+      "16": {
+        "chunkId": "850597",
+        "hash": "7ca1406f",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "850597",
+        "hash": "dffecc10",
+        "encoded": "public%20final%20class%20JsonDataReader%20%7B",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "850597",
+        "hash": "5f69489b",
+        "encoded": "private%20static%20final%20String%20TEST_DATA_PATH%20=%20%22testdata/%22;",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "850597",
+        "hash": "f55495fa",
+        "encoded": "private%20static%20JsonDataReader%20instance;",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "850597",
+        "hash": "d9344be9",
+        "encoded": "private%20final%20ObjectMapper%20objectMapper;",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "850597",
+        "hash": "40c95b3f",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "23": {
+        "chunkId": "850597",
+        "hash": "a06bb9d2",
+        "encoded": "*%20Private%20constructor%20to%20prevent%20direct%20instantiation.",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "850597",
+        "hash": "714e4a0a",
+        "encoded": "*%20Initializes%20ObjectMapper%20for%20JSON%20processing.",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "850597",
+        "hash": "8b36099b",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "850597",
+        "hash": "08f67c86",
+        "encoded": "private%20JsonDataReader()%20%7B",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "850597",
+        "hash": "c8269359",
+        "encoded": "this.objectMapper%20=%20new%20ObjectMapper();",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "850597",
+        "hash": "46b23985",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "850597",
+        "hash": "6fe87ad8",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "850597",
+        "hash": "3961b296",
+        "encoded": "*%20Returns%20the%20singleton%20instance%20of%20JsonDataReader.",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "850597",
+        "hash": "eea90e2b",
+        "encoded": "*%20Thread-safe%20implementation%20using%20double-checked%20locking%20pattern.",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "850597",
+        "hash": "7f5c8833",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "850597",
+        "hash": "d1a9259f",
+        "encoded": "*%20@return%20JsonDataReader%20instance",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "850597",
+        "hash": "75d5d983",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "36": {
+        "chunkId": "850597",
+        "hash": "b4c0a93e",
+        "encoded": "public%20static%20JsonDataReader%20getInstance()%20%7B",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "850597",
+        "hash": "a82deabe",
+        "encoded": "if%20(instance%20==%20null)%20%7B",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "850597",
+        "hash": "2be279e5",
+        "encoded": "synchronized%20(JsonDataReader.class)%20%7B",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "850597",
+        "hash": "5e6ed131",
+        "encoded": "if%20(instance%20==%20null)%20%7B",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "850597",
+        "hash": "00c814ed",
+        "encoded": "instance%20=%20new%20JsonDataReader();",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "850597",
+        "hash": "98f83ab6",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "850597",
+        "hash": "5663967b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "850597",
+        "hash": "d6071ac7",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "44": {
+        "chunkId": "850597",
+        "hash": "23a7faea",
+        "encoded": "return%20instance;",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "850597",
+        "hash": "8b687a61",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "850597",
+        "hash": "3fb31cab",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "850597",
+        "hash": "08a69ddd",
+        "encoded": "*%20Reads%20and%20parses%20JSON%20file%20from%20test%20data%20directory.",
+        "prevChunkIds": []
+      },
+      "49": {
+        "chunkId": "850597",
+        "hash": "ef900a13",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "850597",
+        "hash": "9181438b",
+        "encoded": "*%20@param%20fileName%20JSON%20file%20name%20(without%20path)",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "850597",
+        "hash": "5cfdd593",
+        "encoded": "*%20@return%20JsonNode%20representing%20the%20parsed%20JSON",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "850597",
+        "hash": "bedef029",
+        "encoded": "*%20@throws%20RuntimeException%20if%20file%20cannot%20be%20read%20or%20parsed",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "850597",
+        "hash": "b6b41ee9",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "850597",
+        "hash": "962c459b",
+        "encoded": "public%20JsonNode%20readJsonFile(final%20String%20fileName)%20%7B",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "850597",
+        "hash": "6780b969",
+        "encoded": "Objects.requireNonNull(fileName,%20%22File%20name%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "57": {
+        "chunkId": "850597",
+        "hash": "b80db36f",
+        "encoded": "final%20String%20filePath%20=%20TEST_DATA_PATH%20+%20fileName;",
+        "prevChunkIds": []
+      },
+      "59": {
+        "chunkId": "850597",
+        "hash": "31485723",
+        "encoded": "try%20(InputStream%20inputStream%20=%20getClass().getClassLoader().getResourceAsStream(filePath))%20%7B",
+        "prevChunkIds": []
+      },
+      "60": {
+        "chunkId": "850597",
+        "hash": "f70a2ad1",
+        "encoded": "if%20(inputStream%20==%20null)%20%7B",
+        "prevChunkIds": []
+      },
+      "61": {
+        "chunkId": "850597",
+        "hash": "7fdca85c",
+        "encoded": "throw%20new%20RuntimeException(%22JSON%20file%20not%20found:%20%22%20+%20filePath);",
+        "prevChunkIds": []
+      },
+      "62": {
+        "chunkId": "850597",
+        "hash": "646a8e84",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "63": {
+        "chunkId": "850597",
+        "hash": "0646ca6e",
+        "encoded": "return%20objectMapper.readTree(inputStream);",
+        "prevChunkIds": []
+      },
+      "64": {
+        "chunkId": "850597",
+        "hash": "85a1b2d2",
+        "encoded": "%7D%20catch%20(IOException%20e)%20%7B",
+        "prevChunkIds": []
+      },
+      "65": {
+        "chunkId": "850597",
+        "hash": "6828afd4",
+        "encoded": "throw%20new%20RuntimeException(%22Failed%20to%20read%20JSON%20file:%20%22%20+%20filePath,%20e);",
+        "prevChunkIds": []
+      },
+      "66": {
+        "chunkId": "850597",
+        "hash": "f706ff69",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "67": {
+        "chunkId": "850597",
+        "hash": "bf862585",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "69": {
+        "chunkId": "850597",
+        "hash": "696a5ca4",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "70": {
+        "chunkId": "850597",
+        "hash": "55da83a4",
+        "encoded": "*%20Gets%20test%20data%20by%20key%20from%20JSON%20file.",
+        "prevChunkIds": []
+      },
+      "71": {
+        "chunkId": "850597",
+        "hash": "d83b4373",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "72": {
+        "chunkId": "850597",
+        "hash": "971769a9",
+        "encoded": "*%20@param%20fileName%20JSON%20file%20name",
+        "prevChunkIds": []
+      },
+      "73": {
+        "chunkId": "850597",
+        "hash": "a1b75e9d",
+        "encoded": "*%20@param%20key%20data%20key%20to%20retrieve",
+        "prevChunkIds": []
+      },
+      "74": {
+        "chunkId": "850597",
+        "hash": "cb5a3641",
+        "encoded": "*%20@return%20JsonNode%20containing%20the%20requested%20data",
+        "prevChunkIds": []
+      },
+      "75": {
+        "chunkId": "850597",
+        "hash": "a2217584",
+        "encoded": "*%20@throws%20IllegalArgumentException%20if%20key%20is%20not%20found",
+        "prevChunkIds": []
+      },
+      "76": {
+        "chunkId": "850597",
+        "hash": "7c40ea99",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "77": {
+        "chunkId": "850597",
+        "hash": "9ec7b855",
+        "encoded": "public%20JsonNode%20getTestData(final%20String%20fileName,%20final%20String%20key)%20%7B",
+        "prevChunkIds": []
+      },
+      "78": {
+        "chunkId": "850597",
+        "hash": "cbc6c4a3",
+        "encoded": "Objects.requireNonNull(key,%20%22Data%20key%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "80": {
+        "chunkId": "850597",
+        "hash": "cd46327d",
+        "encoded": "final%20JsonNode%20rootNode%20=%20readJsonFile(fileName);",
+        "prevChunkIds": []
+      },
+      "81": {
+        "chunkId": "850597",
+        "hash": "920268dc",
+        "encoded": "final%20JsonNode%20dataNode%20=%20rootNode.get(key);",
+        "prevChunkIds": []
+      },
+      "83": {
+        "chunkId": "850597",
+        "hash": "1ed1f0c5",
+        "encoded": "if%20(dataNode%20==%20null)%20%7B",
+        "prevChunkIds": []
+      },
+      "84": {
+        "chunkId": "850597",
+        "hash": "83f7e673",
+        "encoded": "throw%20new%20IllegalArgumentException(%22Key%20not%20found%20in%20JSON%20file:%20%22%20+%20key);",
+        "prevChunkIds": []
+      },
+      "85": {
+        "chunkId": "850597",
+        "hash": "7bb00016",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "87": {
+        "chunkId": "850597",
+        "hash": "922e4fea",
+        "encoded": "return%20dataNode;",
+        "prevChunkIds": []
+      },
+      "88": {
+        "chunkId": "850597",
+        "hash": "726efa75",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "90": {
+        "chunkId": "850597",
+        "hash": "3efab6d4",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "91": {
+        "chunkId": "850597",
+        "hash": "2da54b21",
+        "encoded": "*%20Gets%20test%20data%20as%20Map%20from%20JSON%20file%20by%20key.",
+        "prevChunkIds": []
+      },
+      "92": {
+        "chunkId": "850597",
+        "hash": "b41b10c5",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "93": {
+        "chunkId": "850597",
+        "hash": "44ec638b",
+        "encoded": "*%20@param%20fileName%20JSON%20file%20name",
+        "prevChunkIds": []
+      },
+      "94": {
+        "chunkId": "850597",
+        "hash": "d241150a",
+        "encoded": "*%20@param%20key%20data%20key%20to%20retrieve",
+        "prevChunkIds": []
+      },
+      "95": {
+        "chunkId": "850597",
+        "hash": "fc3ad350",
+        "encoded": "*%20@return%20Map%20containing%20the%20requested%20data",
+        "prevChunkIds": []
+      },
+      "96": {
+        "chunkId": "850597",
+        "hash": "3e120fb1",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "97": {
+        "chunkId": "850597",
+        "hash": "ef0609f3",
+        "encoded": "public%20Map%3CString,%20Object%3E%20getTestDataAsMap(final%20String%20fileName,%20final%20String%20key)%20%7B",
+        "prevChunkIds": []
+      },
+      "98": {
+        "chunkId": "850597",
+        "hash": "2a7af438",
+        "encoded": "final%20JsonNode%20dataNode%20=%20getTestData(fileName,%20key);",
+        "prevChunkIds": []
+      },
+      "100": {
+        "chunkId": "850597",
+        "hash": "54b10040",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "101": {
+        "chunkId": "850597",
+        "hash": "0fe6e7e8",
+        "encoded": "return%20objectMapper.convertValue(dataNode,%20new%20TypeReference%3CMap%3CString,%20Object%3E%3E()%20%7B%7D);",
+        "prevChunkIds": []
+      },
+      "102": {
+        "chunkId": "850597",
+        "hash": "32163e0a",
+        "encoded": "%7D%20catch%20(Exception%20e)%20%7B",
+        "prevChunkIds": []
+      },
+      "103": {
+        "chunkId": "850597",
+        "hash": "3463e1c3",
+        "encoded": "throw%20new%20RuntimeException(%22Failed%20to%20convert%20JSON%20data%20to%20Map%20for%20key:%20%22%20+%20key,%20e);",
+        "prevChunkIds": []
+      },
+      "104": {
+        "chunkId": "850597",
+        "hash": "7a43bd29",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "105": {
+        "chunkId": "850597",
+        "hash": "c251d1dd",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "107": {
+        "chunkId": "850597",
+        "hash": "86ccacc6",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "108": {
+        "chunkId": "850597",
+        "hash": "d3ebb41b",
+        "encoded": "*%20Gets%20test%20data%20as%20List%20from%20JSON%20file%20by%20key.",
+        "prevChunkIds": []
+      },
+      "109": {
+        "chunkId": "850597",
+        "hash": "cd204d9c",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "110": {
+        "chunkId": "850597",
+        "hash": "b298dae6",
+        "encoded": "*%20@param%20fileName%20JSON%20file%20name",
+        "prevChunkIds": []
+      },
+      "111": {
+        "chunkId": "850597",
+        "hash": "6c882898",
+        "encoded": "*%20@param%20key%20data%20key%20to%20retrieve",
+        "prevChunkIds": []
+      },
+      "112": {
+        "chunkId": "850597",
+        "hash": "d05017b9",
+        "encoded": "*%20@return%20List%20containing%20the%20requested%20data",
+        "prevChunkIds": []
+      },
+      "113": {
+        "chunkId": "850597",
+        "hash": "1184eea6",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "114": {
+        "chunkId": "850597",
+        "hash": "d8a4f01d",
+        "encoded": "public%20List%3CMap%3CString,%20Object%3E%3E%20getTestDataAsList(final%20String%20fileName,%20final%20String%20key)%20%7B",
+        "prevChunkIds": []
+      },
+      "115": {
+        "chunkId": "850597",
+        "hash": "39e7260f",
+        "encoded": "final%20JsonNode%20dataNode%20=%20getTestData(fileName,%20key);",
+        "prevChunkIds": []
+      },
+      "117": {
+        "chunkId": "850597",
+        "hash": "fb338532",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "118": {
+        "chunkId": "850597",
+        "hash": "c9808139",
+        "encoded": "return%20objectMapper.convertValue(dataNode,%20new%20TypeReference%3CList%3CMap%3CString,%20Object%3E%3E%3E()%20%7B%7D);",
+        "prevChunkIds": []
+      },
+      "119": {
+        "chunkId": "850597",
+        "hash": "9d950e03",
+        "encoded": "%7D%20catch%20(Exception%20e)%20%7B",
+        "prevChunkIds": []
+      },
+      "120": {
+        "chunkId": "850597",
+        "hash": "4ffde027",
+        "encoded": "throw%20new%20RuntimeException(%22Failed%20to%20convert%20JSON%20data%20to%20List%20for%20key:%20%22%20+%20key,%20e);",
+        "prevChunkIds": []
+      },
+      "121": {
+        "chunkId": "850597",
+        "hash": "7b145d98",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "122": {
+        "chunkId": "850597",
+        "hash": "2d0864bf",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "124": {
+        "chunkId": "850597",
+        "hash": "d62799de",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "125": {
+        "chunkId": "850597",
+        "hash": "1d633a78",
+        "encoded": "*%20Gets%20string%20value%20from%20JSON%20data.",
+        "prevChunkIds": []
+      },
+      "126": {
+        "chunkId": "850597",
+        "hash": "96e3155f",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "127": {
+        "chunkId": "850597",
+        "hash": "41f3238d",
+        "encoded": "*%20@param%20fileName%20JSON%20file%20name",
+        "prevChunkIds": []
+      },
+      "128": {
+        "chunkId": "850597",
+        "hash": "90ab1387",
+        "encoded": "*%20@param%20key%20data%20key",
+        "prevChunkIds": []
+      },
+      "129": {
+        "chunkId": "850597",
+        "hash": "b37e9dfb",
+        "encoded": "*%20@param%20field%20field%20name%20within%20the%20data",
+        "prevChunkIds": []
+      },
+      "130": {
+        "chunkId": "850597",
+        "hash": "ad396209",
+        "encoded": "*%20@return%20string%20value",
+        "prevChunkIds": []
+      },
+      "131": {
+        "chunkId": "850597",
+        "hash": "87d7d6b1",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "132": {
+        "chunkId": "850597",
+        "hash": "078c7f8e",
+        "encoded": "public%20String%20getStringValue(final%20String%20fileName,%20final%20String%20key,%20final%20String%20field)%20%7B",
+        "prevChunkIds": []
+      },
+      "133": {
+        "chunkId": "850597",
+        "hash": "d1f085fd",
+        "encoded": "Objects.requireNonNull(field,%20%22Field%20name%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "135": {
+        "chunkId": "850597",
+        "hash": "de279c60",
+        "encoded": "final%20JsonNode%20dataNode%20=%20getTestData(fileName,%20key);",
+        "prevChunkIds": []
+      },
+      "136": {
+        "chunkId": "850597",
+        "hash": "ef0875ee",
+        "encoded": "final%20JsonNode%20fieldNode%20=%20dataNode.get(field);",
+        "prevChunkIds": []
+      },
+      "138": {
+        "chunkId": "850597",
+        "hash": "40483a1f",
+        "encoded": "if%20(fieldNode%20==%20null)%20%7B",
+        "prevChunkIds": []
+      },
+      "139": {
+        "chunkId": "850597",
+        "hash": "4efaa346",
+        "encoded": "throw%20new%20IllegalArgumentException(%22Field%20not%20found:%20%22%20+%20field%20+%20%22%20in%20key:%20%22%20+%20key);",
+        "prevChunkIds": []
+      },
+      "140": {
+        "chunkId": "850597",
+        "hash": "be05556d",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "142": {
+        "chunkId": "850597",
+        "hash": "18bc920c",
+        "encoded": "return%20fieldNode.asText();",
+        "prevChunkIds": []
+      },
+      "143": {
+        "chunkId": "850597",
+        "hash": "52c5d6be",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "145": {
+        "chunkId": "850597",
+        "hash": "1b10f7e9",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "146": {
+        "chunkId": "850597",
+        "hash": "681772cb",
+        "encoded": "*%20Gets%20integer%20value%20from%20JSON%20data.",
+        "prevChunkIds": []
+      },
+      "147": {
+        "chunkId": "850597",
+        "hash": "959f5cab",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "148": {
+        "chunkId": "850597",
+        "hash": "188c9b75",
+        "encoded": "*%20@param%20fileName%20JSON%20file%20name",
+        "prevChunkIds": []
+      },
+      "149": {
+        "chunkId": "850597",
+        "hash": "a84891b5",
+        "encoded": "*%20@param%20key%20data%20key",
+        "prevChunkIds": []
+      },
+      "150": {
+        "chunkId": "850597",
+        "hash": "f3ad1420",
+        "encoded": "*%20@param%20field%20field%20name%20within%20the%20data",
+        "prevChunkIds": []
+      },
+      "151": {
+        "chunkId": "850597",
+        "hash": "92a816e6",
+        "encoded": "*%20@return%20integer%20value",
+        "prevChunkIds": []
+      },
+      "152": {
+        "chunkId": "850597",
+        "hash": "b4d5b82c",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "153": {
+        "chunkId": "850597",
+        "hash": "20b3c31d",
+        "encoded": "public%20int%20getIntValue(final%20String%20fileName,%20final%20String%20key,%20final%20String%20field)%20%7B",
+        "prevChunkIds": []
+      },
+      "154": {
+        "chunkId": "850597",
+        "hash": "09102657",
+        "encoded": "Objects.requireNonNull(field,%20%22Field%20name%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "156": {
+        "chunkId": "850597",
+        "hash": "df7df223",
+        "encoded": "final%20JsonNode%20dataNode%20=%20getTestData(fileName,%20key);",
+        "prevChunkIds": []
+      },
+      "157": {
+        "chunkId": "850597",
+        "hash": "91f1855e",
+        "encoded": "final%20JsonNode%20fieldNode%20=%20dataNode.get(field);",
+        "prevChunkIds": []
+      },
+      "159": {
+        "chunkId": "850597",
+        "hash": "ea6352e7",
+        "encoded": "if%20(fieldNode%20==%20null)%20%7B",
+        "prevChunkIds": []
+      },
+      "160": {
+        "chunkId": "850597",
+        "hash": "5a1cbab5",
+        "encoded": "throw%20new%20IllegalArgumentException(%22Field%20not%20found:%20%22%20+%20field%20+%20%22%20in%20key:%20%22%20+%20key);",
+        "prevChunkIds": []
+      },
+      "161": {
+        "chunkId": "850597",
+        "hash": "e9785117",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "163": {
+        "chunkId": "850597",
+        "hash": "953e0f68",
+        "encoded": "return%20fieldNode.asInt();",
+        "prevChunkIds": []
+      },
+      "164": {
+        "chunkId": "850597",
+        "hash": "3e35702d",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "166": {
+        "chunkId": "850597",
+        "hash": "ab4f393f",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "167": {
+        "chunkId": "850597",
+        "hash": "71b4d2fb",
+        "encoded": "*%20Gets%20boolean%20value%20from%20JSON%20data.",
+        "prevChunkIds": []
+      },
+      "168": {
+        "chunkId": "850597",
+        "hash": "ae8197ec",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "169": {
+        "chunkId": "850597",
+        "hash": "39d8e594",
+        "encoded": "*%20@param%20fileName%20JSON%20file%20name",
+        "prevChunkIds": []
+      },
+      "170": {
+        "chunkId": "850597",
+        "hash": "5fbb3df5",
+        "encoded": "*%20@param%20key%20data%20key",
+        "prevChunkIds": []
+      },
+      "171": {
+        "chunkId": "850597",
+        "hash": "620ad31e",
+        "encoded": "*%20@param%20field%20field%20name%20within%20the%20data",
+        "prevChunkIds": []
+      },
+      "172": {
+        "chunkId": "850597",
+        "hash": "f5c1fd07",
+        "encoded": "*%20@return%20boolean%20value",
+        "prevChunkIds": []
+      },
+      "173": {
+        "chunkId": "850597",
+        "hash": "7e705237",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "174": {
+        "chunkId": "850597",
+        "hash": "6bd7e0fc",
+        "encoded": "public%20boolean%20getBooleanValue(final%20String%20fileName,%20final%20String%20key,%20final%20String%20field)%20%7B",
+        "prevChunkIds": []
+      },
+      "175": {
+        "chunkId": "850597",
+        "hash": "7989f9d8",
+        "encoded": "Objects.requireNonNull(field,%20%22Field%20name%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "177": {
+        "chunkId": "850597",
+        "hash": "b1c918fc",
+        "encoded": "final%20JsonNode%20dataNode%20=%20getTestData(fileName,%20key);",
+        "prevChunkIds": []
+      },
+      "178": {
+        "chunkId": "850597",
+        "hash": "d1e1bc0b",
+        "encoded": "final%20JsonNode%20fieldNode%20=%20dataNode.get(field);",
+        "prevChunkIds": []
+      },
+      "180": {
+        "chunkId": "850597",
+        "hash": "22729a04",
+        "encoded": "if%20(fieldNode%20==%20null)%20%7B",
+        "prevChunkIds": []
+      },
+      "181": {
+        "chunkId": "850597",
+        "hash": "8e3880f5",
+        "encoded": "throw%20new%20IllegalArgumentException(%22Field%20not%20found:%20%22%20+%20field%20+%20%22%20in%20key:%20%22%20+%20key);",
+        "prevChunkIds": []
+      },
+      "182": {
+        "chunkId": "850597",
+        "hash": "ad066da5",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "184": {
+        "chunkId": "850597",
+        "hash": "641de0f5",
+        "encoded": "return%20fieldNode.asBoolean();",
+        "prevChunkIds": []
+      },
+      "185": {
+        "chunkId": "850597",
+        "hash": "536b52c1",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "187": {
+        "chunkId": "850597",
+        "hash": "433f3905",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "188": {
+        "chunkId": "850597",
+        "hash": "5b7ef2a5",
+        "encoded": "*%20Gets%20all%20test%20data%20from%20JSON%20file%20as%20Map.",
+        "prevChunkIds": []
+      },
+      "189": {
+        "chunkId": "850597",
+        "hash": "15aa7a9f",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "190": {
+        "chunkId": "850597",
+        "hash": "bfe12dff",
+        "encoded": "*%20@param%20fileName%20JSON%20file%20name",
+        "prevChunkIds": []
+      },
+      "191": {
+        "chunkId": "850597",
+        "hash": "52a0b625",
+        "encoded": "*%20@return%20Map%20containing%20all%20data%20from%20the%20file",
+        "prevChunkIds": []
+      },
+      "192": {
+        "chunkId": "850597",
+        "hash": "d6f49200",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "193": {
+        "chunkId": "850597",
+        "hash": "f5e81249",
+        "encoded": "public%20Map%3CString,%20Object%3E%20getAllTestData(final%20String%20fileName)%20%7B",
+        "prevChunkIds": []
+      },
+      "194": {
+        "chunkId": "850597",
+        "hash": "c2ff7451",
+        "encoded": "final%20JsonNode%20rootNode%20=%20readJsonFile(fileName);",
+        "prevChunkIds": []
+      },
+      "196": {
+        "chunkId": "850597",
+        "hash": "940e0453",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "197": {
+        "chunkId": "850597",
+        "hash": "bcd7d448",
+        "encoded": "return%20objectMapper.convertValue(rootNode,%20new%20TypeReference%3CMap%3CString,%20Object%3E%3E()%20%7B%7D);",
+        "prevChunkIds": []
+      },
+      "198": {
+        "chunkId": "850597",
+        "hash": "4103d2d8",
+        "encoded": "%7D%20catch%20(Exception%20e)%20%7B",
+        "prevChunkIds": []
+      },
+      "199": {
+        "chunkId": "850597",
+        "hash": "efc83c87",
+        "encoded": "throw%20new%20RuntimeException(%22Failed%20to%20convert%20JSON%20file%20to%20Map:%20%22%20+%20fileName,%20e);",
+        "prevChunkIds": []
+      },
+      "200": {
+        "chunkId": "850597",
+        "hash": "5c0d681d",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "201": {
+        "chunkId": "850597",
+        "hash": "521bae97",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "203": {
+        "chunkId": "850597",
+        "hash": "b87eec69",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "204": {
+        "chunkId": "850597",
+        "hash": "e014262d",
+        "encoded": "*%20Checks%20if%20a%20key%20exists%20in%20the%20JSON%20file.",
+        "prevChunkIds": []
+      },
+      "205": {
+        "chunkId": "850597",
+        "hash": "6309eeeb",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "206": {
+        "chunkId": "850597",
+        "hash": "00b4338c",
+        "encoded": "*%20@param%20fileName%20JSON%20file%20name",
+        "prevChunkIds": []
+      },
+      "207": {
+        "chunkId": "850597",
+        "hash": "efb8e287",
+        "encoded": "*%20@param%20key%20key%20to%20check",
+        "prevChunkIds": []
+      },
+      "208": {
+        "chunkId": "850597",
+        "hash": "c188f926",
+        "encoded": "*%20@return%20true%20if%20key%20exists,%20false%20otherwise",
+        "prevChunkIds": []
+      },
+      "209": {
+        "chunkId": "850597",
+        "hash": "be394072",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "210": {
+        "chunkId": "850597",
+        "hash": "3f274bcc",
+        "encoded": "public%20boolean%20hasKey(final%20String%20fileName,%20final%20String%20key)%20%7B",
+        "prevChunkIds": []
+      },
+      "211": {
+        "chunkId": "850597",
+        "hash": "b922a457",
+        "encoded": "Objects.requireNonNull(key,%20%22Key%20cannot%20be%20null%22);",
+        "prevChunkIds": []
+      },
+      "213": {
+        "chunkId": "850597",
+        "hash": "a01feee7",
+        "encoded": "try%20%7B",
+        "prevChunkIds": []
+      },
+      "214": {
+        "chunkId": "850597",
+        "hash": "debbd49f",
+        "encoded": "final%20JsonNode%20rootNode%20=%20readJsonFile(fileName);",
+        "prevChunkIds": []
+      },
+      "215": {
+        "chunkId": "850597",
+        "hash": "6135d009",
+        "encoded": "return%20rootNode.has(key);",
+        "prevChunkIds": []
+      },
+      "216": {
+        "chunkId": "850597",
+        "hash": "7166d653",
+        "encoded": "%7D%20catch%20(Exception%20e)%20%7B",
+        "prevChunkIds": []
+      },
+      "217": {
+        "chunkId": "850597",
+        "hash": "7d014948",
+        "encoded": "return%20false;",
+        "prevChunkIds": []
+      },
+      "218": {
+        "chunkId": "850597",
+        "hash": "f83f30dc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "219": {
+        "chunkId": "850597",
+        "hash": "7b57fe24",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "221": {
+        "chunkId": "850597",
+        "hash": "4b57151c",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "222": {
+        "chunkId": "850597",
+        "hash": "99f627a2",
+        "encoded": "*%20Gets%20test%20data%20for%20specific%20test%20case%20from%20a%20data%20set.",
+        "prevChunkIds": []
+      },
+      "223": {
+        "chunkId": "850597",
+        "hash": "d6cd2ee4",
+        "encoded": "*%20Useful%20for%20data-driven%20testing%20with%20multiple%20test%20cases.",
+        "prevChunkIds": []
+      },
+      "224": {
+        "chunkId": "850597",
+        "hash": "4bc43bb6",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "225": {
+        "chunkId": "850597",
+        "hash": "bc6d3015",
+        "encoded": "*%20@param%20fileName%20JSON%20file%20name",
+        "prevChunkIds": []
+      },
+      "226": {
+        "chunkId": "850597",
+        "hash": "ed2f2362",
+        "encoded": "*%20@param%20dataSetKey%20key%20for%20the%20data%20set",
+        "prevChunkIds": []
+      },
+      "227": {
+        "chunkId": "850597",
+        "hash": "4830ee22",
+        "encoded": "*%20@param%20testCaseIndex%20index%20of%20the%20test%20case%20(0-based)",
+        "prevChunkIds": []
+      },
+      "228": {
+        "chunkId": "850597",
+        "hash": "8e0a3286",
+        "encoded": "*%20@return%20Map%20containing%20test%20case%20data",
+        "prevChunkIds": []
+      },
+      "229": {
+        "chunkId": "850597",
+        "hash": "1fda39eb",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "230": {
+        "chunkId": "850597",
+        "hash": "1ce1bd84",
+        "encoded": "public%20Map%3CString,%20Object%3E%20getTestCaseData(final%20String%20fileName,%20final%20String%20dataSetKey,%20final%20int%20testCaseIndex)%20%7B",
+        "prevChunkIds": []
+      },
+      "231": {
+        "chunkId": "850597",
+        "hash": "034f3827",
+        "encoded": "final%20List%3CMap%3CString,%20Object%3E%3E%20dataSet%20=%20getTestDataAsList(fileName,%20dataSetKey);",
+        "prevChunkIds": []
+      },
+      "233": {
+        "chunkId": "850597",
+        "hash": "055cddd0",
+        "encoded": "if%20(testCaseIndex%20%3C%200%20%7C%7C%20testCaseIndex%20%3E=%20dataSet.size())%20%7B",
+        "prevChunkIds": []
+      },
+      "234": {
+        "chunkId": "850597",
+        "hash": "b25cc9f7",
+        "encoded": "throw%20new%20IndexOutOfBoundsException(%22Test%20case%20index%20out%20of%20bounds:%20%22%20+%20testCaseIndex%20+",
+        "prevChunkIds": []
+      },
+      "235": {
+        "chunkId": "850597",
+        "hash": "b748a0b8",
+        "encoded": "%22.%20Available%20test%20cases:%20%22%20+%20dataSet.size());",
+        "prevChunkIds": []
+      },
+      "236": {
+        "chunkId": "850597",
+        "hash": "0c95109b",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "238": {
+        "chunkId": "850597",
+        "hash": "ebb62c38",
+        "encoded": "return%20dataSet.get(testCaseIndex);",
+        "prevChunkIds": []
+      },
+      "239": {
+        "chunkId": "850597",
+        "hash": "f6a01e4c",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "241": {
+        "chunkId": "850597",
+        "hash": "030b16d1",
+        "encoded": "/**",
+        "prevChunkIds": []
+      },
+      "242": {
+        "chunkId": "850597",
+        "hash": "cc8330b5",
+        "encoded": "*%20Gets%20the%20number%20of%20test%20cases%20in%20a%20data%20set.",
+        "prevChunkIds": []
+      },
+      "243": {
+        "chunkId": "850597",
+        "hash": "3f0a927d",
+        "encoded": "*",
+        "prevChunkIds": []
+      },
+      "244": {
+        "chunkId": "850597",
+        "hash": "efeb2bcf",
+        "encoded": "*%20@param%20fileName%20JSON%20file%20name",
+        "prevChunkIds": []
+      },
+      "245": {
+        "chunkId": "850597",
+        "hash": "08b24031",
+        "encoded": "*%20@param%20dataSetKey%20key%20for%20the%20data%20set",
+        "prevChunkIds": []
+      },
+      "246": {
+        "chunkId": "850597",
+        "hash": "d6fa87ec",
+        "encoded": "*%20@return%20number%20of%20test%20cases",
+        "prevChunkIds": []
+      },
+      "247": {
+        "chunkId": "850597",
+        "hash": "15c67643",
+        "encoded": "*/",
+        "prevChunkIds": []
+      },
+      "248": {
+        "chunkId": "850597",
+        "hash": "57e7a5a4",
+        "encoded": "public%20int%20getTestCaseCount(final%20String%20fileName,%20final%20String%20dataSetKey)%20%7B",
+        "prevChunkIds": []
+      },
+      "249": {
+        "chunkId": "850597",
+        "hash": "6a6968de",
+        "encoded": "final%20List%3CMap%3CString,%20Object%3E%3E%20dataSet%20=%20getTestDataAsList(fileName,%20dataSetKey);",
+        "prevChunkIds": []
+      },
+      "250": {
+        "chunkId": "850597",
+        "hash": "712f5dc2",
+        "encoded": "return%20dataSet.size();",
+        "prevChunkIds": []
+      },
+      "251": {
+        "chunkId": "850597",
+        "hash": "69fb85ba",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      },
+      "252": {
+        "chunkId": "850597",
+        "hash": "7ac490fc",
+        "encoded": "%7D",
+        "prevChunkIds": []
+      }
+    }
+  }
+}

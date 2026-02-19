@@ -1,0 +1,313 @@
+{
+  "src\\test\\resources\\features\\Login.feature": {
+    "filename": "Login.feature",
+    "path": "src\\test\\resources\\features\\Login.feature",
+    "version": "1.1",
+    "chunks": {
+      "62196f": {
+        "user": "Manjunath Guruguntla",
+        "model": "claude-sonnet-4@20250514",
+        "timestamp": 1771483640,
+        "platform": "VisualStudioCode",
+        "product": "AIPP",
+        "productVersion": "2.1.2",
+        "source": "agent",
+        "type": "agentWriteTool",
+        "hash": "8b4cab28",
+        "messageId": null,
+        "codeBlockId": null,
+        "isActive": true
+      }
+    },
+    "lines": {
+      "0": {
+        "chunkId": "62196f",
+        "hash": "084c41cf",
+        "encoded": "@UI%20@Smoke%20@Regression",
+        "prevChunkIds": []
+      },
+      "1": {
+        "chunkId": "62196f",
+        "hash": "2b12eb7a",
+        "encoded": "Feature:%20User%20Login%20Functionality",
+        "prevChunkIds": []
+      },
+      "2": {
+        "chunkId": "62196f",
+        "hash": "dda1975f",
+        "encoded": "As%20a%20user%20of%20the%20application",
+        "prevChunkIds": []
+      },
+      "3": {
+        "chunkId": "62196f",
+        "hash": "3c321fc9",
+        "encoded": "I%20want%20to%20be%20able%20to%20login%20with%20valid%20credentials",
+        "prevChunkIds": []
+      },
+      "4": {
+        "chunkId": "62196f",
+        "hash": "a640f638",
+        "encoded": "So%20that%20I%20can%20access%20the%20application%20features",
+        "prevChunkIds": []
+      },
+      "6": {
+        "chunkId": "62196f",
+        "hash": "abc0be80",
+        "encoded": "Background:",
+        "prevChunkIds": []
+      },
+      "7": {
+        "chunkId": "62196f",
+        "hash": "c2e01f53",
+        "encoded": "Given%20I%20am%20on%20the%20login%20page",
+        "prevChunkIds": []
+      },
+      "9": {
+        "chunkId": "62196f",
+        "hash": "672217b4",
+        "encoded": "@ValidLogin",
+        "prevChunkIds": []
+      },
+      "10": {
+        "chunkId": "62196f",
+        "hash": "17ae0770",
+        "encoded": "Scenario:%20Successful%20login%20with%20valid%20credentials",
+        "prevChunkIds": []
+      },
+      "11": {
+        "chunkId": "62196f",
+        "hash": "bc7b6256",
+        "encoded": "When%20I%20enter%20username%20%22tomsmith%22%20and%20password%20%22SuperSecretPassword!%22",
+        "prevChunkIds": []
+      },
+      "12": {
+        "chunkId": "62196f",
+        "hash": "337023ed",
+        "encoded": "And%20I%20click%20the%20login%20button",
+        "prevChunkIds": []
+      },
+      "13": {
+        "chunkId": "62196f",
+        "hash": "da6133e1",
+        "encoded": "Then%20I%20should%20be%20successfully%20logged%20in",
+        "prevChunkIds": []
+      },
+      "14": {
+        "chunkId": "62196f",
+        "hash": "4944d3a7",
+        "encoded": "And%20I%20should%20see%20the%20welcome%20message",
+        "prevChunkIds": []
+      },
+      "15": {
+        "chunkId": "62196f",
+        "hash": "f72e6db8",
+        "encoded": "And%20the%20logout%20button%20should%20be%20visible",
+        "prevChunkIds": []
+      },
+      "17": {
+        "chunkId": "62196f",
+        "hash": "72ffd622",
+        "encoded": "@InvalidLogin",
+        "prevChunkIds": []
+      },
+      "18": {
+        "chunkId": "62196f",
+        "hash": "eaf44a3e",
+        "encoded": "Scenario:%20Failed%20login%20with%20invalid%20credentials",
+        "prevChunkIds": []
+      },
+      "19": {
+        "chunkId": "62196f",
+        "hash": "e3710e2f",
+        "encoded": "When%20I%20enter%20username%20%22invaliduser%22%20and%20password%20%22wrongpassword%22",
+        "prevChunkIds": []
+      },
+      "20": {
+        "chunkId": "62196f",
+        "hash": "1793fa01",
+        "encoded": "And%20I%20click%20the%20login%20button",
+        "prevChunkIds": []
+      },
+      "21": {
+        "chunkId": "62196f",
+        "hash": "824865ce",
+        "encoded": "Then%20I%20should%20see%20an%20error%20message",
+        "prevChunkIds": []
+      },
+      "22": {
+        "chunkId": "62196f",
+        "hash": "3e0efb5e",
+        "encoded": "And%20I%20should%20remain%20on%20the%20login%20page",
+        "prevChunkIds": []
+      },
+      "24": {
+        "chunkId": "62196f",
+        "hash": "f5731ee8",
+        "encoded": "@DataDriven",
+        "prevChunkIds": []
+      },
+      "25": {
+        "chunkId": "62196f",
+        "hash": "7c61da2e",
+        "encoded": "Scenario%20Outline:%20Login%20with%20different%20credentials",
+        "prevChunkIds": []
+      },
+      "26": {
+        "chunkId": "62196f",
+        "hash": "9a4e832f",
+        "encoded": "When%20I%20enter%20username%20%22%3Cusername%3E%22%20and%20password%20%22%3Cpassword%3E%22",
+        "prevChunkIds": []
+      },
+      "27": {
+        "chunkId": "62196f",
+        "hash": "9d90c3f3",
+        "encoded": "And%20I%20click%20the%20login%20button",
+        "prevChunkIds": []
+      },
+      "28": {
+        "chunkId": "62196f",
+        "hash": "1008ee7d",
+        "encoded": "Then%20the%20login%20result%20should%20be%20%22%3CexpectedResult%3E%22",
+        "prevChunkIds": []
+      },
+      "30": {
+        "chunkId": "62196f",
+        "hash": "1d9039f6",
+        "encoded": "Examples:",
+        "prevChunkIds": []
+      },
+      "31": {
+        "chunkId": "62196f",
+        "hash": "e337b8f6",
+        "encoded": "%7C%20username%20%20%20%20%7C%20password%20%20%20%20%20%20%20%20%20%20%20%20%20%20%7C%20expectedResult%20%7C",
+        "prevChunkIds": []
+      },
+      "32": {
+        "chunkId": "62196f",
+        "hash": "4a6750f1",
+        "encoded": "%7C%20tomsmith%20%20%20%20%7C%20SuperSecretPassword!%20%20%7C%20success%20%20%20%20%20%20%20%20%7C",
+        "prevChunkIds": []
+      },
+      "33": {
+        "chunkId": "62196f",
+        "hash": "d749b719",
+        "encoded": "%7C%20invaliduser%20%7C%20wrongpassword%20%20%20%20%20%20%20%20%20%7C%20failure%20%20%20%20%20%20%20%20%7C",
+        "prevChunkIds": []
+      },
+      "34": {
+        "chunkId": "62196f",
+        "hash": "57e41bdd",
+        "encoded": "%7C%20%20%20%20%20%20%20%20%20%20%20%20%20%7C%20SuperSecretPassword!%20%20%7C%20failure%20%20%20%20%20%20%20%20%7C",
+        "prevChunkIds": []
+      },
+      "35": {
+        "chunkId": "62196f",
+        "hash": "5dc1f75c",
+        "encoded": "%7C%20tomsmith%20%20%20%20%7C%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%7C%20failure%20%20%20%20%20%20%20%20%7C",
+        "prevChunkIds": []
+      },
+      "37": {
+        "chunkId": "62196f",
+        "hash": "365863f8",
+        "encoded": "@RememberMe",
+        "prevChunkIds": []
+      },
+      "38": {
+        "chunkId": "62196f",
+        "hash": "49e03e4d",
+        "encoded": "Scenario:%20Login%20with%20remember%20me%20option",
+        "prevChunkIds": []
+      },
+      "39": {
+        "chunkId": "62196f",
+        "hash": "92835754",
+        "encoded": "When%20I%20check%20the%20remember%20me%20checkbox",
+        "prevChunkIds": []
+      },
+      "40": {
+        "chunkId": "62196f",
+        "hash": "f124c1eb",
+        "encoded": "And%20I%20enter%20username%20%22tomsmith%22%20and%20password%20%22SuperSecretPassword!%22",
+        "prevChunkIds": []
+      },
+      "41": {
+        "chunkId": "62196f",
+        "hash": "f9b64b35",
+        "encoded": "And%20I%20click%20the%20login%20button",
+        "prevChunkIds": []
+      },
+      "42": {
+        "chunkId": "62196f",
+        "hash": "974c729a",
+        "encoded": "Then%20I%20should%20be%20successfully%20logged%20in",
+        "prevChunkIds": []
+      },
+      "43": {
+        "chunkId": "62196f",
+        "hash": "28ea2aa5",
+        "encoded": "And%20the%20remember%20me%20preference%20should%20be%20saved",
+        "prevChunkIds": []
+      },
+      "45": {
+        "chunkId": "62196f",
+        "hash": "bb9b5c5f",
+        "encoded": "@ForgotPassword",
+        "prevChunkIds": []
+      },
+      "46": {
+        "chunkId": "62196f",
+        "hash": "12a74857",
+        "encoded": "Scenario:%20Navigate%20to%20forgot%20password%20page",
+        "prevChunkIds": []
+      },
+      "47": {
+        "chunkId": "62196f",
+        "hash": "39bb822a",
+        "encoded": "When%20I%20click%20on%20forgot%20password%20link",
+        "prevChunkIds": []
+      },
+      "48": {
+        "chunkId": "62196f",
+        "hash": "20e9d43d",
+        "encoded": "Then%20I%20should%20be%20redirected%20to%20the%20forgot%20password%20page",
+        "prevChunkIds": []
+      },
+      "50": {
+        "chunkId": "62196f",
+        "hash": "eab761bf",
+        "encoded": "@EmptyFields",
+        "prevChunkIds": []
+      },
+      "51": {
+        "chunkId": "62196f",
+        "hash": "ef39b07d",
+        "encoded": "Scenario:%20Login%20with%20empty%20fields",
+        "prevChunkIds": []
+      },
+      "52": {
+        "chunkId": "62196f",
+        "hash": "a1661d6b",
+        "encoded": "When%20I%20leave%20username%20and%20password%20fields%20empty",
+        "prevChunkIds": []
+      },
+      "53": {
+        "chunkId": "62196f",
+        "hash": "9b7f5396",
+        "encoded": "And%20I%20click%20the%20login%20button",
+        "prevChunkIds": []
+      },
+      "54": {
+        "chunkId": "62196f",
+        "hash": "7da660a2",
+        "encoded": "Then%20I%20should%20see%20validation%20messages",
+        "prevChunkIds": []
+      },
+      "55": {
+        "chunkId": "62196f",
+        "hash": "7c95ec83",
+        "encoded": "And%20the%20login%20button%20should%20be%20disabled",
+        "prevChunkIds": []
+      }
+    }
+  }
+}
